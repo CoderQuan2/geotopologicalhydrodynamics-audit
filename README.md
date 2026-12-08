@@ -23,9 +23,9 @@ python3 run_all_audits.py
 
 ## Papers & Archival Monograph
 
-- **Paper 1:** `GTH5000_Paper1_Astrophysical_Wedge.pdf`
-- **Paper 2:** `GTH5000_Paper2_Supersolid_Microphysics_and_Clock.pdf`
-- **Full Monograph:** `gth5000.pdf` (107 pp.)
+- **Paper 1:** `GTH5000_Paper1_Astrophysical_Wedge.pdf` — [doi.org/10.5281/zenodo.24958874](https://doi.org/10.5281/zenodo.24958874)
+- **Paper 2:** `GTH5000_Paper2_Supersolid_Microphysics_and_Clock.pdf` — [doi.org/10.5281/zenodo.24958941](https://doi.org/10.5281/zenodo.24958941)
+- **Full Monograph:** `gth5000.pdf` (107 pp.) — this version: [doi.org/10.5281/zenodo.24959053](https://doi.org/10.5281/zenodo.24959053) · all versions: [doi.org/10.5281/zenodo.18103329](https://doi.org/10.5281/zenodo.18103329)
 - **Formal Core (Lean 4):** `GthStep7Theorems.lean`
 
 ## Epistemic Policy & Public Kill Ledger
