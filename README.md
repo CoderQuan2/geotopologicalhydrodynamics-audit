@@ -21,13 +21,15 @@ python3 run_all_audits.py
 
 5. **Pre-Registered 2026–2030 Falsifiers.** Verifies the $7.14\sigma$ Euclid/Rubin paired cluster-vs-isolated weak-lensing ratio ($100$–$600\,\mathrm{kpc}$) and $5.87\sigma$ ALMA cold-CO + JWST NIRCam differential BTFR ($z = 0 \to 2$).
 
+6. **Self-Bound Droplet / LHY No-Go.** Proves the exact identity $\mu_{\mathrm{int}} = \frac{-K_0 + 2pP_0}{p - 1}$ for the self-bound two-term $|\Phi|^{2p}$ family matched to $(P_{\mathrm{bos}}, K)$: $\mu_{\mathrm{int}} < 0$ at every physical exponent (reaching the clock tolerance would require $p > 418.2$), and the pure Madelung quantum-pressure cubic term misses the $(P_{\mathrm{bos}}, K)$ floor by $450\times$. The droplet escape hatch is killed; the phase-lock fence stands.
+
 ## Papers & Archival Monograph
 
 - **Paper 1:** `GTH5000_Paper1_Astrophysical_Wedge.pdf` — [doi.org/10.5281/zenodo.24958874](https://doi.org/10.5281/zenodo.24958874)
 - **Paper 2:** `GTH5000_Paper2_Supersolid_Microphysics_and_Clock.pdf` — [doi.org/10.5281/zenodo.24958941](https://doi.org/10.5281/zenodo.24958941)
-- **Full Monograph:** `gth5000.pdf` (107 pp.) — this version: [doi.org/10.5281/zenodo.24959053](https://doi.org/10.5281/zenodo.24959053) · all versions: [doi.org/10.5281/zenodo.18103329](https://doi.org/10.5281/zenodo.18103329)
+- **Full Monograph:** `gth5000.pdf` (104 pp., sealed edition) — this version: [doi.org/10.5281/zenodo.24959053](https://doi.org/10.5281/zenodo.24959053) · all versions: [doi.org/10.5281/zenodo.18103329](https://doi.org/10.5281/zenodo.18103329)
 - **Formal Core (Lean 4):** `GthStep7Theorems.lean`
 
 ## Epistemic Policy & Public Kill Ledger
 
-All absolute scales in $\Theta_{\mathrm{native}}$ are explicitly owned constitutive inputs with registered kill conditions. If you find a mathematical error, stability violation, or empirical contradiction in any module, open an issue with a minimal reproducible script — verified kills are logged permanently. The supersolid phase-lock's $\mu_{\mathrm{int}} = 0$ condition is registered as underdetermined by the Lifshitz–Brazovskii equilibrium constraints: the LB sector returns a family of equilibria, not a value, pending an independent determination of the couplings.
+All absolute scales in $\Theta_{\mathrm{native}}$ are explicitly owned constitutive inputs with registered kill conditions. If you find a mathematical error, stability violation, or empirical contradiction in any module, open an issue with a minimal reproducible script — verified kills are logged permanently. The supersolid phase-lock's $\mu_{\mathrm{int}} = 0$ condition is registered as underdetermined by the Lifshitz–Brazovskii equilibrium constraints: the LB sector returns a family of equilibria, not a value, pending an independent determination of the couplings. The self-bound droplet / LHY route to discharging it is separately killed by Audit 6: within that family $\mu_{\mathrm{int}}$ is forced negative, never zero.
