@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """
 GTH5000 // Reproducible 1-Command Theoretical & Empirical Audit Suite
-Author: Taquan A. Abram
+Author: T. Abram
 License: MIT
 
 Verifies all core analytical identities, numerical stability bounds, dynamical

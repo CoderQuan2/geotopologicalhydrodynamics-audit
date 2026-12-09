@@ -29,7 +29,7 @@ No other README text changed (its Cassini figure 10^−323.8 was already correct
 
 ## 3. GTH5000_Paper2_Supersolid_Microphysics_and_Clock.pdf (rebuilt)
 
-Rebuilt as a clean LaTeX document (source: `~/workspace/gth5000-intake/paper2-build/paper2.tex`) from `paper2.txt`'s content — same title, author (Taquan A. Abram), date (December 7, 2026), five-section structure, equations (1)–(4), Table 1, and every number — with the spec's Paper 2 repairs:
+Rebuilt as a clean LaTeX document (source: `~/workspace/gth5000-intake/paper2-build/paper2.tex`) from `paper2.txt`'s content — same title, author (T. Abram), date (December 7, 2026), five-section structure, equations (1)–(4), Table 1, and every number — with the spec's Paper 2 repairs:
 
 | Spec | Change |
 |---|---|
