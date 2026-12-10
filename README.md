@@ -27,7 +27,7 @@ python3 run_all_audits.py
 
 - **Paper 1:** `GTH5000_Paper1_Astrophysical_Wedge.pdf` — byline-corrected: [doi.org/10.5281/zenodo.25040960](https://doi.org/10.5281/zenodo.25040960) (supersedes [10.5281/zenodo.24958874](https://doi.org/10.5281/zenodo.24958874))
 - **Paper 2:** `GTH5000_Paper2_Supersolid_Microphysics_and_Clock.pdf` — sealed edition, byline-corrected: [doi.org/10.5281/zenodo.25036327](https://doi.org/10.5281/zenodo.25036327) (supersedes sealed [10.5281/zenodo.25018744](https://doi.org/10.5281/zenodo.25018744))
-- **Full Monograph:** `gth5000.pdf` (104 pp., sealed edition) — this version: [doi.org/10.5281/zenodo.25018790](https://doi.org/10.5281/zenodo.25018790) · all versions: [doi.org/10.5281/zenodo.18103329](https://doi.org/10.5281/zenodo.18103329)
+- **Full Monograph:** `gth5000.pdf` (104 pp., sealed edition, public-review corrected) — this version: [doi.org/10.5281/zenodo.25048212](https://doi.org/10.5281/zenodo.25048212) (supersedes sealed [10.5281/zenodo.25018790](https://doi.org/10.5281/zenodo.25018790)) · all versions: [doi.org/10.5281/zenodo.18103329](https://doi.org/10.5281/zenodo.18103329)
 - **Formal Core (Lean 4):** `GthStep7Theorems.lean`
 
 ## Epistemic Policy & Public Kill Ledger
