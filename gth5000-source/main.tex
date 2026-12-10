@@ -1,0 +1,33 @@
+% gth5000 — LaTeX edition (reconstructed source: the gth3000 edition's tree plus the
+% four new end-of-chapter sections §4.8, §4.9, §6.12, §8.11/§8.11.1, §10.15 re-typeset
+% from the printed gth5000, with framing repairs R7–R9 applied at §8.11/§8.11.1).
+% Build: pdflatex main.tex (x3, until ToC page numbers settle).
+\input{preamble.tex}
+\begin{document}
+
+\input{front.tex}
+
+\newpage
+\pagenumbering{roman}
+\tableofcontents
+\newpage
+\pagenumbering{arabic}
+
+\input{exec.tex}
+
+\input{frag/ch01.tex}
+\input{frag/ch02.tex}
+\input{frag/ch03.tex}
+\input{frag/ch04.tex}
+\input{frag/ch05.tex}
+\input{frag/ch06.tex}
+\input{frag/ch07.tex}
+\input{frag/ch08.tex}
+\input{frag/ch09.tex}
+\input{frag/ch10.tex}
+\input{frag/ch11.tex}
+
+\appendix
+\input{frag/app.tex}
+
+\end{document}

@@ -1,0 +1,183 @@
+\chapter{The Master Action and Field Closure}
+
+\section{5D Bulk Action and Symmetry-Breaking Potential}
+The complete non-equilibrium action of the 5D substrate continuum is:
+\begin{equation*}\tag{2.1}
+\begin{aligned}
+    S_{\mathrm{GTH}}[g, \Psi, U] &= \frac{1}{\Ltau \cSI} \int_{\mathcal{M}_5} d^5X \sqrt{-g^{(5)}} \left( \mathcal{L}_{\mathrm{kin}} - V_{\mathrm{eff}} + \mathcal{L}_{\mathrm{el}} - V_{\mathrm{top}} \right) \\
+    &\quad + \frac{1}{\cSI} \int_{\partial\mathcal{M}_5} d^4x \sqrt{-h} \, \gamma_{\mathrm{tot}}(\Psi, h) + S_{\mathrm{seed}},
+\end{aligned}
+\end{equation*}
+where the individual Lagrangian densities (all in SI units of $\mathrm{J\,m^{-3}} = \mathrm{Pa}$) are:
+\begin{equation*}\tag{2.2}
+    \mathcal{L}_{\mathrm{kin}} = -\frac{\hbar^2}{2 m_{\mathrm{sub}}^2} g^{AB} (D_A \Psi)^\dagger D_B \Psi,
+\end{equation*}
+\begin{equation*}\tag{2.3}
+    \mathcal{L}_{\mathrm{el}} = -\frac{1}{2} K \epsilon_V^2 - \Gshear E_{AB} E^{AB} - \frac{\lambda_B}{4!} \epsilon^{ABCDE} u_A \Omega_{BC} \Omega_{DE},
+\end{equation*}
+\begin{equation*}\tag{2.4}
+    V_{\mathrm{eff}}(|\Psi|^2) = -\mu^2 |\Psi|^2 + \frac{\lambda}{2} |\Psi|^4,
+\end{equation*}
+\begin{equation*}\tag{2.5}
+    V_{\mathrm{top}}(\rho) = \lambda_{\mathrm{top}} \left[ -\ln(1 - 2\alpha\kappa\rho) + \frac{\|dM^{(3)}\|^2}{2 \mathcal{M}_0^2} \right].
+\end{equation*}
+
+\paragraph{Canonical form and counting.}
+This action is the canonical text of the framework; every subsequent reference to the action refers to it. The dark abelian sector $S_D$ is not an independent addition: it is the gauged completion of the microscopic fermion action $S_\chi$ of Section 8.2, entering through the covariant derivative $D_A = \nabla_A - i e_D A_A^{(D)} - i g A_A^a T^a$, and is counted exactly once in $S_{\mathrm{GTH}}$. The elastic density $\mathcal{L}_{\mathrm{el}}$ is the coarse-grained elasticity of the substrate condensate $\Psi_{\mathrm{sub}} = \langle \chi_s \chi_s \rangle$ of the substrate species sector (Section 8.2): it is not an independent spectator substance, and it contains no fermion--strain vertex term. That absence is a property of the canonical text, and the transverse sector's consequences are recorded in Sections 8.4 and 8.7.
+
+\section{Functional Renormalization Flow and Barrier Stability}
+Under the exact Wetterich functional renormalization group (FRG) equation:
+\begin{equation*}\tag{2.6}
+    \partial_k \Gamma_k = \frac{1}{2} \mathrm{STr}\left[ (\Gamma_k^{(2)} + R_k)^{-1} \partial_k R_k \right],
+\end{equation*}
+using the optimized Litim regulator $R_k(p^2) = Z_k (k^2 - p^2) \Theta(k^2 - p^2)$, the logarithmic density barrier satisfies:
+\begin{equation*}\tag{2.7}
+    \partial_\rho V_{\mathrm{top},k} = \frac{2\alpha_k \kappa_k \lambda_{\mathrm{top},k}}{1 - 2\alpha_k \kappa_k \rho}, \qquad \partial_\rho^2 V_{\mathrm{top},k} = \frac{(2\alpha_k \kappa_k)^2 \lambda_{\mathrm{top},k}}{(1 - 2\alpha_k \kappa_k \rho)^2}.
+\end{equation*}
+For all positive running couplings ($\alpha_k, \kappa_k, \lambda_{\mathrm{top},k} > 0$), the singular pole at $\rho = \rhomax$ is an exact scale-invariant fixed-point barrier preserved under all coarse-graining scales $k \to 0$.
+
+\section{Madelung Hydrodynamic Decomposition}
+Decomposing the complex order parameter into amplitude and phase, $\Psi = \sqrt{\rho} e^{i\phi}$, yields the exact Madelung hydrodynamic equations:
+\begin{equation*}\tag{2.8}
+    \partial_t \rho + \nabla \cdot (\rho \mathbf{v}) = 0,
+\end{equation*}
+\begin{equation*}\tag{2.9}
+    \partial_t \mathbf{v} + (\mathbf{v} \cdot \nabla)\mathbf{v} = -\frac{\nabla P}{\rho} - \nabla Q_B + \mathbf{f}_{\mathrm{ext}},
+\end{equation*}
+where $Q_B$ is the Bohmian quantum kinetic potential:
+\begin{equation*}\tag{2.10}
+    Q_B \equiv -\frac{\hbar^2}{2 m_{\mathrm{sub}}} \frac{\nabla^2 \sqrt{\rho}}{\sqrt{\rho}}.
+\end{equation*}
+The quantum stress tensor $\Pi_{ij}^Q = \frac{\hbar^2}{4 m_{\mathrm{sub}}} (\nabla_i\nabla_j\rho - \frac{\nabla_i\rho \nabla_j\rho}{\rho})$ satisfies $\nabla_j \Pi_{ij}^Q = -\rho \nabla_i Q_B$. Here $m_{\mathrm{sub}}$ is the mass of the substrate species $\chi_s$, whose pairs form the condensate: the species is a field of the action, treated as a sector in its own right below. The substrate species mass is a constitutive value of the theory:
+\[
+m_{\mathrm{sub}} = 3.2335 \times 10^{-13}\ \mathrm{eV}/c^2.
+\]
+Its derived statement is the bound $m_{\mathrm{sub}} < 0.02\ \mathrm{eV}$. The value is an input of the species sector, fixed once and consumed identically at every site.
+
+\section{Boundary Variation and Interface Closure}
+The boundary action couples the 5D bulk to the 4D observable universe $\partial\mathcal{M}_5$:
+\begin{equation*}\tag{2.11}
+    \gamma_{\mathrm{tot}}(\Psi, h) = \gamma(\Psi, h) + \alpha_{\mathrm{droplet}}, \qquad \alpha_{\mathrm{droplet}} \equiv \epsilon_{\Lambda,\mathrm{ind}} L_\partial,
+\end{equation*}
+where $L_\partial$ is the boundary matching scale and $\epsilon_{\Lambda,\mathrm{ind}} = \rho_{\Lambda,\mathrm{ind}} \cSI^2$ is the induced dark energy density. Stationarity under metric variations yields the Israel junction condition:
+\begin{equation*}\tag{2.12}
+\begin{aligned}
+    K_{\mu\nu} - K h_{\mu\nu} &= \kappa_5 \left( S_{\mu\nu}^\partial - \alpha_{\mathrm{droplet}} h_{\mu\nu} \right), \qquad S_{\mu\nu}^\partial \equiv -\frac{2}{\sqrt{-h}} \frac{\delta(\sqrt{-h}\gamma_{\mathrm{tot}})}{\delta h^{\mu\nu}}.
+\end{aligned}
+\end{equation*}
+
+\paragraph{Status of the vacuum term.}
+The boundary subtraction $\alpha_{\mathrm{droplet}}$ cannot cancel the bulk vacuum energy of the substrate. The obstruction is dimensional and exact: a boundary functional of the induced fields carries no term capable of absorbing a bulk constant potential, and the no-go statement is recorded here as a exact negative result about this action. Accordingly $\rho_{\Lambda,\mathrm{ind}}$ is a boundary matching quantity -- the value the junction condition requires -- and not a prediction of the vacuum energy density, which this action does not price. The single structural exit is conditional: under a restriction of admissible variations to the volume-preserving (unimodular) class, a constant potential drops out of the trace-free field equations identically and the cosmological constant is demoted to an integration constant fixed by the horizon boundary condition. The bridge from the substrate's incompressibility, a statement about its flow, to that restriction on geometric variations is not derived in this framework and is carried as an open construction, not as a result.
+
+\section{Principal Symbol and Causal Admissibility}
+Linearizing the coupled master field equations (longitudinal condensate density $\delta\rho$, transverse dissipative shear $\Pi_{AB}$, and projected transverse-traceless metric perturbation $h_{\mu\nu}^{\mathrm{TT}}$) about a homogeneous background in Fourier space $k^A = (\omega, \mathbf{k})$ yields the block-diagonal principal symbol matrix:
+\begin{equation*}\tag{2.13}
+    \mathcal{P}(k) = \mathrm{diag}\left( -\omega^2 + \cs^2 k^2, \; -\omega^2 + \csub^2 k^2, \; -\omega^2 + c_{\mathrm{visc}}^2 k^2, \; -\omega^2 + \cSI^2 k^2 \right).
+\end{equation*}
+Setting $\det \mathcal{P}(k) = 0$ produces four strictly real, nested characteristic light and acoustic cones:
+\begin{equation*}\tag{2.14}
+    c_{\mathrm{visc}} \le \csub = 0.2983\,\cSI < \cs = 0.4085\,\cSI < c_T \equiv \cSI.
+\end{equation*}
+Because every spatial sector is strictly hyperbolic with real characteristic speeds bounded above by $\cSI$ (guaranteed in the viscous sector by $f_n \le 0.8986$, Section 5.2) and the static biharmonic auxiliary sector $(1 - \lambda_c^2 \nabla_\perp^2)^2$ is purely spatial-elliptic with zero higher time derivatives, the Cauchy initial-value problem is locally well-posed and free of Ostrogradsky ghosts across the effective field theory window.
+
+\begin{figure}[tbp]
+\centering
+\includegraphics[width=0.94\textwidth,height=0.78\textheight,keepaspectratio]{fig2-1.png}
+\caption{Logarithmic topological density barrier $V_{\mathrm{top}}(\rho)$ and its strictly positive second derivative $\partial_\rho^2 V_{\mathrm{top}} > 0$ approaching the saturation ceiling $\rho_{\max} = 9.901 \times 10^{18}\;\mathrm{kg\,m^{-3}}$.}
+\label{fig:2.1}
+\end{figure}
+
+\begin{figure}[tbp]
+\centering
+\includegraphics[width=0.94\textwidth,height=0.78\textheight,keepaspectratio]{fig2-2.png}
+\caption{Normalized condensate core density depletion and the corresponding Madelung--Bohm quantum kinetic potential $Q_B(r)$ regularizing vortex cores.}
+\label{fig:2.2}
+\end{figure}
+
+\begin{table}[htbp]
+\centering\small
+\footnotesize\setlength{\tabcolsep}{4pt}\begin{tabularx}{\textwidth}{lLcL}
+\toprule
+\textbf{Action Sector} & \textbf{Covariant Density} & \textbf{SI Units} & \textbf{Symmetry / Closure Role} \\
+\midrule
+Condensate $\mathcal{L}_{\mathrm{cond}}$ & $-\frac{\hbar^2}{2m_{\mathrm{sub}}^2} g_5^{AB}(D_A\Psi)^\dagger(D_B\Psi) - V$ & $\mathrm{Pa}$ & $U(1)_D$ gauge \& Bohm stress \\
+Elastic $\mathcal{L}_{\mathrm{el}}$ & $-\frac{1}{2}K\epsilon_V^2 - \Gshear E_{AB}E^{AB} - \frac{\lambda_B}{4!}\epsilon u\Omega\Omega$ & $\mathrm{Pa}$ & 5D diffeomorphism-invariant \\
+Viscoelastic $\mathcal{L}_{\mathrm{visc}}$ & $-\frac{\tau_0}{4\eta}\Pi^2 - \tau_0\Pi\sigma - \frac{1}{2}\tau_0\zeta\theta^2$ & $\mathrm{Pa}$ & $\Pi_{AB} = -2\eta_{\mathrm{eff}}\sigma_{AB}$ \\
+Topological $\mathcal{L}_{\mathrm{top}}$ & $-\frac{1}{2\cdot 4!}F^{(4)2} - \frac{1}{3!}M^{(3)}J_{\mathrm{top}}$ & $\mathrm{Pa}$ & Bianchi $dF^{(4)} = d^2M^{(3)} \equiv 0$ \\
+Projected $\mathcal{L}_{\mathrm{proj}}$ & $\frac{\cSI^4}{16\pi\Geff}R^{(4)} - \frac{1}{4}M_{G,\mathrm{eff}}^2\mathcal{F}^2$ & $\mathrm{Pa}$ & Recovers SI Einstein--Hilbert \\
+\bottomrule
+\end{tabularx}
+\caption{Dimensional and covariance closure ledger for all five sectors of the 5D master Lagrangian density under $S_{\mathrm{GTH}} = (\Ltau\cSI)^{-1}\int d^5X\sqrt{-g_5}\,\mathcal{L}_{\mathrm{GTH}}$ (action in $\mathrm{J\cdot s}$).}
+\label{tab:2.1}
+\end{table}
+
+\begin{table}[htbp]
+\centering\small
+\footnotesize\setlength{\tabcolsep}{4.5pt}\begin{tabularx}{\textwidth}{>{\raggedright\arraybackslash}p{0.27\textwidth}L>{\raggedright\arraybackslash}p{0.24\textwidth}}
+\toprule
+\textbf{Boundary / Bulk Mechanism} & \textbf{Governing Condition} & \textbf{Physical Status} \\
+\midrule
+Israel Junction Condition & $K_{\mu\nu} - K h_{\mu\nu} = \kappa_5(S_{\mu\nu}^\partial - \alpha_{\mathrm{droplet}}h_{\mu\nu})$ & Exact boundary variation \\
+Bulk Vacuum Cancellation & Dimensional obstruction ($\partial\mathcal{M}_5$ vs.\ $\mathcal{M}_5$) & Exact negative theorem \\
+Unimodular Volume-Preserving Exit & $\delta\sqrt{-g} = 0 \implies \Lambda$ demoted to integration constant & Open formal bridge \\
+Horizon Specification & $\epsilon_{\Lambda,\mathrm{ind}}(z) \propto H(z)$ (Hubble radius) & Falsifiable specification \\
+\bottomrule
+\end{tabularx}
+\caption{Bulk-to-boundary interface conditions and cosmological-constant status.}
+\label{tab:2.2}
+\end{table}
+
+\section{4+1 Splitting and Effective Spacetime Geometry}
+Projecting the 5D metric onto the 4D boundary along the unit spacelike normal $n^A$ yields the induced metric $h_{\mu\nu} = g_{\mu\nu} - n_\mu n_\nu$. The long-wavelength effective Einstein equations emerge as:
+\begin{equation*}\tag{2.15}
+    R_{\mu\nu}^{\mathrm{eff}} - \frac{1}{2} R_{\mathrm{eff}} g_{\mu\nu}^{\mathrm{eff}} + \Lambda_{\mathrm{curv}} g_{\mu\nu}^{\mathrm{eff}} = \kappa_{\mathrm{SI}} \left( T_{\mu\nu}^{\mathrm{ideal}} + \Pi_{\mu\nu} \right),
+\end{equation*}
+where $\kappa_{\mathrm{SI}} \equiv \frac{8\pi \Geff}{\cSI^4}$ and $\Lambda_{\mathrm{curv}} \equiv \kappa_{\mathrm{SI}} \rho_{\Lambda,\mathrm{ind}} \cSI^2$.
+
+\section{Weak-Field Gravitational Closure}
+Expanding the projected 4D metric about Minkowski spacetime as $g_{\mu\nu}^{\mathrm{eff}} = \eta_{\mu\nu} + h_{\mu\nu}$ ($|h_{\mu\nu}| \ll 1$) in harmonic gauge ($\partial_\mu \bar{h}^{\mu\nu} = 0$, $\bar{h}_{\mu\nu} \equiv h_{\mu\nu} - \frac{1}{2} \eta_{\mu\nu} h$), the 00-component of Eq.~(2.14) in the static, non-relativistic limit ($T_{00}^{\mathrm{ideal}} = \rho \cSI^2$, $|\Pi_{00}| \ll \rho \cSI^2$ at $g_{\mathrm{bar}} \gg a_0$) becomes:
+\begin{equation*}\tag{2.16}
+    -\frac{1}{2} \nabla^2 \bar{h}_{00} = \frac{8\pi \Geff}{\cSI^4} (\rho \cSI^2) \implies \nabla^2 h_{00} = -\frac{8\pi \Geff}{\cSI^2} \rho.
+\end{equation*}
+Identifying the Newtonian potential via $g_{00}^{\mathrm{eff}} = -(1 + 2\Phi_N/\cSI^2)$ ($h_{00} = -2\Phi_N/\cSI^2$) and matching to the static condensate phase $\Phi_N \equiv \cs^2 \phi$ recovers the exact gravitational Poisson equation:
+\begin{equation*}\tag{2.17}
+    \nabla^2 \Phi_N = 4\pi \Geff \rho, \qquad \Geff = \Gmodel (1 + \dloop) = 6.67430 \times 10^{-11}\;\mathrm{m^3\;kg^{-1}\;s^{-2}}.
+\end{equation*}
+In the Solar System ($g_{\mathrm{bar}} \gg a_0$), Gaussian phase screening quenches $\Pi_{\mu\nu}$ exponentially, ensuring exact recovery of weak-field Newtonian gravity and post-Newtonian General Relativity.
+
+\section{Topological Mass Ansatz and Model Inputs}
+The mass of an elementary particle soliton is the integrated line tension of its closed framed knot:
+\begin{equation*}\tag{2.18}
+    m_{\mathrm{particle}} = \left[ \frac{\rho_{\mathrm{knot}}(B) h^3 \Lambda \ln\Lambda}{4\pi \csub^3 \Muv^2} \right]^{1/2} |N_{\mathrm{top}}|.
+\end{equation*}
+For the electron trefoil branch ($|N_{\mathrm{top}}| = 1$), this relation is matched by the calibrated compactification ratio $\Lambda_e = 5.207 \times 10^{21}$ and core density $\rho_{\mathrm{knot},e} = 1.1514 \times 10^{23}\;\mathrm{kg\,m^{-3}}$.
+
+The substrate species mass is a constitutive value of the theory:
+\[
+m_{\mathrm{sub}} = 3.2335 \times 10^{-13}\ \mathrm{eV}/c^2.
+\]
+Its derived statement is the bound $m_{\mathrm{sub}} < 0.02\ \mathrm{eV}$. The value is an input of the species sector, fixed once and consumed identically at every site.
+
+\section{Dimensional Closure and Constitutive Consistency}
+With length-normalized 5D coordinates $X^A = (\cSI t, x^i, \cSI \tau)$ ($[d^5X] = \mathrm{m}^5$) and every Lagrangian sector in Table 2.1 carrying uniform pressure/energy-density units $[\mathcal{L}_{\mathrm{GTH}}] = \mathrm{Pa} = \mathrm{J\,m^{-3}}$, the 5D master action prefactor $(\Ltau \cSI)^{-1}$ (units $\mathrm{s\,m^{-2}}$) guarantees exact action dimensions:
+\begin{equation*}\tag{2.19}
+    [S_{\mathrm{GTH}}] = \frac{1}{\Ltau \cSI} [d^5X] [\mathcal{L}_{\mathrm{GTH}}] = (\mathrm{s\,m^{-2}})(\mathrm{m}^5)(\mathrm{J\,m^{-3}}) = \mathrm{J\cdot s} = [\hbar].
+\end{equation*}
+Across all derived constitutive parameters, the SI dimensions close homogeneously:
+\begin{equation*}\tag{2.20}
+    [\Geff] = \mathrm{m^3\;kg^{-1}\;s^{-2}}, \quad [\cs] = [\csub] = \mathrm{m\;s^{-1}}, \quad [\tau_0] = \mathrm{s}, \quad [\eta_n] = \mathrm{Pa\cdot s}, \quad [a_0] = \mathrm{m\;s^{-2}}.
+\end{equation*}
+
+\section{Gauge Closure and the Covariant Lorentz Force}
+In the point-particle worldline limit ($r \gg a_e$), a localized charged soliton of mass $m_e$ and projected charge $Q$ minimally coupled to the boundary $U(1)$ connection $A_\mu$ obeys the reparameterization-invariant action:
+\begin{equation*}\tag{2.21}
+    S_{\mathrm{soliton}} = \int \left( -m_e \cSI \sqrt{-g_{\mu\nu} \dot{x}^\mu \dot{x}^\nu} + Q A_\mu(x) \dot{x}^\mu \right) d\lambda, \qquad \dot{x}^\mu \equiv \frac{dx^\mu}{d\lambda}.
+\end{equation*}
+Under an Abelian gauge transformation $A_\mu \to A_\mu + \partial_\mu \Lambda(x)$, the interaction shifts by a total derivative $Q \frac{d\Lambda}{d\lambda}$, leaving the equations of motion strictly invariant. Computing the Euler--Lagrange variation $\delta S_{\mathrm{soliton}}/\delta x^\mu = 0$ and specializing to proper time $d\tau = \frac{1}{\cSI}\sqrt{-g_{\alpha\beta} dx^\alpha dx^\beta}$ ($u^\mu = dx^\mu/d\tau$, $g_{\mu\nu} u^\mu u^\nu = -\cSI^2$) yields:
+\begin{equation*}\tag{2.22}
+    \frac{d}{d\tau} \left( m_e u_\mu + Q A_\mu \right) - \frac{1}{2} m_e (\partial_\mu g_{\alpha\beta}) u^\alpha u^\beta - Q (\partial_\mu A_\nu) u^\nu = 0,
+\end{equation*}
+which rearranges into the covariant geodesic--Lorentz equation:
+\begin{equation*}\tag{2.23}
+    m_e \frac{D u_\mu}{d\tau} = Q F_\mu{}^\nu u_\nu, \qquad F_{\mu\nu} \equiv \nabla_\mu A_\nu - \nabla_\nu A_\mu = \partial_\mu A_\nu - \partial_\nu A_\mu.
+\end{equation*}

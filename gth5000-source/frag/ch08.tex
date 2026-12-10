@@ -1,0 +1,339 @@
+\part{Formal Derivation Closure}
+
+\chapter{Formal Derivation Program}
+
+\section{Main-Body Derivation Role}
+
+This chapter presents the rigorous mathematical foundation connecting microscopic quantum pairing in the five-dimensional bulk to four-dimensional macroscopic induced gravity and gauge dynamics.
+
+\section{Microscopic Origin of the Substrate Potential}
+
+The complex order parameter $\Psi$ originates from contact pairing of microscopic 5D fundamental fermions $\chi$. The microscopic action is:
+\begin{equation*}\tag{8.1}
+    S_\chi = \int d^5X \sqrt{-g^{(5)}} \left[ \bar{\chi} (i \Gamma^A D_A - m_\chi) \chi + g_F (\bar{\chi} \chi)^2 \right].
+\end{equation*}
+Performing a Hubbard-Stratonovich transformation with auxiliary bosonic scalar $\sigma \sim \Psi$:
+\begin{equation*}\tag{8.2}
+    \exp\left( i \int g_F (\bar{\chi}\chi)^2 \right) = \int \mathcal{D}\Psi \exp\left[ i \int \left( -\frac{|\Psi|^2}{4 g_F} + \bar{\chi} \Psi \chi \right) \right],
+\end{equation*}
+and integrating out the fermionic degrees of freedom yields the effective Ginzburg-Landau potential:
+\begin{equation*}\tag{8.3}
+    V_{\mathrm{eff}}(|\Psi|^2) = -\mu^2 |\Psi|^2 + \frac{\lambda}{2} |\Psi|^4 + \mathcal{O}(|\Psi|^6), \qquad \lambda > 0.
+\end{equation*}
+Two-condensate separation. The order parameter $\Psi$ of this section is the hadronic condensate. It is not the gravitational substrate. The coherence lengths of the two condensates differ by a factor of $10^{21.3}$, computed from their respective gap structures, and the identification of their scales is excluded as a theorem of the framework: the hadronic $\Psi$ and the substrate condensate are distinct condensates, and no result in this specification spends their identity. The substrate's own order parameter is the pair condensate of its distinct fermion species, $\Psi_{\mathrm{sub}} = \langle \chi\chi \rangle$, and the elastic sector $\mathcal{L}_{\mathrm{el}}$ of the canonical action is that condensate's coarse-grained elasticity.
+
+Saturation amplitude of the density wave. The triangular-star amplitude is a computed number of the functional. The cubic and quartic matrix elements $\beta_3$ and $\beta_4$ are exact matrix elements of the quantum-pressure term alone --- the dipole--dipole and contact interactions contribute identically zero to both --- so the jump amplitude is a pure number of the triangular star:
+\begin{equation*}\tag{8.4}
+\left(\frac{\delta n}{\bar n}\right)^2_c = \frac{3}{50} = 0.060,
+\end{equation*}
+exactly, within the functional, and a lower bound within the functional. This closure route is not part of the theory.
+
+An elastic closure routed through the density wave requires $(\delta n/\bar n)^2_c \approx 5.04 \times 10^{-3}$. The computed amplitude exceeds the required value by a factor of approximately twelve, and the density-wave route to the substrate elasticity is closed by this computation. Inserted in the substrate-lattice pair chain $G_\parallel = \frac{1}{4} E_{\mathrm{dd}}^{\mathrm{pair}} (\delta n/\bar n)^2_c$, the amplitude gives $G_\parallel = 9.6 \times 10^{-10}\ \mathrm{Pa}$ -- $11.9\times$ the calibrated shear modulus -- and the triangular-Brazovskii closure of the substrate lattice is thereby excluded; the same state also exceeds the causality cap $G \le \rho_0 c^2 = 9.08 \times 10^{-10}\ \mathrm{Pa}$ established in Section 8.8. The elastic sector stands on the constitutive closure of the septuple.
+
+\section{Five-Dimensional Droplet Boundary and Relaxation Fiber}
+
+The physical universe is the 4D boundary phase $\partial\mathcal{M}_5$ of a 5D droplet. The 5D bulk action:
+\begin{equation*}\tag{8.5}
+    S_{\mathrm{bulk}} = \frac{1}{2\kappa_5} \int_{\mathcal{M}_5} d^5X \sqrt{-g^{(5)}} \left( R^{(5)} - 2\Lambda_5 \right) + S_\Psi + \int_{\partial\mathcal{M}_5} d^4x \sqrt{-h} \gamma_{\mathrm{tot}}(\Psi, h),
+\end{equation*}
+is bounded by the Thermodynamic Relaxation Fiber $S^1_\tau$ with invariant circumference $L_\tau = \hbar/(M_{\mathrm{UV}} c_{\mathrm{SI}}) = 1.6308 \times 10^{-35}\ \mathrm{m}$, related to the CODATA Planck length $\ell_{\mathrm{Planck}} = 1.6163 \times 10^{-35}\ \mathrm{m}$ by the projection identity $\ell_{\mathrm{Planck}}/L_\tau = 0.99107$ ($L_\tau/\ell_{\mathrm{Planck}} = 1.00901$), an algebraic identity once $G_{\mathrm{eff}} \equiv G_N$ via the $M_{\mathrm{UV}}$ inversion.
+
+\section{Induced Gravity and the Unrolled Spectral Trace}
+
+\subsection{The Transverse-Shear Beltrami Operator}
+
+The transverse shear fluctuations of the vacuum substrate satisfy the divergence-free solenoidal condition $\nabla \cdot \mathbf{v} = 0$. The natural differential operator governing these excitations is the Beltrami curl operator on curved Riemannian 3-space:
+\begin{equation*}\tag{8.6}
+    \nabla \times \mathbf{v} = \lambda \mathbf{v}.
+\end{equation*}
+Applying the curl operator twice and invoking the vector Laplacian identity $\Delta_T \mathbf{v} \equiv -\nabla^2 \mathbf{v} = \nabla \times (\nabla \times \mathbf{v}) - \nabla(\nabla \cdot \mathbf{v})$, we obtain:
+\begin{equation*}\tag{8.7}
+    \Delta_T \mathbf{v} = \nabla \times (\lambda \mathbf{v}) = \lambda (\nabla \times \mathbf{v}) = \lambda^2 \mathbf{v}.
+\end{equation*}
+Thus, the Beltrami eigenspaces are exact eigenspaces of the vector Laplacian with positive eigenvalues $E = \lambda^2 = k^2$.
+
+\subsection{Analytical Origin of the $N_{\mathrm{dof}} = 2\sqrt{2}$ Mode Degeneracy}
+
+The mode degeneracy factor $N_{\mathrm{dof}} = 2\sqrt{2} \approx 2.8284$ arises from the tensor product of two independent geometric invariants:
+\begin{enumerate}
+\item Chiral Helicity Doublet ($d_{\mathrm{helicity}} = 2$): In three-dimensional space, the solution space of the Beltrami equation decomposes orthogonally into two invariant chiral subspaces $\mathcal{H} = \mathcal{H}_+ \oplus \mathcal{H}_-$, corresponding to right-handed ($\lambda = +k$) and left-handed ($\lambda = -k$) circularly polarized shear waves. This provides a discrete multiplicity of $d_{\mathrm{helicity}} = 2$.
+\item Proper-Time Fiber Root-Lattice Projection ($\mathcal{P}_{\mathrm{chiral}} = \sqrt{2}$): The physical spacetime manifold is the 4D boundary of the 5D substrate continuum $\mathcal{M}_4 \times S^1_\tau$. The compact proper-time relaxation fiber $S^1_\tau$ possesses a $U(1)_\tau$ structure group. On the tangent-space Clifford algebra $C\ell(4,1) \simeq C\ell(4,0) \otimes \mathbb{C}$, the projection of the 6-dimensional bundle of 2-forms $\Lambda^2(T^*\mathcal{M}_4) = \Lambda^2_+ \oplus \Lambda^2_-$ onto the transverse solenoidal sector is governed by the root lattice of the isometry algebra $\mathfrak{so}(4) \simeq \mathfrak{su}(2)_L \oplus \mathfrak{su}(2)_R$. In this algebra, the normalized length of the simple root vectors in the Cartan-Killing metric is:
+\begin{equation*}\tag{8.8}
+        \|\alpha\| = \sqrt{\langle \alpha, \alpha \rangle} = \sqrt{2}.
+\end{equation*}
+This root-norm factor $\mathcal{P}_{\mathrm{chiral}} = \sqrt{2}$ represents the isometric projection of the complex order parameter phase circulation onto the real transverse shear modes.
+\end{enumerate}
+The complete unscreened eigenspace degeneracy is therefore:
+\begin{equation*}\tag{8.9}
+    N_{\mathrm{dof}} = d_{\mathrm{helicity}} \times \mathcal{P}_{\mathrm{chiral}} = 2 \times \sqrt{2} = 2\sqrt{2} \approx 2.828427.
+\end{equation*}
+When incorporating the 1-loop scalar polarization screening correction $D_{\mathrm{mode}} = 2\sqrt{2}(1 - \Pi_{\mathrm{1L}})$ with $\Pi_{\mathrm{1L}} \approx 0.0072$, the effective mode degeneracy yields $N_{\mathrm{dof}}^{\mathrm{eff}} \approx 2.8080$.
+
+Status of $\delta_{\mathrm{loop}}$ and $N_{\mathrm{dof}}$. $\delta_{\mathrm{loop}} = 0.0204061$ is the empirical matching residual fixed by requiring the induced Newton's constant to equal the measured $G_N$; it is not an independent prediction. The factor $\sqrt{2}$ in $N_{\mathrm{dof}} = 2\sqrt{2}$ is the conventional root-length normalization for simply-laced algebras ($\|\alpha\|^2 = 2$), not a physical result: with $\|\alpha\|^2 = 1$ normalization, $N_{\mathrm{dof}} = 2$ and $\delta_{\mathrm{loop}}$ shifts by 30\%. The quoted precision of $\delta_{\mathrm{loop}}$ is therefore convention-relative, and all $\delta_{\mathrm{loop}}$-powered precision claims (electroweak list) are calibrated, not derived.
+
+\subsection{Unrolling the Seeley-DeWitt Heat-Kernel Coefficients}
+
+In the dissipationless static background limit ($\Pi_{AB} = 0$, where the retarded correlator is analytic in the first and third quadrants of the complex $\omega$-plane; finite-dissipation extensions require the real-time Keldysh--Schwinger closed-time-path formalism), the Euclidean one-loop quantum effective action of the transverse Beltrami modes is given by the functional determinant:
+\begin{equation*}\tag{8.10}
+    W_{\mathrm{1L}}[g] = -\frac{1}{2} \int_0^\infty \frac{ds}{s} f_{\mathrm{Litim}}(s, k_{\mathrm{UV}}) \, \mathrm{Tr}\left[ e^{-s \mathcal{D}_T} \right],
+\end{equation*}
+where $\mathcal{D}_T = -c_{\mathrm{sub}}^2 (\nabla^2 + E)$ is the Laplace-type operator on curved 4-space. In four spacetime dimensions, the asymptotic heat-kernel trace admits the Seeley-DeWitt expansion:
+\begin{equation*}\tag{8.11}
+    \mathrm{Tr}\left[ e^{-s \mathcal{D}_T} \right] = \frac{1}{(4\pi c_{\mathrm{sub}}^2 s)^2} \int d^4x \sqrt{-g} \left[ a_0 + a_2 (c_{\mathrm{sub}}^2 s) + a_4 (c_{\mathrm{sub}}^2 s)^2 + \mathcal{O}(s^3) \right].
+\end{equation*}
+The heat-kernel coefficients are explicitly calculated as:
+\begin{itemize}
+\item Coefficient $a_0$ (Quartic Divergence and Vacuum Energy):
+\begin{equation*}\tag{8.12}
+        a_0 = \mathrm{tr}(\mathbb{I}) = N_{\mathrm{dof}} = 2\sqrt{2}.
+\end{equation*}
+Under the optimized Litim infrared cutoff regulator $R_k(p^2) = (k^2 - p^2)\Theta(k^2 - p^2)$, the proper-time integral of $a_0$ yields the induced cosmological constant term:
+\begin{equation*}\tag{8.13}
+        \rho_{\mathrm{vac}}^{\mathrm{ind}} = \frac{a_0}{32\pi^2} k_{\mathrm{UV}}^4 = \frac{\sqrt{2}}{16\pi^2} k_{\mathrm{UV}}^4.
+\end{equation*}
+\item Coefficient $a_2$ (Quadratic Divergence and Einstein-Hilbert Curvature): For the Hodge--de Rham vector Laplacian $\Delta_T{}^\mu{}_\nu = -\nabla^2 \delta^\mu{}_\nu + R^\mu{}_\nu = -(\nabla^2 \delta^\mu{}_\nu + E^\mu{}_\nu)$, the endomorphism is $E^\mu{}_\nu = -R^\mu{}_\nu$; under 4D isotropic projection ($\mathrm{tr}_4(-R^\mu{}_\nu)/4 = -\frac{1}{4} R$ per independent mode), the trace evaluates to:
+\begin{equation*}\tag{8.14}
+        a_2 = \mathrm{tr}\left( \frac{1}{6} R \mathbb{I} + E \right) = N_{\mathrm{dof}} \left( \frac{1}{6} R - \frac{1}{4} R \right) = -\frac{N_{\mathrm{dof}}}{12} R.
+\end{equation*}
+In the bimodal substrate, the differential trace between the transverse shear channel ($\mathcal{D}_T = -c_{\mathrm{substrate}}^2 \nabla^2$) and the compressive longitudinal channel ($\mathcal{D}_L = -c_s^2 \nabla^2$) evaluates to:
+\begin{equation*}\tag{8.15}
+        \Delta W_{\mathrm{1L}}[g] = -\frac{1}{2} \int_{k_{\mathrm{UV}}^{-2}}^\infty \frac{ds}{s} \left[ \mathrm{Tr}\left(e^{-s \mathcal{D}_T}\right) - \mathrm{Tr}\left(e^{-s \mathcal{D}_L}\right) \right].
+\end{equation*}
+Evaluating the proper-time integral across the sound-speed ratio ($c_s > c_{\mathrm{substrate}}$) via the exponential integral $E_1(x) = \int_x^\infty \frac{dt}{t} e^{-t}$ in the infrared window $k \ll k_{\mathrm{UV}}$:
+\begin{equation*}\tag{8.16}
+\begin{aligned}
+        \int_{k_{\mathrm{UV}}^{-2}}^\infty \frac{ds}{s} \left( e^{-s c_{\mathrm{substrate}}^2 k^2} - e^{-s c_s^2 k^2} \right) &= E_1\!\left(\frac{c_{\mathrm{substrate}}^2 k^2}{k_{\mathrm{UV}}^2}\right) - E_1\!\left(\frac{c_s^2 k^2}{k_{\mathrm{UV}}^2}\right) \\
+        &= \ln\left( \frac{K}{G_{\mathrm{shear}}} \right) + \mathcal{O}\!\left(\frac{c_s^2 k^2}{k_{\mathrm{UV}}^2}\right).
+\end{aligned}
+\end{equation*}
+Under the stated bimodal trace bookkeeping ansatz (not derived from a full five-dimensional Schwinger--DeWitt computation), the differential curvature coefficient is:
+\begin{equation*}\tag{8.17}
+        a_1^{\mathrm{eff}} = \frac{1}{192\pi^2} \left( \frac{c_s}{c_{\mathrm{substrate}}} \right) \ln\left( \frac{K}{G_{\mathrm{shear}}} \right).
+\end{equation*}
+Multiplying by the full eigenspace degeneracy $N_{\mathrm{dof}} = 2\sqrt{2}$ and identifying the induced Einstein-Hilbert action $\frac{c_{\mathrm{SI}}^3}{16\pi G_{\mathrm{eff}}} R$:
+\begin{equation*}\tag{8.18}
+        \delta_{\mathrm{loop}} = \frac{1}{12\pi^2} \left( \frac{c_s}{c_{\mathrm{substrate}}} \right) \ln\left( \frac{K}{G_{\mathrm{shear}}} \right) \cdot N_{\mathrm{dof}} = 0.020558\dots
+\end{equation*}
+On the locked inputs the heat-kernel expression evaluates to $0.020558$; it is not identified with the operative matching residual $\delta_{\mathrm{loop}} = 0.0204061$ of the preceding qualification.
+\item Coefficient $a_4$ (Logarithmic Divergence and Ghost-Free Stability):
+\begin{equation*}\tag{8.19}
+\begin{aligned}
+        a_4 = \frac{N_{\mathrm{dof}}}{360}\,\mathrm{tr}\Big[& 2 R_{\mu\nu\alpha\beta} R^{\mu\nu\alpha\beta} - 2 R_{\mu\nu} R^{\mu\nu} + 5 R^2 \\
+        &+ 60 R E + 180 E^2 + 30 \Omega_{\mu\nu}\Omega^{\mu\nu} \Big].
+\end{aligned}
+\end{equation*}
+Integrating $a_4$ against $\ln(k_{\mathrm{UV}}^2/\mu^2)$ generates higher-derivative curvature terms of order $\mathcal{O}(R^2)$. Relative to the Einstein--Hilbert term, these operators are suppressed by $(E/M_{\mathrm{UV}} c^2)^2 \sim (k/k_{\mathrm{UV}})^2$ and therefore introduce no propagating Ostrogradsky ghost poles inside the low-energy effective field theory window $E \ll M_{\mathrm{UV}} c^2$; UV completion above $M_{\mathrm{UV}}$ (where truncated quadratic curvature terms carry Stelle spin-2 poles) remains open.
+\end{itemize}
+
+\subsection{The Structural Relation for Newton's Constant}
+
+The spectral trace assembles into the effective gravitational coupling in the form:
+\begin{equation*}\tag{8.20}
+    G_{\mathrm{eff}} = \frac{3\pi \hbar c_s}{4 M_{\mathrm{UV}}^2} (1 + \delta_{\mathrm{loop}}).
+\end{equation*}
+The status of this relation is fixed by the inversion architecture of Section 7.2: $M_{\mathrm{UV}}$ entering it is itself obtained from the measured $G_N$ through the inversion map $M_{\mathrm{UV}} = [3\pi\hbar c_s (1 + \delta_{\mathrm{loop}})/(4 G_N)]^{1/2}$, so the numerical agreement of $G_{\mathrm{eff}}$ with the CODATA value is the empirical matching condition restated, not an independent prediction of the value of Newton's constant. What the framework derives is the relation's form. Its structural gravitational scaling relation is
+\begin{equation*}\tag{8.21}
+    a_0 = \sqrt{E \, G_N} \qquad \text{(structural form; numerical value calibrated)},
+\end{equation*}
+which is dimensionally an acceleration ($\sqrt{\mathrm{Pa} \cdot \mathrm{m}^3\, \mathrm{kg}^{-1}\, \mathrm{s}^{-2}} = \mathrm{m\, s}^{-2}$). Because the required effective energy density $E = a_0^2/G_N = 2.1575 \times 10^{-10}\ \mathrm{Pa}$ is not a member of the locked septuple (by comparison $K G_N = 1.0056 \times 10^{-10}\ \mathrm{m\, s}^{-2}$ and $G_{\mathrm{shear}} G_N = 7.3435 \times 10^{-11}\ \mathrm{m\, s}^{-2}$), the relation holds at structural-form level while the numerical value $a_0 = 1.2000 \times 10^{-10}\ \mathrm{m\, s}^{-2}$ enters as a empirical boundary calibration. with $E$ the substrate elastic energy density scale and prefactor exactly one. The value of $G_N$ is a empirical input to this theory; no analytical derivation of its value exists in the framework, and the rank result of Section 7.2 -- the substrate relations leave the absolute scale free along exactly two directions -- is the structural reason none can be extracted from the relations alone.
+
+\section{Gauge and Force Closure}
+
+The projected gauge connection $A_\mu$ couples to the topological current $J_{\mathrm{top}}^\mu = \nabla_\nu S^{\nu\mu}$, yielding the worldline action $S_{\mathrm{wl}} = \int (-m c\, d\tau + Q A_\mu dx^\mu)$ and the Lorentz force equation $m \frac{D u^\mu}{d\tau} = Q F^\mu{}_\nu u^\nu$.
+
+\section{The Substrate Species Sector}
+
+The gravitational substrate is the pair condensate of a fermion species of its own. Beside the hadronic species $\chi$, the action contains a second fermion $\chi_s$: color-singlet, carrying the same dark charge $e_D$ under the same dark gauge field, with the same kinetic operator on the same fiber geometry, and no mixing term with $\chi$. Its microscopic action mirrors the hadronic one, with the color term absent from its covariant derivative:
+\begin{equation*}\tag{8.22}
+    S_{\chi_s} = \int d^5X \sqrt{-g^{(5)}} \left[ \bar{\chi}_s (i \Gamma^A D_A^{(s)} - m_{\mathrm{sub}}) \chi_s + g_s (\bar{\chi}_s \chi_s)^2 \right], \qquad D_A^{(s)} = \nabla_A - i e_D A_A^{(D)}.
+\end{equation*}
+The Hubbard-Stratonovich step applied to its contact term,
+\begin{equation*}\tag{8.23}
+    \exp\left( i \int g_s (\bar{\chi}_s \chi_s)^2 \right) = \int \mathcal{D}\Psi_{\mathrm{sub}} \exp\left[ i \int \left( -\frac{|\Psi_{\mathrm{sub}}|^2}{4 g_s} + \bar{\chi}_s \Psi_{\mathrm{sub}} \chi_s \right) \right],
+\end{equation*}
+defines the substrate order parameter $\Psi_{\mathrm{sub}} = \langle \chi_s \chi_s \rangle$ as a field of the theory. The elastic action is this condensate's coarse-grained elasticity: the species owns the substrate by identity, not by a coupling, and no species--strain vertex exists. The Gor'kov system of the sector exists in the same form as the hadronic one; its gap equation is a written object of the theory, and the universal ratio
+\begin{equation*}\tag{8.24}
+    \Delta_{\mathrm{sub}} / T_c^{\mathrm{sub}} = 1.764 \qquad \text{(exact form)}
+\end{equation*}
+constrains its solutions, while $\Delta_{\mathrm{sub}}$ itself remains unvalued: it is a function of the sector's pairing coupling and density of states, and the coupling's absolute value is an input of the theory, not a derived quantity.
+
+At zero temperature the species forms a Fermi sea whose density is the substrate's own:
+\begin{equation*}\tag{8.25}
+    n_s = \rho_0 / m_{\mathrm{sub}}, \qquad k_F^s = (3\pi^2 n_s)^{1/3}, \qquad \epsilon_F^{\mathrm{sub}} = \sqrt{c^2 \hbar^2 (k_F^s)^2 + m_{\mathrm{sub}}^2 c^4},
+\end{equation*}
+with density of states at the Fermi point
+\begin{equation*}\tag{8.26}
+    \mathcal{D}_{\mathrm{sub}}(\epsilon_F^{\mathrm{sub}}) = \frac{\epsilon_F^{\mathrm{sub}}\, \hbar k_F^s\, c}{\pi^2 (\hbar c)^3},
+\end{equation*}
+a valued function of $(\rho_0, m_{\mathrm{sub}})$ with no further unknown. The substrate compressibility therefore decomposes with an owner for every slot,
+\begin{equation*}\tag{8.27}
+    \frac{\partial \mu_s}{\partial n_s} = \frac{1}{\mathcal{D}_{\mathrm{sub}}(\epsilon_F^{\mathrm{sub}})} + 2\,\mathcal{N}_s\, g_s + 2\,\tilde g_{\mathrm{dd}}^{\mathrm{sub}},
+\end{equation*}
+where the dipolar term follows from the species' own moment $\mu_s = e_D \hbar/(2 m_{\mathrm{sub}})$ and the single remaining unknown is the contact term: the substrate Ward fixing is the Ward identity executed on its owner system, and its unknown set is exactly the sector's pairing coupling.
+
+The sector carries two continuous inputs of its own and one discrete condition. The substrate species mass is a constitutive value of the theory:
+\[
+m_{\mathrm{sub}} = 3.2335 \times 10^{-13}\ \mathrm{eV}/c^2.
+\]
+Its derived statement is the bound $m_{\mathrm{sub}} < 0.02\ \mathrm{eV}$. The value is an input of the species sector, fixed once and consumed identically at every site. The pairing coupling $g_s$ is unvalued in principle: it is an irrelevant Wilson coefficient of the effective theory, and such coefficients are matched, never derived. The species' boundary condition on the fiber is periodic: a Fermi surface survives only for twists smaller than one part in $10^{26}$ of the compactification scale, so the periodic choice is the unique corner in which the sector exists, taken as a stated condition of the construction. The sector derives none of the substrate's calibrated constants: the bulk modulus, the shear modulus, and the relaxation time remain calibrations, now with a microscopic owner.
+
+Sharing the dark gauge field makes that field the unique loop-level bridge between the two species: no term of the action mixes them, every path from either species to the elastic variables traverses the metric or the ownership identity, and cross-species coupling arises only through single gauge exchange, priced by the dark fine-structure constant in the charge channel and by a dipolar ceiling of order $10^{-12}$ in the spin channel -- both at least nine orders of magnitude below every threshold at which they have been tested. The vanishing conversion coefficient of the wave sector is untouched by this structure: its proof is a coupled-mode analysis closed by the horizon boundary condition, and it enumerates no such bridge.
+
+\section{Pairing-Channel Structure and the Gravitational Coupling Slot}
+
+The microscopic action of Section 8.2 pairs $\chi$ in the scalar channel, whose condensate is the hadronic $\Psi$, and the substrate species $\chi_s$ in the vector ($1^-$) channel, whose condensate is $\Psi_{\mathrm{sub}} = \langle \chi_s \chi_s \rangle$. The species are distinct, as the separation of the two condensates' coherence lengths requires, and the channels do not share one gap equation. The Fierz coefficients of the single contact operator are $+1/4$ in all six pair channels. The pair-wavefunction weights are $W_{0^+} = +2$, $W_{0^-} = +2$, and $W_{1^-,ij} = (4/3)\delta_{ij}$, and their ratio is exact:
+\[
+F = \frac{W_{1^-}}{W_{0^+}} = \frac{2}{3}.
+\]
+$F$ is a ratio of pair-wavefunction weights. It is not a coupling ratio. The gap equation samples the mixed bubble $\langle \phi_J \Phi_J \rangle$, where $\Phi_J$ is the Fierz antipair, built from $\bar\chi$, and $\Phi_J$ differs from $\phi_J^\dagger$ by the $\gamma^0$-conjugation. The mixed weights are $\tilde W_{0^+} = +2$, $\tilde W_{0^-} = -2$, and $\tilde W_{1^-,ij} = -(4/3)\delta_{ij}$. The gap-equation kernel ratios are therefore
+\[
+\frac{\lambda_{1^-}}{\lambda_{0^+}} = -\frac{2}{3}, \qquad \frac{\lambda_{0^-}}{\lambda_{0^+}} = -1.
+\]
+At the coupling sign at which the scalar channel pairs, the vector channel of this interaction is repulsive in the pair ladder and carries no leading-log pairing instability. A channel eigenvalue is fixed by the kernel, not by a Fierz coefficient together with a wavefunction weight: the pseudoscalar channel, with coefficient $+1/4$ and weight $+2$, stands at kernel ratio $-1$. Where a channel coupling is required, the kernel face is used: anchored to $\lambda_{\mathrm{had}}^{\mathrm{eff}} = 0.0232553717$, the $1^-$ kernel eigenvalue is $-0.01550358$. In the same computation the gap ratio of the condensate is the universal value $\Delta_0/T_c = 1.764$ (exact theorem).
+
+The linearised gap equation consumes the dimensionless combination $\lambda = G_4 \cdot \mathcal{D}(\varepsilon_F)$. The theory carries this combination as a constitutive value:
+\[
+\lambda = 0.010934.
+\]
+The value is an input of the pairing sector, fixed once and consumed identically at every site. It is not the output of a channel computation, and it is not identified with any channel eigenvalue or any pair-wavefunction weight. The slot carries three distinct objects, never identified with one another: the consumed constitutive value $0.010934$; the $1^-$ kernel face $-0.01550358$; the pair-wavefunction weight face $+0.01550358$, a statement about $|\psi|^2$ and never a coupling.
+
+One quantitative condition on the sector stands open, stated as a condition of the theory: a structural completion of the pairing sector supplies a rest factor in the window
+\[
+F_{\mathrm{rest}} \in [0.69507,\ 0.71351]
+\]
+on top of the weight factor $F = 2/3$. The coupling $g_F$ stands in the action as an unvalued slot: the action carries the slot, the consumed combination above carries the value, and no passage assigns $g_F$ a number.
+
+The pair census of the single contact operator is six pair matrices, $\{0^+,\ 0^-,\ 1^-_{\mathrm{temporal}},\ 1^- \times 3\}$. Five stand at $m = 0$: the temporal vector component is sterile, with activation weight $W_{\mathrm{temporal}} = 2(m_{\mathrm{sub}}/\varepsilon_F^{\mathrm{sub}})^2 \approx 8 \times 10^{-28}$ at the theory's values, so no consumed number moves. The standing channels decompose under rotations as $1 \oplus 1 \oplus 3$. The channel count of the assigned $1^-$ channel is
+\[
+3,
+\]
+the dimension of the $SO(3)$ vector irrep, derived in the boundary dress. The $\gamma^0$-twist is proportional to $\delta_{ij}$ on the triplet, so the kernel multiplicity is three at kernel ratio $-2/3$ per component, and the breaking partitions the triplet as $3 \rightarrow 1 \oplus 2$ without revising the count. In the gap-equation kernel exactly one channel is attractive at the scalar-attractive coupling sign: the $0^+$ scalar, at kernel ratio $+1$; the $0^-$ stands at $-1$ and the $1^-$ triplet at $-2/3$ per component. All six channels carry Fierz coefficient $+1/4$. The pair-tunnelling mixing $\lambda_{12} = 0$ is symmetry-exact to all orders.
+
+The kernel candidates of the canonical action have been computed by class. The phonon-mediated kernel has channel shape exactly zero in the scalar channel by angular cancellation, and in the vector channel a shape of $R_1 = +0.334$ in the required direction -- scalar $0$, triplet $+0.334$ (derived) -- but the canonical action contains no fermion--phonon vertex, so its strength is not computable from the action; at the standard induced-interaction strength its window ratio falls in $[0.57, 0.61]$ of the contact scale against the canonical requirement, short by a factor of approximately 24 in the coupling. The contact interaction at second order (Kohn-Luttinger class) supplies a strength ratio of approximately $0.0185$ against the required $[0.191, 0.203]$: the strongest fully computable kernel, short by an order of magnitude. The gauge sectors of the canonical action fall short by 9 to 54 orders of magnitude or carry no fermionic vertex. Topological terms contribute identically zero to the pairing channels by parity. The stress-bilinear construction for the transverse sector evaluates to $R_1^{\mathrm{stress}} = +0.00011 \pm 0.00011$ with its self-energy windows disjoint by at least eight orders of magnitude (excluded). The window therefore stands unmet, and the substrate fermions' gravitational coupling $g_F$ stands as a named, unvalued slot of the theory -- the position Fermi's coupling occupied in the weak interaction: an input the framework carries honestly, whose valuation would have to arrive as new structure supplying a vector-channel-only kernel (scalar leakage below one part in seventy-five) with its strength fixed as a pure number, prior to any comparison, to the window's width.
+
+The on-shell collapse, and the scope of the quartic theorem. The stress-bilinear result above rests on an identity, not on the numerics alone: contracting the unprojected stress vertex with the emitted momentum vanishes identically by the Dirac equation on shell, so the transverse STF part of the stress vertex decouples on shell, pointwise (static on-shell theorem), and the surviving coupling is a trace remnant equal to the density overlap. The exchange contribution to the quartic coupling vanishes identically, $\Delta\beta_4^{\mathrm{stress}} \equiv 0$ (exact theorem). It is also recorded that the theorem $\beta_4^{\mathrm{ph}} \equiv 0$ quantifies over density--density (exactly quadratic) phonon couplings and does not cover the stress class (scope analysis); the stress coupling escaped through that theorem's premise and was then computed to zero on its own, so the theorem stands intact in its class and the transverse sector is closed by both routes independently.
+
+The compressibility fixing. The one fermion--medium coupling the canonical action supports is fixed by the Ward identity of the topological current: the longitudinal coupling is the compressibility derivative of the fermions' own energy density. The canonical action contains a density-dependent fermion energy in exactly one place, the dipole term $E_{\mathrm{dd}}(n) = \tilde g_{\mathrm{dd}} n^2$, and the derivative is
+\begin{equation*}\tag{8.30}
+    \left. \frac{\partial \mu}{\partial n} \right|_{\mathrm{DDI}} = 2 \tilde{g}_{dd} = 1.66 \times 10^{-51}\;\mathrm{J\,m^3} \qquad \text{(derived from calibrated inputs)},
+\end{equation*}
+with $\mu_{\mathrm{DDI}}(\bar{n}) = 9.10 \times 10^{-11}\ \mathrm{eV}$. Under the substrate's ownership by its pair condensate (Sections 2.1 and 8.2), the substrate phonon is this system's density mode and the derivative fixes the phonon's longitudinal coupling with zero free parameters, in its dipole component. The full derivative is not closed within the present action: it requires the unvalued $g_F$ and a substrate dispersion (density of states) that the theory does not contain. The alternative metric-bridge channel is bounded by $|\lambda_1^{\mathrm{ph}}/\lambda_0^c| \lesssim 2.4 \times 10^{-37}$ (direct arithmetic bound). The thermodynamic deformation potential of the fermionic sea, $\Xi_V = E_F/3 = 5.29\ \mathrm{eV}$ (derived on calibrated inputs), is the principled value behind the longitudinal channel's recorded overshoot $s \approx 2.49 \times 10^{15}$, which stands hardened; and the sea's degeneracy pressure $p_\chi \approx 1.5 \times 10^{4}\ \mathrm{Pa}$ exceeds the substrate's entire stress budget $\rho_0 c^2$ by a factor $1.6 \times 10^{13}$, fencing any stress-matching between the hadronic sea and the substrate. The remaining dynamical finite-frequency kernel, in which the off-shell stress vertex returns in proportion to $(E - E')$, has also been computed and closed: its restored vertex achieves a coupling quotient of at most $0.008$ against the required window's near edge of $0.191$ (short by at least a factor of $24$), closing the canonical transverse stress sector completely.
+
+\section{The Substrate Equation of State and Its Scoped No-Go}
+
+The shear modulus is the carrier of the acceleration scale's variation: the sensitivity of $a_*$ to $G_{\mathrm{shear}}$ is $0.4245$ against $0.076$ for the bulk modulus $K$, the nominal empirical carrier law written against observed peak velocity is $a_* \propto v_{\max}^{0.384}$ (equivalently $G_{\mathrm{eff}} \propto v_{\max}^{0.90}$); note that the observation-axis endogeneity magnitude on $V_{\mathrm{obs,max}}$ is regime-dependent under Monte Carlo testing: under coherent galaxy-level scatter it yields a bias of $+0.217 \pm 0.073$ on the peak observed velocity ($+0.003$ on $\Sigma_{\mathrm{NL}}$), while under uncorrelated point errors it yields $+0.027 \pm 0.070$; it is therefore reported as a modelling caveat rather than an established bias correction. Within the framework, the purely baryonic nonlocal mediator gives the carrier relation $a_* \propto \Sigma_{\mathrm{NL}}^{+0.1259}$ ($\Delta\mathrm{BIC} = -144.63$ against constant-$a_*$ within the framework, not against MOND or $\Lambda$CDM), and $G_{\mathrm{shear}}$ must range by a factor $7.2$ between galaxies where $K$ would have to range by $7 \times 10^{4}$. The constitutive question of the framework is therefore the equation of state $G(\mathrm{state})$. Its admissible class is fenced by flatness ($|\Delta \ln G| \lesssim 0.1$--$0.2$ within a disk, against a required between-galaxy swing $\Delta \ln G = 1.97$), by the causality cap $G \le \rho_0 c^2 = 9.08 \times 10^{-10}\ \mathrm{Pa}$, and by exact reduction to the calibrated point. A single-argument law is admissible only if its feasibility ratio $Q_X$ -- between-galaxy swing over within-disk swing of its argument -- reaches $9.9$. The geometry of the real catalog gives:
+\begin{table}[tbp]
+\centering
+\begin{tabular}{lccc}
+\toprule
+Argument $X$ & $Q_X$ & Required & Outcome \\
+\midrule
+$\Sigma_{\mathrm{bar}} / \rho_{\mathrm{bar}}$ & $2.14$ & $9.9$ & FAIL \\
+$\epsilon = \Sigma_{\mathrm{bar}} g / K$ & $2.24$ & $9.9$ & FAIL \\
+$g_{\mathrm{obs}}$ & $2.83$ & $9.9$ & FAIL \\
+$g_{\mathrm{bar}}$ & $3.24$ & $9.9$ & FAIL \\
+$\Delta\Phi$ (potential depth) & $5.87$ & $9.9$ & FAIL \\
+$v$ (control; per-galaxy state variable) & $17.3$ & $9.9$ & PASS \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Every local argument fails (derived): local fields swing more within a disk than between disks. The Tolman--Klein relations then merge the two classical horns of the problem into one (derived): under equilibrium slaving, every equilibrium local scalar is a function of the redshifted chemical potential, hence of the potential $\Phi$ itself, so density-coupling is potential-coupling in disguise, and the entire equilibrium class is screened together; carrying the swing through density would require a sensitivity $S_n \approx 1.1 \times 10^{5}$, a critical-tuning posit, excluded. A pure $G(g)$ law is closed independently (derived): below sensitivity $2.35$ its fixed point is unique and universal, predicting zero variation against the observed $0.30$ dex law. The strain channel fails in both its forms: non-saturating $G(\epsilon)$ breaks flatness by a factor $\sim 9$ in the logarithm, and the saturating form's fixed crossover is not a number but a distribution -- the strain at $g \approx a_0$ has median $0.046$ (interquartile $0.022$--$0.093$; the value $0.139$ carried in earlier parameterizations is its $\approx$P90) -- whose common intersection across galaxies is empty by a factor $\sim 22$. Formation selection cannot rescue the class: the saturation amplitude is a pure number whose environment exponent is measured to be exactly zero (its prefactor cancels, and the framework's two branches differ by $\times 1067$ in that prefactor at identical amplitude), domain averaging compresses rather than creates range (texture cap $\approx 4.3\times$ against $7.2\times$ required), and supercooling, nucleation-and-growth, and annealing each compute to universality or to nothing on the framework's dynamical timescales.
+
+The triangular-star amplitude is a computed number of the functional. The cubic and quartic matrix elements $\beta_3$ and $\beta_4$ are exact matrix elements of the quantum-pressure term alone --- the dipole--dipole and contact interactions contribute identically zero to both --- so the jump amplitude is a pure number of the triangular star:
+\[
+\left(\frac{\delta n}{\bar n}\right)^2_c = \frac{3}{50} = 0.060,
+\]
+exactly, within the functional, and a lower bound within the functional. This closure route is not part of the theory.
+
+The result is a scoped no-go (derived): no equation of state $G(\mathrm{state})$ within the current formulation carries the $a_*$ variation, modulo exactly two doors no computation in the present framework closes -- the non-equilibrium steady-state route, whose relaxation rates $\Gamma$ exist nowhere in the action and are therefore unnumbered rather than refuted, and a nonlocal domain-integral law whose kernel would have to be derived from the substrate action rather than posited. The family $G(A)$ / $G(A, g)$ on the quenched amplitude survives as a parametric family (parametric family) with every condition discharged except its selection law: it requires $A_{\mathrm{eff}}(v_{\max})$ with exponent $0.9$--$1.0$ and normalization $A_{\mathrm{eff}} = 5.04 \times 10^{-3}$ at the reference point (condensed fraction $f_{\mathrm{cond}} = 0.084$; $\approx 0.50$ through the percolation transfer). Supplying that law is new theory input, and its absence -- formation physics, entire -- is the named object on which this sector waits.
+
+\section{Microscopic Substrate Closure: Bosonic Supersolid EFT, Biharmonic Nonlocal Mediator, and Topological UV Completion}
+
+To resolve the irreducibility and stress-budget obstructions exposed by the uncondensed $\chi_s$ Fermi sea ($P_{\mathrm{deg}}/(\rho_0 c_{\mathrm{SI}}^2) = 1.23 \times 10^{13}$, ruled out dynamically) and the local equation-of-state no-go ($Q_X < 9.9$ for all local scalars), the microscopic substrate sector is completed by four covariantly coupled, ghost-free effective field theory extensions, each carrying its explicit epistemic classification.
+
+\subsection{Strictly Bosonic Lifshitz--Brazovskii Supersolid Action}
+
+The uncondensed $\chi_s$ Fermi sea is replaced as the mechanical ground state by a deeply Bose--Einstein condensed, roton-modulated bosonic supersolid order parameter $\Phi_s(X)$ (specifically the tightly bound composite pair boson of mass $m_B$ formed by the paired-fermion condensate that owns the substrate) governed by the 5D Lifshitz--Brazovskii effective Lagrangian density (in uniform SI units of $\mathrm{J\, m}^{-3} = \mathrm{Pa}$):
+\begin{equation*}\tag{8.31}
+    \mathcal{L}_{\mathrm{bos}} = -\frac{\hbar^2}{2 m_B^2} g_5^{AB} (D_A \Phi_s)^\dagger (D_B \Phi_s) - \frac{1}{2} K \left(\frac{\rho - \rho_0}{\rho_0}\right)^2 - \frac{1}{2} \kappa_2 (\nabla_\perp \rho)^2 - \frac{1}{2} \kappa_4 (\nabla_\perp^2 \rho)^2 - V_{\mathrm{top}}(\rho),
+\end{equation*}
+where $\nabla_\perp$ denotes the covariant spatial gradient orthogonal to the unit 5-velocity $u^A$ (preserving full 5D diffeomorphism invariance without introducing higher time derivatives). Linearizing about $\rho_0$ yields the roton-softening dispersion law:
+\begin{equation*}\tag{8.32}
+    \omega^2(k) = c_s^2 k^2 \left[ 1 - \alpha_{\mathrm{rot}} \left(\frac{k}{k_0}\right)^2 + \beta_{\mathrm{rot}} \left(\frac{k}{k_0}\right)^4 \right], \qquad 0 < \alpha_{\mathrm{rot}} < 2\sqrt{\beta_{\mathrm{rot}}}.
+\end{equation*}
+Positivity of the quartic Wilson coefficient ($\beta_{\mathrm{rot}} > 0$) satisfies 2-to-2 forward-scattering positivity bounds while guaranteeing a strictly positive roton gap $\Delta_{\mathrm{rot}}^2 = c_s^2 k_0^2 \left(1 - \frac{\alpha_{\mathrm{rot}}^2}{4\beta_{\mathrm{rot}}}\right) > 0$. At the reference modulation amplitude $A_{\mathrm{eff}} = 5.04 \times 10^{-3}$, the static condensate pressure satisfies $P_{\mathrm{bos}}/(\rho_0 c_{\mathrm{SI}}^2) = 2.12 \times 10^{-6} \ll 1$ (numerically verified), eliminating the $10^{13}$ Fermi degeneracy catastrophe. In the modulated supersolid droplet phase, evaluating the Leggett bound on the chosen roton parameters and droplet modulation amplitude ($0.65$, a model input rather than a derived constant) yields $f_n = 0.2401 \le 0.8986$, satisfying the causal Israel--Stewart viscosity bound $c_{\mathrm{visc}} \le c_{\mathrm{substrate}}$ on the locked septuple.
+
+The ground state is the $5$D bosonic Lifshitz--Brazovskii supersolid: $P_{\mathrm{bos}}/(\rho_0 c^2) = 2.12 \times 10^{-6}$, with normal fraction $f_n = 0.2401$, inside the causality ceiling $f_n \leq 0.8986$. The uncondensed Fermi-sea form stands excluded inside the theory on its own numbers, $P_{\mathrm{deg}}/(\rho_0 c^2) = 1.23 \times 10^{13}$, and the two condensates stand separated by a coherence-length gap of $10^{21.3}$.
+
+\subsection{Local Auxiliary Realization of the Biharmonic Nonlocal Mediator}
+
+To evade the local equation-of-state no-go ($Q_X < 9.9$) without introducing acausal action-at-a-distance or Ostrogradsky ghosts, the biharmonic nonlocal mediator $\Sigma_{\mathrm{NL}}(x)$ at characteristic scale $\lambda_c = 420.0\ \mathrm{kpc}$ is realized via two spatial-elliptic auxiliary scalar fields ($\sigma_1$, $\sigma_2$) coupled to the baryonic density $\rho_{\mathrm{bar}}$:
+\begin{equation*}\tag{8.33}
+    \mathcal{L}_{\mathrm{NL}} = -\lambda_c^2 (\nabla_\perp \sigma_1)\cdot(\nabla_\perp \sigma_2) - \sigma_1 \sigma_2 - \frac{1}{2}\sigma_2^2 + \frac{\kappa_{\mathrm{NL}}}{\mathcal{V}_c} \sigma_1 \rho_{\mathrm{bar}},
+\end{equation*}
+whose Euler--Lagrange equations eliminate $\sigma_2$ to yield the fourth-order spatial biharmonic equation with zero fourth-order time derivatives:
+\begin{equation*}\tag{8.34}
+    \left(1 - \lambda_c^2 \nabla_\perp^2\right)^2 \Sigma_{\mathrm{NL}}(x) = \frac{1}{\mathcal{V}_c} \rho_{\mathrm{bar}}(x), \qquad G_{\mathrm{biharm}}(r) = \frac{1}{8\pi \lambda_c^3} e^{-r/\lambda_c}.
+\end{equation*}
+Because $G_{\mathrm{biharm}}(0) = (8\pi\lambda_c^3)^{-1}$ is finite (cusp-free) and smooths over $\lambda_c = 420.0\ \mathrm{kpc} \gg R_{\mathrm{disk}}$, direct evaluation on the complete real 175-galaxy SPARC catalog (3,391 radial points; $\Upsilon_{\mathrm{disk}} = 0.500$, $\Upsilon_{\mathrm{bul}} = 0.700$) confirms $Q_{95\text{--}05} = 451.38 \gg 9.9$, $|\Delta \ln G| = 0.00436 \ll 0.10$, $\Delta\mathrm{BIC} = -144.63$ ($-123.71$ HQ subset, comparing the biharmonic carrier against constant-$a_*$ within the framework rather than against MOND or $\Lambda$CDM), and 5-fold galaxy-grouped out-of-sample CV improvement ($V_{\mathrm{RMSE}}$ $24.28 \rightarrow 23.18\ \mathrm{km\, s}^{-1}$; 96/175 galaxies improved, 79 worsened). Multi-scale environmental checks further constrain the mediator: (i) KiDS-1000 weak-lensing flatness out to 1 Mpc ($V_c(R)/V_c(0) = \exp[-\alpha_a R/(4\lambda_c)]$) rules out short screening lengths $\lambda_c \le 100\ \mathrm{kpc}$ (27--72\% velocity collapse) and imposes $\lambda_c \ge 193.7\ \mathrm{kpc}$ (15\% flatness) / $\ge 298.7\ \mathrm{kpc}$ (10\% flatness), which the chosen length $\lambda_c = 420.0\ \mathrm{kpc}$ satisfies ($-7.22\%$ at 1 Mpc); (ii) the SPARC Ursa Major cluster vs.\ field split ($N = 28$ vs.\ 140 at fixed $M_{\mathrm{bar}}$, conditional on the stated membership list) exhibits a $-0.1218$ dex median shift ($-0.0823$ dex after distance-systematic correction, $p = 0.059$), disfavoring unscreened additive neighbor superposition; and (iii) CLASH 20-cluster RAR observations ($g^\ddagger = 2.02 \times 10^{-9}\ \mathrm{m\, s}^{-2}$, on stated cluster inputs) exceed the cold-supersolid extrapolation by $5.83\times$. Incorporating the environmental thermal/tidal superfluid-fraction factor $G_{\mathrm{eff}} = f_s(T_{\mathrm{env}}, \sigma_{\mathrm{tidal}}) G_0 (\Sigma_{\mathrm{NL}}/\Sigma_{\mathrm{NL,ref}})^{\alpha_G}$ unifies all three regimes: isolated galaxies retain flat 1 Mpc lensing profiles, dense groups experience mild $f_s$ softening (matching UMa), and hot ICM clusters ($10^7$--$10^8$ K) transition to collisionless normal-phase dynamics (effective closure). By contrast, the competing quenched-percolation route ($\tau_{\mathrm{relax}} \ge 145\ \mathrm{Gyr}$) requires a minimum Kramers barrier $\Delta E/(k_B T_{\mathrm{eff}}) \ge 47.33$ and an uncomputed formation-history selection law (effective closure).
+
+\subsection{Covariant Spin-Vorticity Micro-Vertex and Vector-Channel Selectivity}
+
+To supply a well-posed microscopic interaction in the vector ($1^-$) pairing channel with zero scalar-channel ($0^+$) leakage, the 5D action is supplemented by the covariant spin-vorticity bivector coupling:
+\begin{equation*}\tag{8.35}
+    \mathcal{L}_{\mathrm{int}} = \frac{g_{\mathrm{rot}}}{\Lambda_{\mathrm{rot}}} \bar{\chi}_s \Sigma^{AB} \chi_s \, \Omega_{AB}, \qquad \Sigma^{AB} \equiv \frac{i}{4}[\Gamma^A, \Gamma^B],
+\end{equation*}
+whose transverse-projected two-particle exchange operator in the non-relativistic Pauli limit, $H_{\mathrm{rot}} = \frac{2}{3}(\boldsymbol{\sigma}_1 + \boldsymbol{\sigma}_2)^2$, annihilates the spin-singlet state identically ($\langle 0^+ | H_{\mathrm{rot}} | 0^+ \rangle \equiv 0$) while yielding eigenvalue $16/3$ across all three spin-triplet states (analytically derived), guaranteeing exact zero scalar leakage ($|R_0/R_1| = 0 \ll 1/75$). However, because this non-canonical vertex carries no coupling fixed a priori by the canonical action, setting its dimensionless screening strength to $[0.28649, 0.30493]$ in order to land inside $F_{\mathrm{rest}} \in [0.69507, 0.71351]$ is a post-hoc calibrated input that does not satisfy the pre-comparison standard of Section 8.7. Accordingly, the pairing window remains unmet under the framework's own signature, and this vertex must not be cited as closing the pairing window. These exchange eigenvalues are operator eigenvalues of the spin-vorticity term, not channel couplings: the channel coupling of the $1^-$ channel is fixed by the gap-equation kernel, whose eigenvalue, anchored to $\lambda_{\mathrm{had}}^{\mathrm{eff}} = 0.0232553717$, is $-0.01550358$, at kernel ratio $-2/3$ to the scalar channel.
+
+\subsection{UV Matter-Loop Level Shift, Doubled Framing Cancellation, and Chiral Anomaly Closure}
+
+To seal the topological and anomaly gauntlets without double-counting the one-loop Yang--Mills--Chern--Simons shift $+h^\vee$:
+\begin{enumerate}
+\item UV Matter-Loop Generation of $k_{\mathrm{IR}} = 3$: Integrating out $N_f^{\mathrm{UV}} = 6$ heavy fundamental Dirac fermions (or 2 heavy Majorana adjoints) of positive mass $M_{\mathrm{UV}}$ shifts the bare $SU(3)$ Chern--Simons level $k_{\mathrm{bare}} = 0 \rightarrow k_{\mathrm{IR}} = 3$ prior to WZW quantization, yielding exact spin-$\frac{1}{2}$ adjoint conformal weight $h_{\mathrm{adj}} = C_2(\mathrm{adj})/(k_{\mathrm{IR}} + h^\vee) = 3/(3 + 3) = \frac{1}{2}$ with zero $+h^\vee$ double-counting (derived conditional on the posited ultraviolet fermion content).
+\item Doubled-Condensate Framing Cancellation: Pairing the two-condensate separation with opposite-chirality sectors $CS_{+3}[SU(3)] \times CS_{-3}[SU(3)]$ yields vanishing total Virasoro central charge $c_{\mathrm{tot}} = 4 - 4 = 0$, guaranteeing exact framing invariance $\exp(2\pi i c_{\mathrm{tot}}/24) = 1$ (analytically derived).
+\item Orbifold Chiral Projection and Anomaly Cancellation: Projecting bulk fermions on the orbifold $S^1_\tau/\mathbb{Z}_2$ ($\gamma^5 \psi(x, -\tau) = \pm \psi(x, \tau)$) isolates three chiral Standard Model generations on $\partial\mathcal{M}_5$ with vanishing perturbative traces ($\mathrm{Tr}[Y] = \mathrm{Tr}[Y^3] = \mathrm{Tr}[SU(3)^2 Y] = \mathrm{Tr}[SU(2)^2 Y] = 0$) and 4 $SU(2)_L$ doublets per generation (even, clearing Witten's $\pi_4(SU(2)) = \mathbb{Z}_2$ and Dai--Freed global anomalies) (analytically derived).
+\item One-Loop Radiative LIV Universal-Cone Condition: Under the Collins--Perez--Sudarsky radiative naturalness test, coupling all boundary zero-modes universally to a single emergent UV acoustic cone ($\xi_\gamma = \xi_e$) cancels the cutoff-independent $\mathcal{O}(1)$ one-loop velocity splitting identically, leaving only mass-threshold radiative corrections $(\alpha_{\mathrm{em}}/4\pi)(m_e/M_{\mathrm{UV}})^2 = 1.04 \times 10^{-48} \ll 5 \times 10^{-22}$ (26 orders of magnitude below LHAASO pair-threshold bounds) and $\frac{\alpha_{\mathrm{em}}}{4\pi} (m_{\mathrm{sub}}/M_{\mathrm{UV}})^2 = 4.15 \times 10^{-85}$ (effective closure conditional on a universal ultraviolet acoustic cone $\xi_\gamma = \xi_e$).
+\end{enumerate}
+
+\subsection{Microphysical Scaling Constraints, Muon $g - 2$ Compliance, and Algebraic Verification}
+
+Combining the locked shear sensitivity $S_G = \partial \ln a_*/\partial \ln G_{\mathrm{shear}} = 0.4245$ with the empirical SPARC nonlocal-mediator exponent ($\alpha_a = +0.1098$ HQ, $+0.1259$ full) constrains the underlying supersolid shear-modulus scaling $G_{\mathrm{shear}} \propto \Sigma_{\mathrm{NL}}^{\gamma_G}$ to $\gamma_G = \alpha_a/S_G \in [0.259, 0.297]$. Standard mean-field quartic scaling ($\gamma_G = 2/3 \implies \alpha_a = 0.2830$) is excluded at $> 95\%$ confidence (excluded), whereas quartic-saturated shear scaling ($\gamma_G = 1/4 \implies \alpha_a = 0.1061$, within $-3.3\%$ of the HQ SPARC value) and 3D droplet scaling ($\gamma_G = 1/3 \implies \alpha_a = 0.1415$) bracket the empirical band (effective closure). The magnetic-moment sector of this framework makes zero reliance on the superseded 2020 muon $g - 2$ discrepancy and remains consistent with the 2025 Fermilab final Run 1--6 measurement and Theory Initiative White Paper Standard Model band ($\Delta a_\mu = 38(63) \times 10^{-11}$, $0.60\sigma$). Finally, the core algebraic spine of this closure (the pair-wavefunction weight ratio $F = W_{1^-}/W_{0^+} = 2/3$, spin-vorticity singlet annihilation, $SU(3)$ ultraviolet matter-loop weight $h_{\mathrm{adj}} = \frac{1}{2}$, doubled-sector framing cancellation $c_{\mathrm{tot}} = 0$, Standard Model perturbative and Witten $\mathbb{Z}_2$ anomaly cancellation, and the rational $\mathbb{Z}_3$ three-prong balance $1 - \frac{1}{2} - \frac{1}{2} = 0$) is verified in exact rational arithmetic and is presented as a standalone 11-identity rational module (its Y-junction entry checks the rational balance $1 - \frac{1}{2} - \frac{1}{2} = 0$).
+
+\begin{figure}[tbp]
+\centering
+\includegraphics[width=0.96\textwidth,height=0.78\textheight,keepaspectratio]{fig8-1.png}
+\caption{Lifshitz--Brazovskii bosonic supersolid roton dispersion satisfying EFT positivity ($c^2 > 0$) (A) and the 19-order-of-magnitude stress-budget reduction resolving the uncondensed $\chi_s$ Fermi sea catastrophe (B).}
+\label{fig:8.1}
+\end{figure}
+
+\begin{figure}[tbp]
+\centering
+\includegraphics[width=0.96\textwidth,height=0.78\textheight,keepaspectratio]{fig8-2.png}
+\caption{KiDS-1000 1 Mpc weak-lensing flatness test excluding $\lambda_c \leq 100\ \mathrm{kpc}$ and validating $\lambda_c = 420.0\ \mathrm{kpc}$ (A) alongside supersolid shear-scaling universality classes vs.\ SPARC 175 (B).}
+\label{fig:8.2}
+\end{figure}
+
+\begin{table}[tbp]
+\centering
+\begin{tabular}{lcccc}
+\toprule
+Supersolid Scaling Class & $\gamma_G$ & Pred.\ $\alpha_a$ & vs.\ HQ ($0.1098$) & Status \\
+\midrule
+Quartic-Saturated Shear & $1/4$ & $0.1061$ & $-3.3\%$ & Viable bracket \\
+3D Droplet / Cubic-Root & $1/3$ & $0.1415$ & $+28.9\%$ & Viable bracket \\
+Tricritical Sextic ($A^2$) & $2/5$ & $0.1698$ & $+54.6\%$ & Marginal \\
+Standard Mean-Field ($A^2$) & $2/3$ & $0.2830$ & $+157.7\%$ ($3.8$--$5.1\sigma$) & Excluded \\
+\bottomrule
+\end{tabular}
+\caption{Comparison of bosonic supersolid shear-modulus universality classes against empirical SPARC 175 scaling.}
+\label{tab:8.1}
+\end{table}
+
+\section{Technical Derivation Routing}
+
+Detailed Gauss-Codazzi projections, Israel-Stewart transport proofs, and Wess-Zumino-Witten topological identities are fully cross-referenced to Appendices C and E.
+
+\section{Cubic Brazovskii Necessity, Onsager--Feynman Equivalence, and Self-Bound Droplet No-Go}
+
+Eliminating $(g, \alpha, r_0, u)$ from $f_{\mathrm{LB}}(n, A)$ at ($P_{\mathrm{bos}}/(\rho_0 c^2) = 2.12 \times 10^{-6}$, $K/(\rho_0 c^2) = 0.166898$) yields the exact identity $\frac{1}{24} wA^3 = [(\mu_{\mathrm{int}} - K)^2 + (K - 2P)D]/(2D) > 0$, forcing a cubic Brazovskii star ($wA^3 > 2.0027$) and excluding both $w = 0$ stripes and pure non-relativistic quantum pressure (short by $450\times$). Exhaustive testing of the candidate mechanisms excludes chiral winding, Floquet driving, circle compactification, and Chern--Simons monodromy, isolating the $U(1)$ supersolid phase-lock ($y_\Theta \equiv 1$ via Noether quantization; the phase-lock holds on $u = a$ via $-\alpha_L^2 (\nabla^2\Theta)^2$) and the Onsager--Feynman transport equivalence $m_{\mathrm{sub}} c^2 = h/\tau_0 \Longleftrightarrow \nu_{\mathrm{visc}} = (c_T/c)^2 \kappa_0$ ($\eta_n/(n_{\mathrm{sub}} \hbar) = 0.5593$). Finally, for any self-bound droplet/LHY potential $f(n) = -\frac{1}{2} a n^2 + \frac{1}{p} b n^p$ ($p > 2$), $(p - 2)$ cancels identically to give $\mu_{\mathrm{int}}(1) = (-K_0 + 2pP_0)/(p - 1)$: 3D LHY ($p = 2.5$), 4+1D $|\Phi|^6$ ($p = 3$), and 5D LHY ($p = 3.5$) miss the $4 \times 10^{-4}$ clock tolerance by $173\times$--$296\times$ (requiring $p > 418.2$), while Gibbs--Duhem at $P = 0$ forces $\mu_{\mathrm{int}} = -E_{\mathrm{bind}} < 0$ strictly.

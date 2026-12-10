@@ -1,0 +1,139 @@
+\chapter{The Electromagnetoacoustic Force}
+
+\section{Operator Projection Map}
+
+In the low-energy boundary limit, five-dimensional substrate topology, four-dimensional metric curvature, and effective $U(1)$ electromagnetism connect through a single exterior-calculus chain:
+\begin{equation*}\tag{9.1}
+M^{(3)} \xrightarrow{\iota_n} S^{(2)} = \frac{1}{2} S_{\mu\nu} dx^\mu \wedge dx^\nu \xrightarrow{\delta_\Omega} F^{(2)} \xrightarrow{\nabla_\nu} J_Q^\mu,
+\end{equation*}
+where $\iota_n$ is interior contraction with the unit spacelike boundary normal $n^A$ ($n^A n_A = 1$) and $\delta_\Omega = 1/64$ is the Clifford rank-reduction factor derived in Section 9.3. Every observable electromagnetic field equation is inherited from the closure and antisymmetry of $M^{(3)}$ rather than postulated as an unrelated sector.
+
+\section{Bulk Trivector, Spin-Vorticity Bivector, and Charge Projection}
+
+The 5D bulk rotational carrier is the closed 3-form:
+\begin{equation*}\tag{9.2}
+M^{(3)} = \frac{1}{3!} W_{ABC} dX^A \wedge dX^B \wedge dX^C, \qquad dM^{(3)} = 0.
+\end{equation*}
+Decomposing coordinates near the 4D boundary $\partial\mathcal{M}_5$ into tangential indices $\mu, \nu \in \{0, 1, 2, 3\}$ and normal coordinate $\tau$ ($n^A = \delta^A_\tau$), interior contraction isolates the tangential antisymmetric spin-vorticity bivector $S^{(2)}$:
+\begin{equation*}\tag{9.3}
+S^{(2)} \equiv \iota_n M^{(3)} = S_{\mu\nu} dx^\mu \wedge dx^\nu, \qquad S_{\mu\nu} = n^A W_{A\mu\nu} = -S_{\nu\mu}.
+\end{equation*}
+Applying Cartan's magic formula $\mathcal{L}_n M^{(3)} = d(\iota_n M^{(3)}) + \iota_n (dM^{(3)})$ with $dM^{(3)} = 0$ and static fiber symmetry ($\mathcal{L}_n M^{(3)} = 0$ on the zero-mode boundary) immediately enforces boundary closure:
+\begin{equation*}\tag{9.4}
+dS^{(2)} = 0 \iff \partial_{[\lambda} S_{\mu\nu]} = 0.
+\end{equation*}
+Identifying the projected field strength $F_{\mu\nu} \propto \delta_\Omega S_{\mu\nu}$ therefore yields the homogeneous Maxwell Bianchi identities ($\nabla \cdot \mathbf{B} = 0$ and Faraday's law $\nabla \times \mathbf{E} + \partial_t \mathbf{B} = 0$) identically. The observable electric charge scalar $Q$ enclosed by an oriented 2-surface $\Sigma_2$ is the rank-reduced flux:
+\begin{equation*}\tag{9.5}
+    Q[\Sigma_2] \equiv \delta_\Omega \int_{\Sigma_2} *_3 (\iota_{\hat{u}} S^{(2)}),
+\end{equation*}
+which reduces in an adapted orthonormal boundary frame to $Q = \delta_\Omega \int_{\Sigma_3} W_{\hat{0}\hat{1}\hat{2}}\, d^3x$. Because the soliton core is regularized at finite radius $a_e > 0$ (Section 3.4), the classical point-charge electrostatic self-energy divergence is cut off naturally at the core scale.
+
+\section{Normalized Depletion Constant \& Clifford Rank Reduction}
+
+\textbf{Theorem 9.1 (Clifford Rank-Reduction Theorem).} \textit{The universal charge depletion constant $\delta_\Omega = (1/2)^6 = 1/64 = 0.015625$ is the exact dimensional projection factor mapping the 8-component spinor bundle over the 6-dimensional real Clifford algebra $C\ell(6, \mathbb{R})$ of the extended phase-space manifold $T_X \mathcal{M}_6$ onto the observable 4-dimensional Dirac boundary spinor space $C\ell(4, \mathbb{R})$.}
+
+Proof via Spinor Projection Operators. Let $\Gamma_1, \Gamma_2, \dots, \Gamma_6$ denote the generators of $C\ell(6, \mathbb{R})$ satisfying the Clifford anti-commutation relations:
+\begin{equation*}\tag{9.6}
+    \{ \Gamma_i, \Gamma_j \} = 2 \delta_{ij} \mathbb{I}_8, \qquad i, j \in \{1, \dots, 6\},
+\end{equation*}
+acting on the 8-dimensional minimal spinor space $\Delta_6 \simeq \mathbb{C}^4 \simeq \mathbb{R}^8$. The dimensional reduction from the 6-dimensional bulk phase-space to the 4-dimensional spacetime boundary proceeds via six orthogonal reflection involutions along the normal and fiber directions. For each generator $\Gamma_k$, the corresponding chiral projector is:
+\begin{equation*}\tag{9.7}
+    \mathcal{P}_k = \frac{\mathbb{I}_8 + \Gamma_k}{2}, \qquad \mathcal{P}_k^2 = \mathcal{P}_k, \qquad \mathrm{Tr}(\mathcal{P}_k) = 4.
+\end{equation*}
+Because the generators anti-commute, the projectors along mutually orthogonal reflection hyperplanes commute in pairs on the invariant product bundle. The complete dimensional reduction projector is:
+\begin{equation*}\tag{9.8}
+    \mathcal{P}_{\mathrm{rank}} = \prod_{k=1}^6 \mathcal{P}_k = \prod_{k=1}^6 \left( \frac{\mathbb{I}_8 + \Gamma_k}{2} \right).
+\end{equation*}
+Because each reflection involution $\mathcal{P}_k = (\mathbb{I}_8 + \Gamma_k)/2$ is a half-rank idempotent ($\mathrm{Tr}\, \mathcal{P}_k / \mathrm{Tr}\, \mathbb{I}_8 = 1/2$, with $\det \mathcal{P}_k = 0$), the six independent normal-and-fiber projections multiply their normalized trace weights cleanly:
+\begin{equation*}\tag{9.9}
+\begin{aligned}
+\delta_\Omega \equiv \prod_{k=1}^6 \frac{\mathrm{Tr}(\mathcal{P}_k)}{\mathrm{Tr}(\mathbb{I}_8)} = \frac{\mathrm{Tr}(\mathcal{P}_{\mathrm{rank}})}{\mathrm{Tr}(\mathbb{I}_8)} = \prod_{k=1}^6 \left( \frac{1}{2} \right) = \left( \frac{1}{2} \right)^6 = \frac{1}{64} = 0.015625,
+\end{aligned}
+\end{equation*}
+with $\mathrm{Tr}(\mathcal{P}_{\mathrm{rank}}) = 8/64 = 1/8$ on the 8-dimensional spinor space. This projects the 5D bulk vorticity 3-form $W_{\hat{0}\hat{1}\hat{2}}$ into observable 4D electric charge:
+\begin{equation*}\tag{9.10}
+    Q = \delta_\Omega \int_{\Sigma_3} W_{\hat{0}\hat{1}\hat{2}} \, d^3x.
+\end{equation*}
+Electric charge is thus derived as the rank-reduced topological flux of the 5D substrate continuum.
+
+\section{Projected Gauge Current and Covariant Conservation}
+
+Defining the effective electromagnetic 4-current as the covariant divergence of the antisymmetric spin-vorticity bivector, $J_Q^\mu \equiv \nabla_\nu S^{\nu\mu}$, its four-divergence vanishes identically on any torsion-free metric:
+\begin{equation*}\tag{9.11}
+\nabla_\mu J_Q^\mu = \nabla_\mu \nabla_\nu S^{\nu\mu} = \frac{1}{2}[\nabla_\mu, \nabla_\nu] S^{\nu\mu} = \frac{1}{2}\left( R^\nu{}_{\lambda\mu\nu} S^{\lambda\mu} + R^\mu{}_{\lambda\mu\nu} S^{\nu\lambda} \right) \equiv 0,
+\end{equation*}
+where the Ricci contractions $R_{\lambda\mu} S^{\lambda\mu} = 0$ vanish identically by symmetry of $R_{\lambda\mu}$ against antisymmetry of $S^{\lambda\mu}$. Thus charge conservation $\nabla_\mu J_Q^\mu = 0$ is a geometric identity independent of the equation of state, while $dS^{(2)} = 0$ strictly excludes isolated magnetic monopoles ($\nabla \cdot \mathbf{B} = 0$).
+
+\section{Cone Separation, Acoustic Guidance, and Breakdown Scale}
+
+A central falsifiable commitment of the framework is strict separation between the electromagnetic light cone ($c_{\mathrm{EM}} \equiv c_{\mathrm{SI}}$) and the bulk substrate acoustic cones ($c_s = 0.4085\, c_{\mathrm{SI}}$, $c_{\mathrm{substrate}} = 0.2983\, c_{\mathrm{SI}}$). Transverse electromagnetic zero-modes propagate along the projected 4D metric null cone without dispersion at low energies, whereas substrate pressure gradients exert an additional ponderomotive guidance force on charged solitons inside high-density plasmas. In dielectric gases, macroscopic electrical breakdown recovers the standard Paschen law $V_B = Bpd/\{\ln(Apd) - \ln[\ln(1 + 1/\gamma_{\mathrm{se}})]\}$, while nonlinear substrate modifications to vacuum electrodynamics enter only above the ultraviolet cutoff scale $M_{\mathrm{UV}} c_{\mathrm{substrate}}$ (far beyond the Schwinger critical field $E_S = m_e^2 c_{\mathrm{SI}}^3/(e\hbar) = 1.32 \times 10^{18}\ \mathrm{V\, m}^{-1}$).
+
+\section{Projected Scattering Vertex and Torsional Birefringence}
+
+Incorporating the ultraviolet core form factor $F(q^2) = \exp[-|q^2|/(M_{\mathrm{UV}} c_{\mathrm{substrate}})^2]$ ($q = p' - p$) into a gauge-preserving electromagnetic vertex requires the longitudinal Ball--Chiu completion:
+\begin{equation*}\tag{9.12}
+\Gamma_{\mathrm{GTH}}^\mu(p', p) = iQ \left[ \gamma^\mu F(q^2) + (1 - F(q^2)) \frac{q^\mu (\gamma \cdot q)}{q^2} \right].
+\end{equation*}
+Contracting directly with $q_\mu$ cancels $F(q^2)$ identically:
+\begin{equation*}\tag{9.13}
+\begin{aligned}
+q_\mu \Gamma_{\mathrm{GTH}}^\mu(p', p) &= iQ \left[ (\gamma \cdot q) F(q^2) + (1 - F(q^2)) (\gamma \cdot q) \right] = iQ (\gamma \cdot p' - \gamma \cdot p) \\
+&= Q \left[ S_0^{-1}(p') - S_0^{-1}(p) \right],
+\end{aligned}
+\end{equation*}
+preserving the exact Ward--Takahashi identity at all momentum transfers. For $|q^2| \ll (M_{\mathrm{UV}} c_{\mathrm{substrate}})^2$, $F(q^2) = 1 - \mathcal{O}(|q^2|/M_{\mathrm{UV}}^2 c_{\mathrm{substrate}}^2)$, so low-energy precision QED observables (lepton anomalous magnetic moments, Lamb shift, and Bhabha scattering) are inherited from the standard Maxwell--Dirac limit rather than re-derived from knot geometry. Finally, coupling the Clifford projection factor $\delta_\Omega = 1/64$ to the one-loop matching residual $\delta_{\mathrm{loop}} = 0.0204061$ through the Nieh--Yan torsional operator yields the chiral gravitational-wave birefringence coefficient $\beta_{\mathrm{biref}} = \delta_\Omega \delta_{\mathrm{loop}} = 3.1884 \times 10^{-4}$, corresponding to a fractional speed splitting $|\Delta v_{\mathrm{GW}}/c| = 1.09 \times 10^{-44}$ (29 orders of magnitude below the GW170817 bound; a consistency pass rather than a discriminating test).
+
+\begin{figure}[tbp]
+\centering
+\includegraphics[width=0.88\textwidth,height=0.78\textheight,keepaspectratio]{fig9-1.png}
+\caption{Dimensional rank-reduction hierarchy from the 6D real Clifford algebra $C\ell(6, \mathbb{R})$ to the projected 4D electromagnetic $U(1)$ sector ($\delta_\Omega = 1/64$).}
+\label{fig:9.1}
+\end{figure}
+
+\begin{figure}[tbp]
+\centering
+\includegraphics[width=0.88\textwidth,height=0.78\textheight,keepaspectratio]{fig9-2.png}
+\caption{Spin-vorticity bivector exchange eigenvalues demonstrating exact annihilation of the $0^+$ spin-singlet channel ($\langle H_{\mathrm{rot}} \rangle = 0$) and uniform enhancement ($16/3$) across the $1^-$ triplet.}
+\label{fig:9.2}
+\end{figure}
+
+\begin{table}[tbp]
+\centering
+\begin{tabular}{lll}
+\toprule
+Algebraic / Projection Quantity & Value & Origin \\
+\midrule
+Clifford Rank-Reduction Factor $\delta_\Omega$ & $1/64 = 0.015625$ & $C\ell(6, \mathbb{R}) \to C\ell(4, \mathbb{R})$ \\
+Birefringence Coefficient $\beta_{\mathrm{biref}}$ & $\delta_\Omega \delta_{\mathrm{loop}} = 3.1884 \times 10^{-4}$ & Nieh--Yan torsional coupling \\
+Pair-Wavefunction Weight Ratio $F$ & $F = W_{1^-}/W_{0^+} = 2/3$ (exact; a ratio of pair-wavefunction weights, not a coupling) & Pair-wavefunction weights \\
+Vector ($1^-$) Kernel Eigenvalue & $-0.01550358$ (kernel ratio $-2/3$ to the $0^+$ channel) & Gap-equation kernel, anchored to $\lambda_{\mathrm{had}}^{\mathrm{eff}} = 0.0232553717$ \\
+Spin-Vorticity Scalar Leakage $|R_0/R_1|$ & $0$ (exact; threshold $< 1/75$) & Singlet annihilation $(\boldsymbol{\sigma}_1 + \boldsymbol{\sigma}_2)|0^+\rangle = 0$ \\
+\bottomrule
+\end{tabular}
+\caption{Clifford rank-reduction constants and pairing-channel selectivity invariants.}
+\label{tab:9.1}
+\end{table}
+
+\begin{table}[tbp]
+\centering
+\begin{tabular}{ll}
+\toprule
+Gauge / Topological Identity & Verification Condition \\
+\midrule
+Electromagnetic Ward--Takahashi & $q_\mu \Gamma_{\mathrm{GTH}}^\mu(p', p) = Q[S_0^{-1}(p') - S_0^{-1}(p)]$ \\
+Topological Current Conservation & $\nabla_\mu J_{\mathrm{top}}^\mu = \nabla_\mu \nabla_\nu S^{\nu\mu} \equiv 0$ \\
+$SU(3)$ UV Matter-Loop Level Shift & $N_f^{\mathrm{UV}} = 6 \implies k_{\mathrm{IR}} = 3$, $h_{\mathrm{adj}} = 3/(3 + 3) = 1/2$ \\
+Doubled Framing & $CS_{+3}[SU(3)] \times CS_{-3}[SU(3)] \implies c_{\mathrm{tot}} = 4 - 4 = 0$ \\
+\bottomrule
+\end{tabular}
+\caption{Gauge, anomaly, and topological framing identities governing the projected force sector.}
+\label{tab:9.2}
+\end{table}
+
+\section{Projection Hierarchy and Consistency Scope}
+
+Assembling Sections 9.1--9.6 establishes a closed, five-stage geometric hierarchy connecting bulk topology to boundary forces:
+\begin{equation*}\tag{9.14}
+M^{(3)} \xrightarrow{\iota_n} S^{(2)} \xrightarrow{\delta_\Omega\, *_3\, \iota_{\hat{u}}} Q \xrightarrow{\nabla_\nu} J_Q^\mu \xrightarrow{\mathrm{Israel}} S_{\mu\nu}^\partial.
+\end{equation*}
+Every conservation law in this chain ($dS^{(2)} = 0$, $\nabla_\mu J_Q^\mu = 0$, $q_\mu \Gamma_{\mathrm{GTH}}^\mu = Q[S_0^{-1}(p') - S_0^{-1}(p)]$, and $c_{\mathrm{tot}} = 0$ framing invariance) holds as an exact algebraic or differential identity (Table 9.2), while all coupling magnitudes inherit the empirical scale calibrations established in Chapter 7.

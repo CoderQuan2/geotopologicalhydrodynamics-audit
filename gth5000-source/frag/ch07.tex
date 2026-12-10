@@ -1,0 +1,144 @@
+\part{Model Inputs, Numerical Closure, and Results}
+
+\chapter{Parameter Map and Operational Estimation}
+
+\section{Main-Body Model-Input Role}
+
+The operational estimation architecture evaluates observational residuals across all physical channels against the identical constitutive state septuple $\Theta_{\mathrm{native}} = (\Muv, \Mir, \rho_0, K, \Gshear, \tau_0, \eta_n)$. No per-galaxy, per-cluster, or per-epoch tuning is admitted.
+
+The parameter classification is strictly partitioned into:
+\begin{enumerate}
+\item \textbf{Primitive Constitutive Septuple:} The seven immutable SI mechanical coordinates of $\Theta_{\mathrm{native}}$.
+\item \textbf{Topological Branch Invariants:} The trefoil ropelength $\mathcal{R}(3_1) = 32.743883$ and compactification ratio $\Lambda_e = 5.207 \times 10^{21}$.
+\item \textbf{Matched and Imported Coupling Moduli:} $\Geff = \Gmodel(1 + \dloop)$ (empirical matching residual), $a_0$ (empirically imported; the formula $\frac{1}{2\pi}\frac{\Mir c^3}{\hbar} = 7.39 \times 10^{-11}$ does not reproduce the used value and is withdrawn), $\dOmega = 1/64$, and $\rhomax = (2\alpha\kappa)^{-1}$.
+\item \textbf{Observational Nuisance Parameters:} Instrument beam kernels, galaxy distance uncertainties $D_g$, inclinations $i_g$, and stellar population synthesis mass-to-light priors $\Upsilon_{\mathrm{disk}}, \Upsilon_{\mathrm{bulge}}$.
+\end{enumerate}
+
+\section{Observable-to-Parameter Inversions}
+
+Every physical parameter connects to empirical observables via deterministic inversion maps:
+\begin{equation*}\tag{7.1}
+\Muv = \left[ \frac{3\pi\hbar\cs(1 + \dloop)}{4 G_N} \right]^{1/2},
+\end{equation*}
+\begin{equation*}\tag{7.2}
+\Mir = \frac{2\pi\hbar a_0}{\cSI^3},
+\end{equation*}
+\begin{equation*}\tag{7.3}
+\rho_0 = \frac{\Gshear}{\csub^2} = \frac{K}{\cs^2},
+\end{equation*}
+\begin{equation*}\tag{7.4}
+\rhomax = \frac{1}{2\alpha\kappa} \approx 9.901 \times 10^{18}\ \mathrm{kg\ m^{-3}}.
+\end{equation*}
+The $\Mir$ map above is the relation withdrawn in the classification: evaluated on the locked septuple it returns $2.950 \times 10^{-69}$ kg against the septuple's $1.8184 \times 10^{-69}$ kg. $\Mir$ is a primitive of the septuple, not an output of $a_0$, and the map is retained only to mark the withdrawal.
+
+\textbf{Explicit Logarithmic Jacobian and Rank-Deficiency Proof.} Let $x = (\ln\rho_0, \ln K, \ln\Gshear, \ln\cs, \ln\csub, \ln\Muv, \ln\Mir, \ln\tau_0)^\top \in \mathbb{R}^8$ denote the logarithmic state vector. Assembling the six independent structural relations among these eight quantities --- $c_s^2 = K/\rho_0$, $c_{\mathrm{substrate}}^2 = \Gshear/\rho_0$, fixed Poisson ratio $K/\Gshear = 15/8$, fixed gravitational matching $c_s/\Muv^2 = \mathrm{const}$, fixed mass hierarchy $\Mir/\Muv = \mathrm{const}$, and fixed relaxation clock $\tau_0 = \mathrm{const}$ --- gives the $6 \times 8$ logarithmic Jacobian matrix:
+\begin{equation*}\tag{7.5}
+J_{\ln} = \begin{pmatrix}
+-1 & 1 & 0 & -2 & 0 & 0 & 0 & 0 \\
+-1 & 0 & 1 & 0 & -2 & 0 & 0 & 0 \\
+0 & 1 & -1 & 0 & 0 & 0 & 0 & 0 \\
+0 & 0 & 0 & 1 & 0 & -2 & 0 & 0 \\
+0 & 0 & 0 & 0 & 0 & -1 & 1 & 0 \\
+0 & 0 & 0 & 0 & 0 & 0 & 0 & 1
+\end{pmatrix}.
+\end{equation*}
+Direct row reduction proves $\mathrm{rank}(J_{\ln}) = 6$ and $\mathrm{nullity}(J_{\ln}) = 8 - 6 = 2$, with exact integer null-space basis vectors:
+\begin{equation*}\tag{7.6}
+e_1 = (1, 1, 1, 0, 0, 0, 0, 0)^\top, \qquad e_2 = (-4, 0, 0, 2, 2, 1, 1, 0)^\top.
+\end{equation*}
+Vector $e_1$ is the uniform elastic rescaling $(\rho_0, K, \Gshear) \mapsto \lambda(\rho_0, K, \Gshear)$ at fixed speeds and masses; vector $e_2$ is the density--sound-speed slide $\rho_0 \mapsto \mu^{-4}\rho_0$, $(\cs, \csub) \mapsto \mu^2(\cs, \csub)$, $(\Muv, \Mir) \mapsto \mu(\Muv, \Mir)$ at fixed elastic moduli and fixed $G_N$. Because every internal relation is invariant along both $e_1$ and $e_2$, no algebraic inversion internal to the theory can determine the absolute scale. The constitutive septuple is therefore a calibrated two-parameter scale family anchored empirically at the reference boundaries.
+
+\section{Channel Residuals and Nuisance Partition}
+
+Observational residuals are evaluated across every channel with $\Theta_{\mathrm{native}}$ held strictly fixed and all astrophysical nuisance parameters $\nu = (D_g, i_g, \Upsilon_{\mathrm{disk}}, \Upsilon_{\mathrm{bulge}})$ partitioned explicitly from the physical parameters:
+\begin{equation*}\tag{7.7}
+\begin{aligned}
+R_{\mathrm{SPARC},i} &= \frac{V_{\mathrm{obs}}(r_i) - V_{\mathrm{model}}(r_i; \Theta_{\mathrm{native}}, \nu_g)}{\delta V_{\mathrm{obs}}(r_i)}, \qquad R_{H,k} = \frac{H_{\mathrm{data}}(z_k) - H_{\mathrm{obs}}(z_k)}{\delta H(z_k)}, \\
+R_{\mathrm{GW},n} &= \frac{h_{\mathrm{data}}(t_n) - h_{\mathrm{model}}(t_n)}{\sigma_h(t_n)}.
+\end{aligned}
+\end{equation*}
+In the SPARC galactic sector, two distinct evaluation protocols are maintained and never conflated: (i) the fixed-$\Upsilon_*$ baseline ($\Upsilon_{\mathrm{disk}} = 0.500$, $\Upsilon_{\mathrm{bulge}} = 0.700$, zero per-galaxy tuning, giving median $\bar{\chi}^2 = 10.54$ and mean $35.88$), and (ii) the marginalized-$\Upsilon_*$ fit (giving median $\bar{\chi}^2 = 1.82$ by profiling over per-galaxy stellar mass-to-light ratios).
+
+\section{Grand Covariance and Likelihood Architecture}
+
+The joint residual vector stacks all empirical channels into a block-structured covariance matrix combining diagonal measurement errors $C_0$ with correlated systematic uncertainties propagated through the Jacobian $J_{\mathrm{sys}} = \partial d_{\mathrm{model}}/\partial\nu$:
+\begin{equation*}\tag{7.8}
+\Delta d(\Theta) \equiv \begin{pmatrix} \Delta d_{\mathrm{SPARC}} \\ \Delta d_{\mathrm{Cluster}} \\ \Delta d_{\mathrm{GW}} \\ \Delta d_{\mathrm{morph}} \\ \Delta d_H \end{pmatrix}, \qquad C_{\mathrm{joint}} = C_0 + J_{\mathrm{sys}} C_{\mathrm{sys}} J_{\mathrm{sys}}^T.
+\end{equation*}
+Within each galactic rotation curve, finite radio-beam resolution introduces an off-diagonal radial correlation kernel
+\begin{equation*}\tag{7.9}
+C_{ij}^{(g)} = \delta V_i \delta_{ij} + (f_{\mathrm{beam}}\, \delta V_i\, \delta V_j) \exp\left[ -\frac{(r_i - r_j)^2}{2 l_{\mathrm{beam}}^2} \right],
+\end{equation*}
+with $l_{\mathrm{beam}} = 0.85$ kpc and $f_{\mathrm{beam}} = 0.35$. The joint log-likelihood incorporates the logarithmic interior barrier penalty $P_{\mathrm{inad}}(\Theta) = -\mu_B \sum_b \ln[1 - 2\alpha\kappa\rho_b]$ enforcing $\rho_b < \rhomax$:
+\begin{equation*}\tag{7.10}
+-2 \ln \mathcal{L}_{\mathrm{joint}} = \Delta d^T C_{\mathrm{joint}}^{-1} \Delta d + \ln\det C_{\mathrm{joint}} + N_{\mathrm{data}} \ln(2\pi) + 2 P_{\mathrm{inad}}(\Theta).
+\end{equation*}
+
+\section{Model-Selection Criteria and Evaluation Discipline}
+
+Competing internal parameterizations (such as constant-$a_*$ versus the biharmonic carrier $\Sigma_{\mathrm{NL},420}$) are adjudicated by three simultaneous quantitative criteria:
+\begin{enumerate}
+\item \textbf{Information-Criterion Penalty:} $\Delta\mathrm{BIC} = \Delta(-2\ln L) + \Delta k \ln N_{\mathrm{data}}$ evaluated strictly within a named comparison class and identical error model (e.g., $\Delta\mathrm{BIC} = -144.63$ on $N = 3{,}391$ SPARC points comparing the biharmonic carrier against constant-$a_*$ within the framework).
+\item \textbf{Out-of-Sample Cross-Validation:} Five-fold galaxy-grouped cross-validation (splitting by whole galaxies rather than individual radii so no galaxy appears in both training and test folds), requiring out-of-sample $V_{\mathrm{RMSE}}$ reduction ($24.28 \to 23.18\ \mathrm{km\ s^{-1}}$).
+\item \textbf{Admissibility and Global Lock:} Positive-definiteness of $C_{\mathrm{joint}}$, finite $P_{\mathrm{inad}}(\Theta)$, and strict invariance of $\Theta_{\mathrm{native}}$ across all observational channels without per-system retuning.
+\end{enumerate}
+
+\begin{figure}[tbp]
+\centering
+\includegraphics[width=0.94\textwidth,height=0.78\textheight,keepaspectratio]{fig7-1.png}
+\caption{Non-circular directed acyclic dependency graph mapping the locked constitutive septuple $\Theta_{\mathrm{native}}$ through internal propagation speeds and causal closure bounds to observational tests.}
+\label{fig:7.1}
+\end{figure}
+
+\begin{table}[tbp]
+\centering\small
+\footnotesize\setlength{\tabcolsep}{4.5pt}\begin{tabularx}{\textwidth}{>{\raggedright\arraybackslash}p{0.32\textwidth}L>{\raggedright\arraybackslash}p{0.24\textwidth}}
+\toprule
+\textbf{Constitutive Parameter} & \textbf{Inversion Source / Calibration} & \textbf{Dependency Status} \\
+\midrule
+$\Muv = 2.1570 \times 10^{-8}$ kg & Inverted from CODATA $G_N$ via $\Geff$ & Calibrated (non-circular) \\
+$\rho_0 = 1.0100 \times 10^{-26}\ \mathrm{kg\ m^{-3}}$ & Cosmological substrate background & Calibrated anchor \\
+$K, \Gshear$ ($K/\Gshear = 15/8$) & Acoustic and shear speed separation & Calibrated moduli \\
+$\tau_0 = 12.79$ ms, $\eta_n = 1.03339 \times 10^{-12}\ \mathrm{Pa \cdot s}$ & Viscoelastic relaxation; $f_n \le 0.8986$ & Causal MIS bound \\
+\bottomrule
+\end{tabularx}
+\caption{Observable-to-parameter inversion map and provenance classification.}
+\label{tab:7.1}
+\end{table}
+
+\begin{figure}[tbp]
+\centering
+\includegraphics[width=0.88\textwidth,height=0.78\textheight,keepaspectratio]{fig7-2.png}
+\caption{Logarithmic sensitivity spectrum $|\partial \ln a_* / \partial \ln X|$ demonstrating that the dynamic shear modulus $\Gshear$ (0.4245) dominates galactic acceleration scaling over bulk compression $K$ (0.0760).}
+\label{fig:7.2}
+\end{figure}
+
+\begin{table}[tbp]
+\centering\small
+\footnotesize\setlength{\tabcolsep}{4.5pt}\begin{tabularx}{\textwidth}{>{\raggedright\arraybackslash}p{0.28\textwidth}L}
+\toprule
+\textbf{Structural Class} & \textbf{Representative Relations} \\
+\midrule
+Exact Mathematical Theorems & $a_0 = \sqrt{E\,G_N}$ (form); $F = 2/3$; $\Delta\alpha = 0$; $\beta_4^{\mathrm{ph}} \equiv 0$; $dF^{(4)} \equiv 0$ \\
+Verified Numerics & SPARC 175 $\Delta\mathrm{BIC} = -144.63$ (vs.\ const-$a_*$); $Q_{95\text{--}05} = 451.38$; KiDS $\lambda_c \ge 193.7$ kpc \\
+Calibrated / Effective Inputs & $\Theta_{\mathrm{native}}$, $m_{\mathrm{sub}} = 3.2335 \times 10^{-13}\ \mathrm{eV}/c^2$, $\alpha_a \approx +0.126$, spin-vorticity screening $[0.286, 0.305]$ \\
+Excluded Branches & Uncondensed $\chi_s$ Fermi sea; triangular $3/50$ closure; $\gamma_G = 2/3$ mean-field \\
+\bottomrule
+\end{tabularx}
+\caption{Summary classification separating derived theorems, numerical verifications, calibrated inputs, and excluded branches.}
+\label{tab:7.2}
+\end{table}
+
+\section{Terminal Closure Signatures}
+
+The system is protected against catastrophic failure by five immutable checks:
+\begin{itemize}
+\item Topological continuity check: $dM^{(3)} = 0$ and $\nabla_\mu J_{\mathrm{top}}^\mu = 0$.
+\item Global state invariance: Zero per-channel parameter drifting.
+\item High-frequency elasticity check: Quenched viscosity $\De \gg 1$.
+\item Compact core regularity: $\rho \le \rhomax < \infty$.
+\item Multimessenger speed match: $|c_T - \cSI|/\cSI < 10^{-15}$.
+\item Pairing-window signature: the residual factor of Section 8.7 lies outside $[0.69507, 0.71351]$ for every kernel class in the canonical action; the window stands unmet and the signature is negative by computation.
+\item Scale-rank signature: the inversion system of Section 7.2 is rank-deficient by exactly two; the absolute scale is anchored, not derived.
+\item Vacuum signature: the boundary subtraction of Section 2.4 cannot cancel the bulk vacuum energy; $\rho_{\mathrm{vac}}$ is unpriced by the action.
+\end{itemize}

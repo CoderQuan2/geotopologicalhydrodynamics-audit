@@ -1,0 +1,331 @@
+\part{Axiomatic Foundations and Substrate Mechanics}
+
+\chapter{The Five Laws of Geotopological Hydrodynamics}
+
+\section{Axiomatic Foundations and the 5D Master Variational Principle}
+Geotopological Hydrodynamics is formulated upon a fundamental five-dimensional non-equilibrium action principle:
+\begin{equation*}\tag{1.1}
+    S_{\mathrm{GTH}} = \frac{1}{\Ltau \cSI} \int_{\mathcal{M}_5} d^5X \sqrt{-g_5} \, \mathcal{L}_{\mathrm{GTH}},
+\end{equation*}
+where $X^A = (x^\mu, \tau)$ denotes coordinates on the five-dimensional manifold $\mathcal{M}_5 = \mathcal{M}_4 \times S^1_\tau$. The fifth coordinate $\tau$ represents the canonical proper-time relaxation fiber compactified on a circle of invariant circumference $\Ltau = \hbar / (\Muv c) = 1.6308 \times 10^{-35}\;\mathrm{m}$, related to the observable Planck length $\ell_{\mathrm{P}} = 1.6163 \times 10^{-35}\;\mathrm{m}$ through the metric projection identity:
+\begin{equation*}\tag{1.2}
+    \ell_{\mathrm{P}}^2 = \Ltau^2 \cdot \left[ \frac{3\pi}{4} \left(\frac{\cs}{\cSI}\right) (1 + \dloop) \right].
+\end{equation*}
+The full five-dimensional metric is parameterized in Kaluza-Klein form:
+\begin{equation*}\tag{1.3}
+    ds_5^2 = g_{AB}^{(5)} dX^A dX^B = g_{\mu\nu}^{(4)}(x) dx^\mu dx^\nu + \Phi^2(x) \left( d\tau + \varsigma A_\mu dx^\mu \right)^2,
+\end{equation*}
+where $\Phi(x) \equiv 1$ is the stabilized dilaton field in the low-energy effective vacuum, and $A_\mu$ is the emergent $U(1)$ topological gauge connection. The determinant decomposes as $\sqrt{-g_5} = \Phi \sqrt{-g_4} = \sqrt{-g_4}$.
+
+The total Lagrangian density decomposes into five dynamically coupled sectors:
+\begin{equation*}\tag{1.4}
+    \mathcal{L}_{\mathrm{GTH}} = \mathcal{L}_{\mathrm{cond}} + \mathcal{L}_{\mathrm{el}} + \mathcal{L}_{\mathrm{visc}} + \mathcal{L}_{\mathrm{top}} + \mathcal{L}_{\mathrm{proj}},
+\end{equation*}
+where:
+\begin{equation*}\tag{1.5}
+    \mathcal{L}_{\mathrm{cond}} = -\frac{\hbar^2}{2 m_{\mathrm{sub}}^2} g_5^{AB} (D_A \Psi)^\dagger (D_B \Psi) - V_{\mathrm{cond}}(\rho) - V_{\mathrm{top}}(\rho),
+\end{equation*}
+\begin{equation*}\tag{1.6}
+    \mathcal{L}_{\mathrm{el}} = -\frac{1}{2} K \epsilon_V^2 - \Gshear E_{AB} E^{AB} - \frac{\lambda_B}{4!} \epsilon^{ABCDE} u_A \Omega_{BC} \Omega_{DE},
+\end{equation*}
+\begin{equation*}\tag{1.7}
+    \mathcal{L}_{\mathrm{visc}} = -\frac{\tau_0}{4\eta_{\mathrm{eff}}(x)} \Pi^{AB} \Pi_{AB} - \tau_0 \Pi^{AB} \sigma_{AB} - \frac{1}{2} \tau_0 \zeta_{\mathrm{eff}} \theta^2,
+\end{equation*}
+\begin{equation*}\tag{1.8}
+    \mathcal{L}_{\mathrm{top}} = -\frac{1}{2 \cdot 4!} F_{ABCD}^{(4)} F_{(4)}^{ABCD} - \frac{1}{3!} M_{ABC}^{(3)} J_{\mathrm{top}}^{ABC},
+\end{equation*}
+\begin{equation*}\tag{1.9}
+    \mathcal{L}_{\mathrm{proj}} = \frac{\cSI^4}{16\pi \Geff} R^{(4)} - \frac{1}{4} M_{G,\mathrm{eff}}^2(\nabla\phi) \mathcal{F}_{\mu\nu} \mathcal{F}^{\mu\nu}.
+\end{equation*}
+Here every sector of $\mathcal{L}_{\mathrm{GTH}}$ carries uniform SI energy-density units ($\mathrm{J\,m^{-3}} = \mathrm{Pa}$) so that $S_{\mathrm{GTH}}$ carries action units ($\mathrm{J\cdot s}$) under $d^5X = \cSI\,dt\,d^3x\,d\tau$ and $\int_0^{\Ltau} d\tau = \Ltau$. $\Psi(X) = \sqrt{\rho(X)} e^{i\phi(X)}$ is the macroscopic complex order parameter describing the superfluid vacuum condensate, $\epsilon_V \equiv (\rho - \rho_0)/\rho_0$ is the volumetric compression strain, $E_{AB}$ is the traceless elastic strain tensor, $u^A$ is the dimensionless unit 5-velocity with covariant vorticity 2-form $\Omega_{AB} \equiv \nabla_A u_B - \nabla_B u_A$ (reducing to spatial fluid helicity on constant-$\tau$ rest-frame slices), $\Pi_{AB}$ is the non-equilibrium dissipative shear stress tensor (whose stationary variation yields $\Pi_{AB} = -2\eta_{\mathrm{eff}}\sigma_{AB}$), $M^{(3)}$ is the 3-form topological flux potential with dynamical field strength $F^{(4)} = d M^{(3)}$ (satisfying the Bianchi identity $dF^{(4)} \equiv 0$), and $M_{G,\mathrm{eff}}^2(\nabla\phi)$ is the Chiral Orthogonality Governor.
+
+\section{Constitutive Septuple and Invariant Moduli Separation}
+The irreducible ontology of Geotopological Hydrodynamics is specified by the locked SI state septuple:
+\begin{equation*}\tag{1.10}
+    \Theta_{\mathrm{native}} \equiv (\Muv, \Mir, \rho_0, K, \Gshear, \tau_0, \eta_n).
+\end{equation*}
+The transport time of the septuple is the constitutive transport coefficient
+\[
+\tau_0 = 12.79\ \mathrm{ms} \quad \text{[constitutive transport coefficient]},
+\]
+with $1/\tau_0 = 78.19\ \mathrm{s}^{-1}$, and the Newtonian viscosity is fixed by $\eta_n = G_{\mathrm{shear}} \cdot \tau_0$ at the ruled $\tau_0$:
+\[
+\eta_n = 1.03339 \times 10^{-12}\ \mathrm{Pa \cdot s}.
+\]
+The mechanical properties of the substrate separate compressive longitudinal transport from transverse shear elasticity:
+\begin{equation*}\tag{1.11}
+    \cs = \sqrt{\frac{K}{\rho_0}} = 1.2247 \times 10^8\;\mathrm{m\;s^{-1}}, \qquad \csub = \sqrt{\frac{\Gshear}{\rho_0}} = 8.9441 \times 10^7\;\mathrm{m\;s^{-1}}.
+\end{equation*}
+The longitudinal sound speed $\cs$ governs acoustic horizon formation and optomechanical pressure trapping, while the transverse shear speed $\csub$ governs the internal elasticity of topological knots. Gravitational wave propagation belongs to the projected tensor sector, whose transverse-traceless zero-mode propagates at $\cSI$. Neither velocity collapses into the speed of light $\cSI = 2.99792458 \times 10^8\;\mathrm{m\;s^{-1}}$, which represents the invariant null cone of the projected macroscopic Einstein-Hilbert metric.
+
+The scale resolution map connects the microscopic UV cutoff to macroscopic gravitational and galactic scales:
+\begin{equation*}\tag{1.12}
+    \Muv = 2.1570 \times 10^{-8}\;\mathrm{kg} \quad (1.21 \times 10^{19}\;\mathrm{GeV}),
+\end{equation*}
+\begin{equation*}\tag{1.13}
+\begin{aligned}
+    \Mir &= 1.8184 \times 10^{-69}\;\mathrm{kg}, \qquad m_{\mathrm{IR}}^{\mathrm{eff}} \equiv k_{\mathrm{IR}} \Mir = 1.8227 \times 10^{-51}\;\mathrm{kg},
+\end{aligned}
+\end{equation*}
+\begin{equation*}\tag{1.14}
+    \Gmodel = \frac{3\pi \hbar \cs}{4 \Muv^2} = 6.5408 \times 10^{-11}\;\mathrm{m^3\;kg^{-1}\;s^{-2}},
+\end{equation*}
+\begin{equation*}\tag{1.15}
+    \Geff = \Gmodel (1 + \dloop) = 6.67430 \times 10^{-11}\;\mathrm{m^3\;kg^{-1}\;s^{-2}} \equiv G_N.
+\end{equation*}
+The $\Muv$ of the constitutive statements is the septuple's calibration mass; the derived ultraviolet bound defines a distinct quantity, $M_{\mathrm{UV}}^{\max} = M_4/4\pi$, and the two are not identified.
+
+\section{Variational Derivation of Law I: Viscoelastic Transition and Israel-Stewart Hyperbolic Causality}
+\textbf{Law 1.1 (The Law of Viscoelastic Transition).} \textit{The physical phase state of the vacuum substrate is governed by the interaction frequency $\omega$ and shear strain rate $\dot{\gamma}$. Cosmological hydrodynamic flow and localized quantum solitons are distinct rheological responses of the same continuous medium, governed by hyperbolic Israel-Stewart relaxation along the proper-time fiber $S^1_\tau$.}
+
+\paragraph{Variational Euler-Lagrange Derivation.}
+Consider the canonical dissipative sector $\mathcal{L}_{\mathrm{visc}}$ of the master action (Eq.~(1.7)), parameterized by the symmetric, traceless dissipative shear tensor $\Pi_{AB}$:
+\begin{equation*}\tag{1.16}
+    S_{\mathrm{visc}}[\Pi] = \int_{\mathcal{M}_5} d^5X \sqrt{-g_5} \left[ -\frac{\tau_0}{4\eta_{\mathrm{eff}}(x)} \Pi^{AB} \Pi_{AB} - \tau_0 \Pi^{AB} \sigma_{AB} - \frac{1}{2}\tau_0 \zeta \theta^2 \right],
+\end{equation*}
+where $\sigma_{AB} \equiv \Delta_A{}^C \Delta_B{}^D \left( \nabla_C u_D + \nabla_D u_C - \frac{2}{3} \theta g_{CD} \right)$ is the kinematic shear tensor, $u^A$ is the five-velocity of the substrate fluid, and $\Delta_{AB} \equiv g_{AB} + u_A u_B$ is the orthogonal spatial projector.
+
+Taking the functional variation with respect to the conjugate stress tensor $\Pi^{AB}$ yields the stationary Navier--Stokes limit with exact sign and factor of two:
+\begin{equation*}\tag{1.17}
+    \frac{\delta S_{\mathrm{visc}}}{\delta \Pi^{AB}} = 0 \implies -\frac{\tau_0}{2\eta_{\mathrm{eff}}(x)} \Pi_{AB} - \tau_0 \sigma_{AB} = 0 \implies \Pi_{AB} = -2\eta_{\mathrm{eff}}(x)\sigma_{AB}.
+\end{equation*}
+Promoting the stationary closure to a dynamical non-equilibrium continuum via convective Lie transport along the fluid flow $u^C \nabla_C$ yields the hyperbolic Israel--Stewart relaxation law:
+\begin{equation*}\tag{1.18}
+    \tau_0 \Delta_A{}^C \Delta_B{}^D \mathcal{L}_u \Pi_{CD} + \Pi_{AB} = -2 \eta_{\mathrm{eff}}(x) \sigma_{AB}.
+\end{equation*}
+This is the canonical Israel-Stewart hyperbolic transport equation derived from the 5D variational principle. Performing a temporal Fourier transform ($\mathcal{L}_u \to -i\omega$) yields the dynamic shear viscosity:
+\begin{equation*}\tag{1.19}
+    \eta_{\mathrm{dyn}}(\omega, x) = \frac{\eta_{\mathrm{phase}}^{\mathrm{eff}}(x)}{1 + (\omega\tau_0)^2}, \qquad \eta_{\mathrm{phase}}^{\mathrm{eff}}(x) = \eta_n \chi_n(x) f_n(x).
+\end{equation*}
+
+\paragraph{Deborah Number Bifurcation.}
+The physical behavior partitions across the Deborah number $\De \equiv \omega \tau_0$:
+\begin{enumerate}
+    \item \textbf{Low-Frequency Hydrodynamic Regime ($\De \ll 1$)}: Viscous relaxation dominates ($\tau_0 \dot{\Pi} \ll \Pi$). The substrate behaves as a dissipative fluid with effective viscosity $\eta \approx \eta_{\mathrm{phase}}^{\mathrm{eff}}$, enabling large-scale cosmological transport and wake relaxation.
+    \item \textbf{High-Frequency Elastic Regime ($\De \gg 1$)}: The relaxation term dominates ($\omega \tau_0 \gg 1$). The constitutive relation integrates to pure Hookean elasticity:
+    \begin{equation*}\tag{1.20}
+        \Pi_{AB} \approx -\frac{2\eta_{\mathrm{eff}}}{\tau_0} E_{AB}, \qquad \frac{\Gshear}{\eta_n/\tau_0} = \frac{8.0797 \times 10^{-11}\;\mathrm{Pa}}{8.9914 \times 10^{-11}\;\mathrm{Pa}} = 0.8986.
+    \end{equation*}
+    In this regime, dissipative loss vanishes identically, and transverse shear waves propagate losslessly at speed $\csub = \sqrt{\Gshear/\rho_0} = 8.9441 \times 10^7\;\mathrm{m\;s^{-1}}$.
+\end{enumerate}
+
+\paragraph{Cauchy Well-Posedness and Subluminal Causality.}
+The characteristic propagation speed $v_{\mathrm{char}}$ of the shear stress perturbations satisfies the hyperbolic dispersion relation:
+\begin{equation*}\tag{1.21}
+    v_{\mathrm{char}}^2 = \frac{\csub^2}{1 + \omega^2 \tau_0^2} \le \csub^2 < \cSI^2.
+\end{equation*}
+Because $\csub < \cSI$, the characteristic cones lie strictly inside the Einstein-Hilbert null cone, guaranteeing strict subluminal causality, Hadamard stability, and the complete elimination of parabolic instantaneous action-at-a-distance.
+
+\section{Variational Derivation of Law II: Topological Conservation and the No-Tear Theorem}
+\textbf{Law 1.2 (The Law of Topological Conservation and the No-Tear Theorem).} \textit{Under admissible finite-energy evolution, the five-dimensional substrate continuum cannot puncture, tear, or develop singular voids. Topological winding and circulation are strictly conserved, changing only via pairwise creation of compensating anti-winding sectors.}
+
+\paragraph{Variational Euler-Lagrange Derivation.}
+The topological sector is described by the 3-form gauge field $M^{(3)}$ with action:
+\begin{equation*}\tag{1.22}
+    S_{\mathrm{top}}[M^{(3)}] = \int_{\mathcal{M}_5} \left[ -\frac{1}{2} F^{(4)} \wedge \star F^{(4)} - M^{(3)} \wedge \star J_{\mathrm{top}}^{(3)} \right], \qquad F^{(4)} = d M^{(3)}.
+\end{equation*}
+Varying the action with respect to the 3-form potential $M^{(3)}$:
+\begin{equation*}\tag{1.23}
+    \frac{\delta S_{\mathrm{top}}}{\delta M^{(3)}} = 0 \implies d \star F^{(4)} = \star J_{\mathrm{top}}^{(3)}.
+\end{equation*}
+In the vacuum ground state, the field strength vanishes on-shell ($F^{(4)} = d M^{(3)} = 0$). Taking the exterior derivative of the Bianchi identity:
+\begin{equation*}\tag{1.24}
+    d(d M^{(3)}) \equiv 0 \implies d M^{(3)} = 0.
+\end{equation*}
+In dual 4-vector notation on the physical boundary, the topological current is $J_{\mathrm{top}}^\mu = \frac{1}{3!} \epsilon^{\mu\nu\alpha\beta} M_{\nu\alpha\beta}$. The closure $d M^{(3)} = 0$ translates identically to covariant current conservation:
+\begin{equation*}\tag{1.25}
+    \nabla_\mu J_{\mathrm{top}}^\mu = 0.
+\end{equation*}
+
+\paragraph{Homology and Topological Invariance.}
+The topological winding number across any closed 3-cycle $\Sigma_3$ is given by:
+\begin{equation*}\tag{1.26}
+    N_{\mathrm{top}}(\Sigma_3) = \int_{\Sigma_3} M^{(3)} \in \mathbb{Z}.
+\end{equation*}
+For any two homologous spatial bounding 3-surfaces $\Sigma_3^{(1)}$ and $\Sigma_3^{(2)}$ enclosing a 4-volume $\Omega_4$ ($\partial\Omega_4 = \Sigma_3^{(2)} - \Sigma_3^{(1)}$), Stokes' theorem enforces:
+\begin{equation*}\tag{1.27}
+    N_{\mathrm{top}}(\Sigma_3^{(2)}) - N_{\mathrm{top}}(\Sigma_3^{(1)}) = \int_{\Omega_4} d M^{(3)} = 0.
+\end{equation*}
+
+\paragraph{Topological Winding Conservation and Core Admissibility (No-Tear Statement).}
+Under the Bianchi closure $dM^{(3)} = 0$ ($\nabla_\mu J_{\mathrm{top}}^\mu = 0$), the integer winding number $N_{\mathrm{top}} \in \mathbb{Z}$ of an isolated soliton is strictly conserved along any smooth, finite-action evolution on the non-vanishing condensate manifold. Varying the condensate kinetic action with respect to $\rho$ yields the Bohmian quantum kinetic potential (units of energy, $\mathrm{J}$):
+\begin{equation*}\tag{1.28}
+    Q_B = -\frac{\hbar^2}{2 m} \frac{\nabla^2\sqrt{\rho}}{\sqrt{\rho}}.
+\end{equation*}
+For the vortex core profile $\sqrt{\rho(r)} \propto r / \sqrt{r^2 + a^2}$ ($\rho \propto r^2/(r^2+a^2)$), the radial quantum-kinetic integral evaluates to a finite constant strictly independent of the core radius $a$ (the $a^4$ profile factor cancels $1/(4a^4)$ identically), while the exterior azimuthal kinetic energy per unit length is $(\rho_0/2)\ln[(R^2+a^2)/a^2]$ --- finite at the core and diverging only logarithmically in the system size $R$, not as an unwinding energy barrier. Accordingly, the No-Tear persistence result rests on two explicit pillars: (i) exact topological winding conservation ($dM^{(3)} = 0$) forbidding smooth unwinding of an isolated defect, and (ii) the admissibility hypothesis that the bulk condensate density remains bounded away from non-isolated zeros ($\rho \ge \rho_{\min} > 0$ outside quantized vortex cores; Proposition~3.1).
+
+\section{Variational Derivation of Law III: Induced Macroscopic Curvature and the Sakharov-Abram Principle}
+\textbf{Law 1.3 (The Sakharov-Abram Principle of Induced Gravity).} \textit{Spacetime curvature is the coarse-grained, long-wavelength elastic response of the vacuum substrate generated by integrating out microscopic quantum fluctuations. Classical General Relativity emerges as the one-loop effective action of the underlying continuum.}
+
+\paragraph{Variational Euler-Lagrange Derivation.}
+The total quantum effective action of the spacetime metric $g_{\mu\nu}^{(4)}$ is obtained by integrating out the microscopic substrate fluctuations $\delta\Psi$ in the path integral:
+\begin{equation*}\tag{1.29}
+    e^{i \Gamma_{\mathrm{eff}}[g]} = \int \mathcal{D}(\delta\Psi) \, \exp\left( i S_{\mathrm{GTH}}[g, \Psi_0 + \delta\Psi] \right).
+\end{equation*}
+Expanding to second order in fluctuations yields the one-loop effective action:
+\begin{equation*}\tag{1.30}
+    W_{\mathrm{1L}}[g] = -\frac{i}{2} \ln \det \mathcal{D}_g = -\frac{1}{2} \int_{k_{\mathrm{UV}}^{-2}}^\infty \frac{ds}{s} f_{\mathrm{reg}}(s, k_{\mathrm{UV}}) \, \mathrm{Tr}\left[ e^{-s \mathcal{D}_g} \right],
+\end{equation*}
+where $\mathcal{D}_g \equiv -c_{\mathrm{sub}}^2 \Box_g + E(x)$ is the second-order fluctuation operator on curved 4-space, and $f_{\mathrm{reg}}$ is the optimized Litim cutoff regulator.
+
+Applying the Seeley-DeWitt-Gilkey heat-kernel expansion:
+\begin{equation*}\tag{1.31}
+    \mathrm{Tr}\left[ e^{-s \mathcal{D}_g} \right] = \frac{1}{(4\pi c_{\mathrm{sub}}^2 s)^2} \int d^4x \sqrt{-g} \left[ a_0 + a_2 (c_{\mathrm{sub}}^2 s) + a_4 (c_{\mathrm{sub}}^2 s)^2 + \mathcal{O}(s^3) \right].
+\end{equation*}
+Substituting this expansion into the proper-time integral yields the induced gravitational action:
+\begin{equation*}\tag{1.32}
+    W_{\mathrm{1L}}[g] = \int d^4x \sqrt{-g} \left[ -2\Lambda_{\mathrm{ind}} + \frac{\cSI^3}{16\pi \Geff} R^{(4)} + c_2 R^2 + \dots \right],
+\end{equation*}
+where the induced gravitational coupling is:
+\begin{equation*}\tag{1.33}
+    \frac{\cSI^3}{16\pi \Geff} = \frac{a_2 k_{\mathrm{UV}}^2}{32\pi^2 c_{\mathrm{sub}}^2} \implies \Geff = \frac{3\pi \hbar \cs}{4 \Muv^2} (1 + \dloop) \equiv G_N.
+\end{equation*}
+
+\paragraph{Emergence of the Einstein Field Equations.}
+Taking the functional variation with respect to the macroscopic metric $g^{\mu\nu}$:
+\begin{equation*}\tag{1.34}
+    \frac{\delta \Gamma_{\mathrm{eff}}}{\delta g^{\mu\nu}} = 0 \implies \frac{2}{\sqrt{-g}} \frac{\delta W_{\mathrm{1L}}}{\delta g^{\mu\nu}} + T_{\mu\nu}^{\mathrm{matter}} = 0.
+\end{equation*}
+Evaluating the functional derivative of the induced Einstein-Hilbert term:
+\begin{equation*}\tag{1.35}
+    \frac{2}{\sqrt{-g}} \frac{\delta}{\delta g^{\mu\nu}} \int d^4x \sqrt{-g} \frac{\cSI^3}{16\pi \Geff} R^{(4)} = -\frac{\cSI^4}{8\pi \Geff} G_{\mu\nu}^{(4)},
+\end{equation*}
+which yields identically:
+\begin{equation*}\tag{1.36}
+    G_{\mu\nu}^{(4)} = \frac{8\pi \Geff}{\cSI^4} T_{\mu\nu}^{\mathrm{matter}}.
+\end{equation*}
+Spacetime curvature is thus derived as the macroscopic elastic equilibrium equation of the vacuum substrate.
+
+\section{Variational Derivation of Law IV: Superfluid Phase Screening and the Chiral Orthogonality Governor}
+\textbf{Law 1.4 (Chiral Orthogonality and Beltrami-Tisza Phase Screening).} \textit{Macroscopic wake tension, local Keplerian closure, and transverse gauge radiation are dynamically decoupled by the orthogonal splitting between a force-free Beltrami condensate, a screened normal dissipative fraction, and the Chiral Orthogonality Governor.}
+
+\paragraph{Variational Euler-Lagrange Derivation.}
+Decomposing the complex order parameter into density and phase $\Psi = \sqrt{\rho} e^{i\phi}$, the kinetic term becomes:
+\begin{equation*}\tag{1.37}
+    \mathcal{L}_{\mathrm{kin}} = -\frac{1}{2} \rho g^{\mu\nu} \nabla_\mu \phi \nabla_\nu \phi - \frac{1}{2} g^{\mu\nu} \nabla_\mu \sqrt{\rho} \nabla_\nu \sqrt{\rho}.
+\end{equation*}
+Varying the action with respect to the phase field $\phi(x)$:
+\begin{equation*}\tag{1.38}
+    \frac{\delta S_{\mathrm{GTH}}}{\delta \phi} = 0 \implies \nabla_\mu \left( \rho g^{\mu\nu} \nabla_\nu \phi \right) + \frac{\partial \mathcal{L}_{\mathrm{leak}}}{\partial \phi} = 0.
+\end{equation*}
+In the absence of dissipative leakage, this reduces to the covariant continuity equation $\nabla_\mu (\rho v^\mu) = 0$, where $v_\mu \equiv \frac{\hbar}{m} \nabla_\mu \phi$ is the irrotational superfluid velocity.
+
+\paragraph{The Chiral Orthogonality Governor.}
+The interaction between acoustic scalar phase gradients $\nabla\phi$ and transverse $SU(2)$ gauge fields $\mathcal{F}_{\mu\nu}$ is governed by:
+\begin{equation*}\tag{1.39}
+\begin{aligned}
+    \mathcal{L}_{\mathrm{leak}} &= -\frac{1}{4} M_{G,\mathrm{eff}}^2(\nabla\phi) \mathcal{F}_{\mu\nu} \mathcal{F}^{\mu\nu}, \qquad M_{G,\mathrm{eff}}^2(\nabla\phi) \equiv \frac{M_G^2}{1 + \ell_{\mathrm{leak}}^2 h^{ij} \nabla_i\phi \nabla_j\phi}.
+\end{aligned}
+\end{equation*}
+Varying with respect to the gauge field $A_\mu$:
+\begin{equation*}\tag{1.40}
+    \nabla_\mu \left( M_{G,\mathrm{eff}}^2(\nabla\phi) \mathcal{F}^{\mu\nu} \right) = J_{\mathrm{gauge}}^\nu.
+\end{equation*}
+In high-acceleration or high-gradient environments ($|\nabla\phi| \gg \ell_{\mathrm{leak}}^{-1}$), the effective coupling vanishes asymptotically:
+\begin{equation*}\tag{1.41}
+    \lim_{|\nabla\phi| \to \infty} M_{G,\mathrm{eff}}^2(\nabla\phi) = 0.
+\end{equation*}
+This enforces the strict decoupling of acoustic scalar modes from unobserved transverse vector gauge modes, preventing radiative leakage.
+
+\paragraph{Baryonic Acceleration Phase Screening.}
+The normal dissipative fluid fraction $f_n(x)$ responds dynamically to the local baryonic gravitational acceleration $g_{\mathrm{bar}}(x) = |\nabla\Phi_{\mathrm{bar}}|$:
+\begin{equation*}\tag{1.42}
+    f_n(x) = \exp\left[ -\frac{g_{\mathrm{bar}}(x)^2}{a_0^2} \right], \qquad f_s(x) = 1 - f_n(x),
+\end{equation*}
+where $a_0 = 1.200 \times 10^{-10}\;\mathrm{m\;s^{-2}}$ is the universal boundary acceleration scale, an empirical boundary calibration (the horizon combination $c H_0 / 2\pi$ is of the same order --- $1.04$--$1.13 \times 10^{-10}\;\mathrm{m\;s^{-2}}$ over the current $H_0$ range --- and does not fix the calibrated value). The exact operational phase projector is:
+\begin{equation*}\tag{1.43}
+    \chi_n(x) = \begin{cases} 1, & g_{\mathrm{bar}} \ll a_0 \quad (\text{deep-IR regime: coherent wake generation}), \\ 0, & g_{\mathrm{bar}} \gg a_0 \quad (\text{screened-UV regime: Newtonian recovery}). \end{cases}
+\end{equation*}
+In the Solar System ($g_{\mathrm{bar}} \gg a_0$), $f_n \to 0$ and $\chi_n \to 0$. Dissipation is completely quenched, yielding standard collisionless General Relativity with zero anomalous wake drag. In low-acceleration galactic outskirts ($g_{\mathrm{bar}} \ll a_0$), $f_n \to 1$, activating the coherent boundary wake stress that sustains flat rotation curves.
+
+\section{Variational Derivation of Law V: Geotopological Sonic Horizons and Singularity Prohibition}
+\textbf{Law 1.5 (The Law of Geotopological Sonic Horizons and Singularity Prohibition).} \textit{True infinite gravitational singularities are physically forbidden. An event horizon is a semi-reflective acoustic phase boundary where the inward radial substrate flow speed reaches the local sound speed $|v(r_h)| = \cs$. Central density compaction is bounded by the non-linear logarithmic topological barrier $V_{\mathrm{top}}(\rho)$.}
+
+\paragraph{Variational Euler-Lagrange Derivation.}
+Varying the 5D action with respect to the condensate density field $\rho(X)$:
+\begin{equation*}\tag{1.44}
+    \frac{\delta S_{\mathrm{GTH}}}{\delta \rho} = 0 \implies \frac{1}{2} g^{AB} \nabla_A \phi \nabla_B \phi + V_{\mathrm{cond}}'(\rho) + V_{\mathrm{top}}'(\rho) + Q_B(\rho) + \Phi_{\mathrm{ext}} = 0.
+\end{equation*}
+This is the generalized non-linear Bernoulli-Madelung equation governing gravitational collapse in the substrate.
+
+The logarithmic topological barrier potential is:
+\begin{equation*}\tag{1.45}
+    V_{\mathrm{top}}(\rho) = -\frac{1}{2\kappa} \ln\left( 1 - 2\alpha\kappa\rho \right).
+\end{equation*}
+Evaluating its functional derivative:
+\begin{equation*}\tag{1.46}
+    V_{\mathrm{top}}'(\rho) = \frac{\alpha}{1 - 2\alpha\kappa\rho}.
+\end{equation*}
+As density approaches the critical saturation threshold:
+\begin{equation*}\tag{1.47}
+    \rho \to \rhomax \equiv \frac{1}{2\alpha\kappa} \approx 9.901 \times 10^{18}\;\mathrm{kg\;m^{-3}},
+\end{equation*}
+the topological restoring force diverges:
+\begin{equation*}\tag{1.48}
+    \lim_{\rho \to \rhomax} V_{\mathrm{top}}'(\rho) = +\infty.
+\end{equation*}
+The induced outward thermodynamic restoring pressure gradient:
+\begin{equation*}\tag{1.49}
+    -\nabla P_{\mathrm{top}} = -\rho \nabla V_{\mathrm{top}}'(\rho) = -\frac{2\alpha^2\kappa\rho}{(1 - 2\alpha\kappa\rho)^2} \nabla\rho
+\end{equation*}
+diverges quadratically, producing an insurmountable repulsive barrier that arrests gravitational collapse at a finite maximum density $\rhomax$.
+
+\paragraph{Minimum Core Radius Theorem.}
+Because density cannot exceed $\rhomax$, any collapsed mass $M_c$ forms a regularized non-singular core with minimum radius:
+\begin{equation*}\tag{1.50}
+    R_c \ge \left( \frac{3 M_c}{4\pi \rhomax} \right)^{1/3} > 0.
+\end{equation*}
+For a solar-mass compact object ($M_c = M_\odot$), $R_c \approx 3.63\;\mathrm{km}$, which is strictly enclosed within the acoustic horizon radius $r_h = 2 G M_c / \cs^2 \approx 17.8\;\mathrm{km}$.
+
+\paragraph{Acoustic Painlevé-Gullstrand Metric.}
+In the exterior flow, the inward radial velocity field $v(r) = -\sqrt{2 G M / r}$ defines the effective acoustic line element:
+\begin{equation*}\tag{1.51}
+    ds_{\mathrm{ac}}^2 = -(\cs^2 - v^2) dT^2 + \frac{\cs^2}{\cs^2 - v^2} dr^2 + r^2 d\Omega^2.
+\end{equation*}
+At the acoustic horizon radius $r_h = 2 G M / \cs^2$, the flow speed reaches the sound speed:
+\begin{equation*}\tag{1.52}
+    |v(r_h)| = \cs.
+\end{equation*}
+The horizon is an acoustic trapping surface where outward-propagating phonons cannot escape, regularizing the Penrose-Hawking singularity into a non-singular high-density superfluid core.
+
+\section{Summary: The Variational Spine of Geotopological Hydrodynamics}
+The mathematical architecture connecting the 5D master action to the Five Laws is summarized in Table 1.1.
+
+\begin{figure}[tbp]
+\centering
+\includegraphics[width=0.88\textwidth,height=0.78\textheight,keepaspectratio]{fig1-1.png}
+\caption{Maxwell--Israel--Stewart viscoelastic storage ($G'$) and loss ($G''$) moduli across the Deborah-number transition ($\mathrm{De} = \omega\tau_0 = 1$), separating cosmological hydrodynamic flow from high-frequency elastic solitons.}
+\label{fig:1.1}
+\end{figure}
+
+\begin{figure}[tbp]
+\centering
+\includegraphics[width=0.88\textwidth,height=0.78\textheight,keepaspectratio]{fig1-2.png}
+\caption{Hyperbolic shear-causality admissibility window showing $c_{\mathrm{visc}}(f_n) = \sqrt{f_n\eta_n/(\tau_0\rho_0)} \leq c_{\mathrm{sub}}$ for all condensed states with normal-fluid fraction $f_n \leq 0.8986$.}
+\label{fig:1.2}
+\end{figure}
+
+\begin{figure}[tbp]
+\centering
+\includegraphics[width=0.94\textwidth,height=0.78\textheight,keepaspectratio]{fig1-3.png}
+\caption{Architectural flow of the five governing variational laws from the five-dimensional bulk action $\mathcal{M}_4 \times S^1_\tau$ to four-dimensional observational domains.}
+\label{fig:1.3}
+\end{figure}
+
+\begin{table}[htbp]
+\centering
+\small
+\caption{The Variational Architecture of Geotopological Hydrodynamics.}
+\label{tab:1.1}
+\begin{tabularx}{\textwidth}{l p{3.2cm} p{4.2cm} X}
+\toprule
+\textbf{Law} & \textbf{Field Variable} & \textbf{Euler-Lagrange Equation} & \textbf{Physical Consequence} \\
+\midrule
+\textbf{Law I} & Dissipative stress $\Pi_{AB}$ & $\tau_0 \mathcal{L}_u \Pi_{AB} + \Pi_{AB} = -2\eta_{\mathrm{eff}} \sigma_{AB}$ & Maxwell-Debye relaxation; $\De = \omega\tau_0$ bifurcation; subluminal causality ($c_{\mathrm{visc}} \le \csub < \cSI$, $f_n \le 0.8986$). \\
+\textbf{Law II} & 3-form gauge field $M^{(3)}$ & $d M^{(3)} = 0 \implies \nabla_\mu J_{\mathrm{top}}^\mu = 0$ & Quantized winding $N_{\mathrm{top}} \in \mathbb{Z}$; topological persistence under $dM^{(3)}=0$ and non-vanishing bulk density. \\
+\textbf{Law III} & Metric tensor $g^{\mu\nu}$ & $\frac{2}{\sqrt{-g}}\frac{\delta W_{\mathrm{1L}}}{\delta g^{\mu\nu}} = -\frac{\cSI^4}{8\pi\Geff} G_{\mu\nu}$ & Emergent Sakharov gravity; $\Geff = \Gmodel(1 + \dloop) \equiv G_N$ from 1-loop fluctuation trace. \\
+\textbf{Law IV} & Order parameter phase $\phi$ & $\nabla_\mu(\rho g^{\mu\nu}\nabla_\nu\phi) + \frac{\partial\mathcal{L}_{\mathrm{leak}}}{\partial\phi} = 0$ & Chiral Orthogonality Governor suppresses leakage; baryonic screening $f_n = \exp(-g_{\mathrm{bar}}^2/a_0^2)$. \\
+\textbf{Law V} & Condensate density $\rho$ & $\frac{1}{2}(\nabla\phi)^2 + V_{\mathrm{top}}'(\rho) + Q_B = -\Phi_{\mathrm{ext}}$ & Divergent barrier $V_{\mathrm{top}}'(\rho) \to \infty$ bounds $\rho < \rhomax$; non-singular acoustic cores ($R_c > 0$). \\
+\bottomrule
+\end{tabularx}
+\end{table}

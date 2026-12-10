@@ -1,0 +1,132 @@
+\chapter{Viscoelastic Memory and Cosmological Transport}
+
+\section{Viscoelastic Frequency Response and Phase Lag}
+
+Under harmonic shear forcing $\sigma^{\mu\nu}(t) = \sigma_0^{\mu\nu} e^{-i\omega t}$, the causal relaxation operator $(\tau_0 \partial_t + 1)$ generates a complex frequency-dependent dynamic viscosity $\eta^*(\omega)$:
+\begin{equation*}\tag{5.1}
+\eta^*(\omega) = \frac{\eta_{\mathrm{phase}}^{\mathrm{eff}}}{1 - i\omega\tau_0} = \frac{\eta_{\mathrm{phase}}^{\mathrm{eff}}}{1 + \omega^2\tau_0^2} + i\,\frac{\omega\tau_0\,\eta_{\mathrm{phase}}^{\mathrm{eff}}}{1 + \omega^2\tau_0^2} \equiv \eta'(\omega) + i\,\eta''(\omega),
+\end{equation*}
+where $\eta'(\omega)$ governs dissipative energy loss and $\eta''(\omega)$ governs reversible elastic storage. The loss tangent and phase lag $\delta$ between applied strain rate and induced shear stress follow directly:
+\begin{equation*}\tag{5.2}
+\tan\delta \equiv \frac{\eta''(\omega)}{\eta'(\omega)} = \omega\tau_0 = \De.
+\end{equation*}
+With the constitutive transport coefficient $\tau_0 = 12.79\ \mathrm{ms}$ ($1.2790 \times 10^{-2}\ \mathrm{s}$), the crossover frequency lies at $\omega_c = 1/\tau_0 = 78.1861\ \mathrm{rad/s}$ ($f_c = 12.4437\ \mathrm{Hz}$). In compact-object ringdowns ($f_{220} = 251.6\ \mathrm{Hz}$), $\mathrm{De} = \omega\tau_0 = 20.2191 \gg 1$, so the response is elastic and dissipation is suppressed by $1/(1 + \mathrm{De}^2) = 2.4402 \times 10^{-3}$. Conversely, at galactic orbital frequencies ($\omega \sim 10^{-15}\ \mathrm{s}^{-1}$), $\omega\tau_0 = 1.279 \times 10^{-17} \ll 1$ is negligible; large-scale disc warps and trailing wake asymmetries therefore cannot be sourced by local $\tau_0$ phase lag and instead require a separate macroscopic or nonlocal gravitational response.
+
+\section{Israel--Stewart Closure and Hyperbolic Causality Bound}
+
+In first-order Navier--Stokes hydrodynamics ($\tau_0 \to 0$), transverse momentum perturbations obey a parabolic diffusion equation whose signal speed diverges at short wavelengths. Relativistic causality requires promoting $\Pi^{\mu\nu}$ to an independent dynamical tensor obeying the hyperbolic Israel--Stewart relaxation equation derived in Chapter 1:
+\begin{equation*}\tag{5.3}
+\tau_0 \Delta^\mu{}_\alpha \Delta^\nu{}_\beta u^\lambda \nabla_\lambda \Pi^{\alpha\beta} + \Pi^{\mu\nu} = -2\eta_{\mathrm{phase}}^{\mathrm{eff}}(x)\sigma^{\mu\nu}, \qquad \Delta^{\mu\nu} = g^{\mu\nu} + \frac{u^\mu u^\nu}{\csub^2}.
+\end{equation*}
+The Israel--Stewart relaxation time of this closure is the constitutive transport coefficient itself, $\tau_\pi \equiv \tau_0 = 12.79\ \mathrm{ms}$, and the Newtonian viscosity entering the causality bound below is $\eta_n = G_{\mathrm{shear}} \cdot \tau_0 = 1.03339 \times 10^{-12}\ \mathrm{Pa \cdot s}$. Linearizing the transverse momentum balance $\rho_0 \partial_t v_\perp + \partial_x \Pi_{\perp x} = 0$ together with $\tau_0 \partial_t \Pi_{\perp x} + \Pi_{\perp x} = -\eta_{\mathrm{phase}}^{\mathrm{eff}} \partial_x v_\perp$ yields the damped telegrapher equation:
+\begin{equation*}\tag{5.4}
+\tau_0 \frac{\partial^2 v_\perp}{\partial t^2} + \frac{\partial v_\perp}{\partial t} = \frac{\eta_{\mathrm{phase}}^{\mathrm{eff}}}{\rho_0} \frac{\partial^2 v_\perp}{\partial x^2},
+\end{equation*}
+whose high-frequency wavefront propagates at the characteristic shear speed
+\begin{equation*}\tag{5.5}
+c_{\mathrm{visc}}^2 = \frac{\eta_{\mathrm{phase}}^{\mathrm{eff}}}{\tau_0 (\rho_0 + p/\csub^2)} \approx \frac{f_n \eta_n}{\tau_0 \rho_0}.
+\end{equation*}
+Evaluated at the unscreened normal viscosity ($f_n = 1$), $\sqrt{\eta_n/(\tau_0\rho_0)} = 9.4352 \times 10^7\ \mathrm{m\ s^{-1}} = 1.0549\,\csub$, which would exceed the elastic shear cone $\csub = 8.9441 \times 10^7\ \mathrm{m\ s^{-1}}$. Enforcing $c_{\mathrm{visc}} \le \csub$ therefore imposes the exact normal-fraction hyperbolicity ceiling
+\begin{equation*}\tag{5.6}
+f_n \le \frac{\Gshear \tau_0}{\eta_n} = 0.8986,
+\end{equation*}
+which is automatically respected in the modulated supersolid phase ($f_n = 0.2401$, Chapter 8) and guarantees strictly subluminal causality ($c_{\mathrm{visc}} \le \csub < \cSI$) across all admissible states.
+
+\section{Retarded Volterra Memory Kernel}
+
+For linear perturbations in the fluid rest frame, the differential relaxation operator $D_t \equiv \tau_0 \partial_t + 1$ admits the unique retarded Green's function $G_{\mathrm{ret}}(t - s) = \tau_0^{-1} e^{-(t-s)/\tau_0} \Theta(t - s)$, satisfying $(\tau_0 \partial_t + 1)G_{\mathrm{ret}}(t - s) = \delta(t - s)$ and unit normalization $\int_0^\infty G_{\mathrm{ret}}(u)\,du = 1$. Inverting the Israel--Stewart equation therefore yields the exact Volterra memory integral:
+\begin{equation*}\tag{5.7}
+\Pi_n^{\mu\nu}(t) = -2\eta_n \int_{-\infty}^t K(t - s)\, \chi_n(s) f_n(s) \sigma_n^{\mu\nu}(s)\, ds, \qquad K(u) \equiv \frac{1}{\tau_0} e^{-u/\tau_0} \Theta(u).
+\end{equation*}
+Because $K(u)$ is strictly causal ($K(u) = 0$ for $u < 0$) and decays exponentially on the relaxation timescale $\tau_0 = 12.79\ \mathrm{ms}$, historical strain rates separated by $\Delta t \gg \tau_0$ are exponentially forgotten, while the instantaneous limit $\tau_0 \to 0$ recovers $K(u) \to \delta(u)$ and the local Navier--Stokes stress $\Pi_n^{\mu\nu} = -2\eta_{\mathrm{phase}}^{\mathrm{eff}} \sigma_n^{\mu\nu}$.
+
+\section{The Cosmological Expansion Law}
+
+Evaluating the projected 4D effective Einstein equations (Section 2.6) on a spatially homogeneous and isotropic Friedmann--Lema\^itre--Robertson--Walker (FLRW) metric $ds^2 = -c_{\mathrm{SI}}^2 dt^2 + a^2(t)[dr^2/(1 - kr^2) + r^2 d\Omega^2]$ yields the background Friedmann equation:
+\begin{equation*}\tag{5.8}
+H_{\mathrm{bg}}^2(z) = \left( \frac{\dot{a}}{a} \right)^2 = \frac{8\pi\Geff}{3} (\rho_{\mathrm{GK}} + \rho_{\mathrm{ph}}) - \frac{k c_{\mathrm{SI}}^2}{a^2} + \frac{\Lambda_{\mathrm{curv}} c_{\mathrm{SI}}^2}{3},
+\end{equation*}
+where $\rho_{\mathrm{GK}}$ is the non-relativistic topological soliton (matter) density, $\rho_{\mathrm{ph}}$ is the relativistic acoustic phonon (radiation) density, and $\Lambda_{\mathrm{curv}} = 8\pi\Geff \rho_{\Lambda,\mathrm{ind}}/c_{\mathrm{SI}}^2$. Including the projected non-equilibrium transport attenuation yields the effective expansion rate:
+\begin{equation*}\tag{5.9}
+H_{\mathrm{obs}}(z) = H_{\mathrm{bg}}(z) + \alpha_{\mathrm{att}}(z), \qquad \alpha_{\mathrm{att}}(z) = \dOmega Y_{\mathrm{tr}}(z),
+\end{equation*}
+where $\dOmega = 1/64$ is the Clifford rank-reduction constant and $Y_{\mathrm{tr}}(z) = \nu_{\mathrm{tr}}/l_c^2$ (with effective transport diffusivity $\nu_{\mathrm{tr}}$ in $\mathrm{m^2\,s^{-1}}$ and characteristic length $l_c$ in $\mathrm{m}$) is the composite transport rate in $\mathrm{s^{-1}}$. As documented in Appendix A (Table A.3), the per-bin attenuation amplitudes $\hat{\alpha}_{\mathrm{att}}$ are phenomenological accommodations to cosmic-chronometer bins rather than a zero-parameter derivation of $H_0$.
+
+\section{Coupled Continuity Equations and Era Transitions}
+
+Covariant conservation of the total macroscopic stress-energy tensor, $\nabla_\mu (T_{\mathrm{GK}}^{\mu\nu} + T_{\mathrm{ph}}^{\mu\nu}) = 0$, splits on the FLRW background into the coupled two-fluid continuity system:
+\begin{equation*}\tag{5.10}
+\dot{\rho}_{\mathrm{GK}} + 3H\rho_{\mathrm{GK}} = -\Gamma_{\mathrm{mix}},
+\end{equation*}
+\begin{equation*}\tag{5.11}
+\dot{\rho}_{\mathrm{ph}} + 4H\rho_{\mathrm{ph}} = +\Gamma_{\mathrm{mix}},
+\end{equation*}
+with internal constitutive exchange rate $\Gamma_{\mathrm{mix}} = Y_{\mathrm{tr}}(\rho_{\mathrm{GK}} - \rho_{\mathrm{ph}})$. Summing the two equations cancels $\Gamma_{\mathrm{mix}}$ identically, guaranteeing exact total energy conservation $\dot{\rho}_{\mathrm{tot}} + 3H(\rho_{\mathrm{tot}} + P_{\mathrm{tot}}/c_{\mathrm{SI}}^2) = 0$. Defining the dimensionless coupling ratio $\epsilon_{\mathrm{tr}}(z) \equiv Y_{\mathrm{tr}}(z)/H(z)$, the exact eigenmode perturbation shifts the dilution exponents by $O(\epsilon_{\mathrm{tr}})$:
+\begin{equation*}\tag{5.12}
+\rho_{\mathrm{GK}}(a) \propto a^{-3-\epsilon_{\mathrm{tr}}}, \qquad \rho_{\mathrm{ph}}(a) \propto a^{-4+\epsilon_{\mathrm{tr}}} \qquad (\epsilon_{\mathrm{tr}} \ll 1).
+\end{equation*}
+Preserving standard radiation-to-matter equality ($z_{\mathrm{eq}} \approx 3400$) and the baryon--photon sound horizon $r_s(z_d)$ at recombination ($z_* \approx 1090$) therefore requires the high-redshift decoupling bound $Y_{\mathrm{tr}}(z)/H(z) \ll 10^{-2}$ for $z \gtrsim 10^3$, under which $\rho_{\mathrm{GK}} \propto a^{-3}$ and $\rho_{\mathrm{ph}} \propto a^{-4}$ recover standard cosmological background scaling.
+
+\section{Cosmological Redshift, Distances, and Horizon Tracking}
+
+Consistent with the cone-separation commitment of Chapter 10, electromagnetic radiation propagates on the emergent Einstein light cone at speed $\cSI$ (not the acoustic speed $\cs$) across the expanding FLRW metric of Section 5.4. Cosmological redshift is therefore purely geometric, $1 + z = a(t_0)/a(t_e)$, preserving $(1 + z)$ supernova time dilation and Tolman surface-brightness scaling identically. In a spatially flat background ($k = 0$), the comoving radial distance $\chi(z)$, luminosity distance $d_L(z)$, and angular-diameter distance $d_A(z)$ obey exact Etherington distance-duality reciprocity:
+\begin{equation*}\tag{5.13}
+\chi(z) = \int_0^z \frac{\cSI\, dz'}{H_{\mathrm{obs}}(z')}, \qquad d_L(z) = (1 + z)\chi(z), \qquad d_A(z) = \frac{\chi(z)}{1 + z} = \frac{d_L(z)}{(1 + z)^2}.
+\end{equation*}
+Under the Hubble-radius boundary condition $\epsilon_{\Lambda,\mathrm{ind}}(z) \propto H(z)$, the effective galactic screening scale tracks the expansion rate as $a_0(z) = a_0(0)\,H(z)/H_0$ (quantified in Table 5.1 and Figure 5.1), reaching $a_0(z = 2) = 3.56 \times 10^{-10}\ \mathrm{m\ s^{-2}}$ subject to the $\sigma_{\mathrm{sys}} = 0.22$ dex systematics floor analyzed in Chapter 10.
+
+\begin{table}[tbp]
+\centering\small
+\footnotesize\setlength{\tabcolsep}{4pt}\begin{tabularx}{\textwidth}{cCCCC}
+\toprule
+\textbf{Redshift $z$} & \textbf{$H(z)/H_0$} & \textbf{Predicted $a_0(z)$ ($\mathrm{m\,s^{-2}}$)} & \textbf{$\log_{10}[a_0(z)/a_0(0)]$} & \textbf{Constant-MOND Offset} \\
+\midrule
+$0.0$ & $1.000$ & $1.20 \times 10^{-10}$ & $0.000$ & $0.0\%$ \\
+$0.5$ & $1.309$ & $1.57 \times 10^{-10}$ & $+0.117$ & $+30.9\%$ \\
+$1.0$ & $1.761$ & $2.11 \times 10^{-10}$ & $+0.246$ & $+76.1\%$ \\
+$2.0$ & $2.966$ & $3.56 \times 10^{-10}$ & $+0.472$ & $+196.6\%$ \\
+$3.0$ & $4.461$ & $5.35 \times 10^{-10}$ & $+0.649$ & $+346.1\%$ \\
+\bottomrule
+\end{tabularx}
+\caption{Quantitative redshift evolution of $a_0(z)$ under flat background cosmology ($\Omega_m = 0.30$, $\Omega_\Lambda = 0.70$).}
+\label{tab:5.1}
+\end{table}
+
+\section{Low-Redshift Expansion and Deceleration}
+
+For small comoving distances ($\chi \ll \cSI/H_0$), expanding $H_{\mathrm{obs}}(z) = H_0[1 + (1 + q_0)z + O(z^2)]$ yields the standard Hubble--Lema\^itre distance--redshift law on the physical light cone:
+\begin{equation*}\tag{5.14}
+d_L(z) = \frac{\cSI}{H_0} \left[ z + \frac{1 - q_0}{2} z^2 + O(z^3) \right], \qquad z = \frac{H_0}{\cSI}\, \chi + O(\chi^2),
+\end{equation*}
+
+\begin{figure}[tbp]
+\centering
+\includegraphics[width=0.88\textwidth,height=0.78\textheight,keepaspectratio]{fig5-1.png}
+\caption{Cosmological evolution of the characteristic acceleration scale $a_0(z) = a_0(0) H(z)/H_0$ under the Hubble-radius boundary specification, highlighting the $z = 2$ expansion-tracking target ($3.56 \times 10^{-10}$ vs.\ constant $1.20 \times 10^{-10}\ \mathrm{m\ s^{-2}}$; subject to the $\sigma_{\mathrm{sys}} = 0.22$ dex systematics floor of Chapter 10).}
+\label{fig:5.1}
+\end{figure}
+
+\begin{figure}[tbp]
+\centering
+\includegraphics[width=0.88\textwidth,height=0.78\textheight,keepaspectratio]{fig5-2.png}
+\caption{Evolution of horizon-tracked induced vacuum energy density $\epsilon_{\Lambda,\mathrm{ind}}(z) \propto H(z)$ compared against flat $\Lambda$CDM constant $\Omega_\Lambda$ and pressureless matter $\Omega_m (1 + z)^3$.}
+\label{fig:5.2}
+\end{figure}
+
+\begin{table}[tbp]
+\centering\small
+\footnotesize\setlength{\tabcolsep}{4.5pt}\begin{tabularx}{\textwidth}{>{\raggedright\arraybackslash}p{0.26\textwidth}>{\raggedright\arraybackslash}p{0.35\textwidth}L}
+\toprule
+\textbf{Transport Mode} & \textbf{Redshift Scaling ($Y_{\mathrm{tr}}/H \ll 1$)} & \textbf{Physical Interpretation} \\
+\midrule
+Soliton / Matter Eigenmode & $\rho_{\mathrm{sol}} \propto a^{-3}$ & Non-relativistic topological defects \\
+Acoustic Phonon Eigenmode & $\rho_{\mathrm{ph}} \propto a^{-4}$ & Relativistic compressive radiation \\
+Horizon Boundary Density & $\epsilon_{\Lambda,\mathrm{ind}} \propto H(z)$ & Hubble-radius boundary matching \\
+Viscoelastic Memory Decay & $K(t) = \tau_0^{-1} e^{-t/\tau_0}$ & Causal Israel--Stewart relaxation \\
+\bottomrule
+\end{tabularx}
+\caption{Cosmological transport eigenmodes and relaxation scalings.}
+\label{tab:5.2}
+\end{table}
+
+where $H_0 \equiv H_{\mathrm{obs}}(0)$ and $q_0 \equiv -(\ddot{a}a/\dot{a}^2)_0$ is the present deceleration parameter. Both the linear slope and the quadratic curvature term match standard metric cosmology on the $\cSI$ light cone without introducing tired-light spectral broadening.

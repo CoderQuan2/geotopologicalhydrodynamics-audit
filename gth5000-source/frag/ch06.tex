@@ -1,0 +1,144 @@
+\chapter{Compact-Object Branch and Geotopological Sonic Horizons}
+
+\section{Acoustic Metric and Horizon Condition}
+
+The acoustic line element governing perturbations in the moving substrate flow is:
+\begin{equation*}\tag{6.1}
+ds_{\mathrm{ac}}^2 = -(\cs^2 - v^2)\,dT^2 + \frac{\cs^2}{\cs^2 - v^2}\,dr^2 + r^2 d\Omega^2.
+\end{equation*}
+The apparent event horizon is the sonic Mach boundary surface where $|v(r_h)| = \cs$. For Painlev\'e-Gullstrand inflow $v_{\mathrm{PG}}^2(r) = 2\Geff M/r$, the acoustic metric reproduces the Schwarzschild metric with $\gamma_{\mathrm{PPN}} = \beta_{\mathrm{PPN}} = 1$.
+
+\section{Dynamic Horizon Surfaces and Binary-Merger Conditions}
+
+In three-dimensional time-dependent configurations, the horizon is the 2-surface $\mathcal{H}(t) = \{ \mathbf{r} : |v(\mathbf{r}, t)| = \cs \}$. Near horizons, extreme strain rates engage Carreau-Yasuda shear-thinning operators:
+\begin{equation*}\tag{6.2}
+\tau_{\mathrm{eff}}(\dot{\gamma}) = \tau_0 \left[ 1 + (\lambda_\tau \dot{\gamma})^{a_\tau} \right]^{(n_\tau - 1)/a_\tau},
+\end{equation*}
+\begin{equation*}\tag{6.3}
+\eta_{\mathrm{eff}}(\dot{\gamma}) = \eta_\infty + (\eta_n - \eta_\infty) \left[ 1 + (\lambda_\eta \dot{\gamma})^{a_\eta} \right]^{(n_\eta - 1)/a_\eta},
+\end{equation*}
+driving $\tau_{\mathrm{eff}} \to 0$ and regularizing boundary shear stress without metric freezing.
+
+\section{Mach-Surface Shock Stabilization}
+
+Near the sonic surface, numerical stability is maintained by the bounded implementation branch:
+\begin{equation*}\tag{6.4}
+\eta_{\mathrm{dyn}}(\mathcal{M}_s) = \begin{cases} \chi_n f_n \eta_{\mathrm{eff}}(\dot{\gamma}), & \mathcal{M}_s < 1, \\ \max\{ \epsilon_\eta \eta_n, \eta_{\mathrm{eff}} \}, & \mathcal{M}_s \ge 1, \end{cases}
+\end{equation*}
+preventing numerical discontinuities while preserving the analytical horizon condition.
+
+\section{Compact-Object Propagation Conditions}
+
+In the extreme high-frequency ringdown regime ($\De \gg 1$), dissipation is quenched:
+\begin{equation*}\tag{6.5}
+\eta_{\mathrm{dyn}}(\omega_{\mathrm{GW}}) = \frac{\eta_n \chi_n f_n}{1 + (\omega_{\mathrm{GW}} \tau_0)^2} \to 0,
+\end{equation*}
+allowing gravitational waves to propagate elastically through the compact-object exterior with negligible attenuation. At the ringdown frequency, $\mathrm{De} = 20.2191$, the suppression is $1/(1 + \mathrm{De}^2) = 2.4402 \times 10^{-3}$, and the Israel--Stewart relaxation identification is $\tau_\pi \equiv \tau_0 = 12.79\ \mathrm{ms}$.
+
+\section{Spin-Vorticity Ringdown, Echo Transfer, and Cavity Q-Factor}
+
+The spin-vorticity tensor $S_{\mu\nu} = (\iota_n M^{(3)})_{\mu\nu}$ is defined at the regularized core. The boundary for tensor-mode reflection is the acoustic horizon $r_h = 2GM/c_s^2$ (Law 1.5), not the regularized core: the spin-vorticity bivector $S^{(2)} = \iota_n M^{(3)}$ is antisymmetric and feeds the electromagnetic chain, and cannot serve as the symmetric boundary stress for tensor-mode reflection. Although trapped acoustic cavity modes exist kinematically between $R_c$ and $r_h$, the linear wave-sector tensor-to-substrate conversion coefficient is the quantity fixed by the following result. The post-merger echo conversion vanishes identically: $\kappa_{\mathrm{conv}} \equiv 0$. The theory predicts no post-merger echoes. A confirmed post-merger echo detection contradicts the framework; the null result is consistent with all archival LIGO/Virgo null searches ($\eta \lesssim 10^{-4}$).
+
+\section{Exterior Matching and Mass Closure}
+
+Across the acoustic horizon, the exterior metric matches smoothly onto the standard Schwarzschild-Kerr geometry:
+\begin{equation*}\tag{6.6}
+\Phi_{\mathrm{ext}}(r) = -\frac{\Geff M}{r}, \qquad \left[ \cs^2 - v^2 \right]_{r_h^-}^{r_h^+} = 0, \qquad \left[ \rho v r^2 \right]_{r_h^-}^{r_h^+} = 0.
+\end{equation*}
+
+\section{Finite-Density Saturation and Branch Closure}
+
+The non-linear logarithmic potential barrier $V_{\mathrm{top}}(\rho) = -\lambda_{\mathrm{top}} \ln(1 - 2\alpha\kappa\rho)$ imposes the invariant density bound:
+\begin{equation*}\tag{6.7}
+\Xi(\rho) \equiv 2\alpha\kappa\rho < 1 \implies \rho < \rhomax = \frac{1}{2\alpha\kappa} \approx 9.901 \times 10^{18}\ \mathrm{kg\ m^{-3}}.
+\end{equation*}
+
+\section{Minimum Core Radius from the Density Bound}
+
+\textbf{Theorem 6.1 (Minimum Core Radius Theorem).} \textit{Any compact gravitational soliton of mass $M_c$ obeying the constitutive density bound $\rho \le \rhomax$ possesses a strictly positive core radius:}
+\begin{equation*}\tag{6.8}
+R_c \ge \left( \frac{3 M_c}{4\pi \rhomax} \right)^{1/3} > 0.
+\end{equation*}
+For a $30\,M_\odot$ compact object under $\rhomax = 9.901 \times 10^{18}\ \mathrm{kg\ m^{-3}}$, Eq.\ (6.8) yields $R_c = 11.29\ \mathrm{km}$, strictly enclosed within both the Schwarzschild radius ($r_s = 2GM/c_{\mathrm{SI}}^2 = 88.60\ \mathrm{km}$) and the acoustic horizon ($r_h = 2GM/c_s^2 = 530.86\ \mathrm{km}$).
+
+\section{High-Frequency Ringdown Immunity}
+
+At quasinormal mode frequencies ($\omega_{\mathrm{GW}} \sim 2\pi \times 251.6\ \mathrm{Hz}$), the Deborah number at the ringdown frequency is $\mathrm{De} = \omega_{\mathrm{GW}} \tau_0 = 20.2191 \gg 1$, with suppression $1/(1 + \mathrm{De}^2) = 2.4402 \times 10^{-3}$. The Israel--Stewart relaxation identification is $\tau_\pi \equiv \tau_0 = 12.79\ \mathrm{ms}$. Dynamic viscosity collapses to $\eta_{\mathrm{dyn}} \approx \eta_n / (1 + \mathrm{De}^2) \approx 2.52 \times 10^{-15}\ \mathrm{Pa \cdot s}$, ensuring high-frequency ringdown propagation without anomalous damping.
+
+\section{EHT Black Hole Shadows and Regularized Core Floor}
+
+Domain III: EHT Shadow Inheritance \& Calibrated Core Brightness Floor. The Event Horizon Telescope (EHT) measured shadow angular diameters $\theta_{\mathrm{ring}} = 42.0 \pm 3.0\ \mu\mathrm{as}$ (7.1\% uncertainty) for M87$^*$ and $51.8 \pm 2.3\ \mu\mathrm{as}$ (4.4\% uncertainty) for Sgr A$^*$. Because exterior photons ride the Einstein null cone at $\cSI$ with $M$, $D$, $G_N$ inserted, the exterior Kerr shadow is inherited from General Relativity (the $\pm 0.35\%$ figure is a central-value comparison tighter than the measurement uncertainty and does not probe the acoustic horizon $r_h = 2GM/c_s^2 \approx 5.99\,r_s$):
+\begin{equation*}\tag{6.9}
+\theta_{\mathrm{shadow}}(\mathrm{M87}^*) = 42.14\ \mu\mathrm{as}, \qquad \theta_{\mathrm{shadow}}(\mathrm{Sgr\ A}^*) = 51.78\ \mu\mathrm{as}.
+\end{equation*}
+Crucially, acoustic and thermal coupling between the regularized core and the substrate establishes an irreducible central brightness temperature floor:
+\begin{equation*}\tag{6.10}
+T_{\mathrm{core}} = \left( \frac{\rhomax \cSI^2}{k_B n_e} \right) \cdot \left( \frac{\Gshear}{K} \right) \approx 1.25 \times 10^{10}\ \mathrm{K},
+\end{equation*}
+with $n_e = 2.75 \times 10^{48}\ \mathrm{m^{-3}}$ a calibrated core density (465$\times$ the nucleon density at saturation; at natural $n_e$ the formula gives $5.8 \times 10^{12}\ \mathrm{K}$). Deriving $n_e$ from substrate microphysics is open work --- until then the ngEHT floor is calibrated, not predicted --- predicting that space-VLBI (ngEHT at 345 GHz on $> 12\,G\lambda$ baselines) will detect a flat central flux plateau rather than an infinite void.
+
+\begin{figure}[tbp]
+\centering
+\includegraphics[width=0.88\textwidth,height=0.78\textheight,keepaspectratio]{fig6-1.png}
+\caption{Regularized compact-object interior density saturating smoothly at the non-perturbative ceiling $\rho_{\max} = 9.901 \times 10^{18}\ \mathrm{kg\ m^{-3}}$, prohibiting central curvature singularities.}
+\label{fig:6.1}
+\end{figure}
+
+\begin{table}[tbp]
+\centering\small
+\footnotesize\setlength{\tabcolsep}{4.5pt}\begin{tabularx}{\textwidth}{>{\raggedright\arraybackslash}p{0.30\textwidth}L>{\raggedright\arraybackslash}p{0.26\textwidth}}
+\toprule
+\textbf{Compact-Object Parameter} & \textbf{Value / Scaling} & \textbf{Physical Role} \\
+\midrule
+Saturation Density Ceiling $\rhomax$ & $9.901 \times 10^{18}\ \mathrm{kg\ m^{-3}}$ & Prohibits $r \to 0$ singularity \\
+Acoustic Horizon Condition & $v_{\mathrm{flow}}(r_H) = \cs$ & Optomechanical trapping surface \\
+High-Frequency Ringdown Regime & $\mathrm{De} = 20.2191$ at the ringdown frequency & Strictly subluminal elastic response \\
+Gravitational-Wave Echo Expectation & The post-merger echo conversion vanishes identically: $\kappa_{\mathrm{conv}} \equiv 0$ & The theory predicts no post-merger echoes \\
+\bottomrule
+\end{tabularx}
+\caption{Compact-object horizon saturation and ringdown echo parameters.}
+\label{tab:6.1}
+\end{table}
+
+\section{Pulsar Braking Index Anomaly ($n < 3$)}
+
+Domain IV: Young Pulsar Braking Indices. Pure rotating magnetic dipoles in vacuum predict $n \equiv \nu\ddot{\nu}/\dot{\nu}^2 = 3.000$. All young pulsars exhibit $n < 3$ (Crab: $n = 2.51 \pm 0.01$; Vela:
+
+\begin{figure}[tbp]
+\centering
+\includegraphics[width=0.88\textwidth,height=0.78\textheight,keepaspectratio]{fig6-2.png}
+\caption{Dual-channel pulsar spin-down braking index $n(x) = (3 + x)/(1 + x)$ showing exact accommodation of the Crab ($x = 0.321$, $n = 2.51$) and Vela ($x = 3.762$, $n = 1.42$) pulsars.}
+\label{fig:6.2}
+\end{figure}
+
+\begin{table}[tbp]
+\centering\small
+\footnotesize\setlength{\tabcolsep}{4pt}\begin{tabularx}{\textwidth}{Lcccc}
+\toprule
+\textbf{Young Pulsar} & \textbf{Obs.\ $n$} & \textbf{Ratio $x$} & \textbf{Model $(3 + x)/(1 + x)$} & \textbf{$\Delta n$ vs.\ Dipole} \\
+\midrule
+Pure Magnetic Dipole & $3.000$ & $0.000$ & $3.000$ & $0.000$ \\
+Crab Pulsar (B0531+21) & $2.51$ & $0.321$ & $2.514$ & $-0.486$ \\
+Vela Pulsar (B0833-45) & $1.42$ & $3.762$ & $1.420$ & $-1.580$ \\
+\bottomrule
+\end{tabularx}
+\caption{Dual-channel magnetic dipole plus superfluid wake spin-down fits for young pulsars.}
+\label{tab:6.2}
+\end{table}
+
+$n = 1.40 \pm 0.15$). In the framework, spinning neutron stars rotate within the viscoelastic substrate, experiencing dual-channel torque:
+\begin{equation*}\tag{6.11}
+\begin{aligned}
+\dot{\Omega} &= -K_{\mathrm{dip}} \Omega^3 - K_{\mathrm{wake}} \Omega, \\
+K_{\mathrm{wake}} &= \frac{8\pi}{3}\,\rho_s B_{\mathrm{mf}} v_c R^4 \quad \text{(pinned-vortex depinning; target } 1.7 \times 10^{-36}\ \text{SI for } \rho_s B_{\mathrm{mf}} v_c\text{)}.
+\end{aligned}
+\end{equation*}
+The $\Omega^{2.5}$ wake scaling implies $n \in [2.5, 3.0]$, which cannot reach Vela ($n = 1.42$) at any coupling, and the framework's high-gravity screening ($f_n = \chi_n = 0$ at neutron-star gravity) quenches the viscous $\eta_n$ channel completely. The revised dual-channel torque couples through the superfluid fraction via pinned-vortex depinning (force per vortex fixed at the depinning threshold, vortex number $\propto \Omega$):
+\begin{equation*}\tag{6.12}
+\dot{\Omega} = -K_{\mathrm{dip}} \Omega^3 - K_{\mathrm{wake}} \Omega, \qquad n = \frac{3 + x}{1 + x}, \quad x \equiv \frac{K_{\mathrm{wake}}}{K_{\mathrm{dip}}\Omega^2}.
+\end{equation*}
+In this standard dipole-plus-linear two-torque parameterization, Crab ($n = 2.514$, $x = 0.321$) and Vela ($n = 1.42$, $x = 3.762$) are one-parameter-per-object accommodations of a single measured braking index each; the inferred $K_{\mathrm{wake}}$ cross-check ratio is $0.77$ (a 23\% discrepancy), and $K_{\mathrm{wake}}$ remains a twelfth universal parameter until derived from the vortex sector. The microphysical target is $\rho_s B_{\mathrm{mf}} v_c = 1.7 \times 10^{-36}$ SI from the vortex sector.
+
+\section{Full-Band Gravitational-Wave Transparency at the Maxwell Loss Peak}
+
+At the Maxwell crossover $f_c = 1/(2\pi\tau_0) = 12.4437\ \mathrm{Hz}$ ($\De = 1$), $\eta_{\mathrm{dyn}}(f_c) = 5.1670 \times 10^{-13}\ \mathrm{Pa \cdot s}$ gives $\tau_{\mathrm{GW}}(12.44\ \mathrm{Hz}, 100\ \mathrm{Mpc}) = 1.985 \times 10^{-22}$ and $\delta c_{\mathrm{GW}}/c = 1.233 \times 10^{-40}$ (25 orders below GW170817), proving full-band transparency across LISA, ET, CE, and LVK.
