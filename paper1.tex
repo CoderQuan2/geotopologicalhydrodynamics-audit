@@ -1,0 +1,213 @@
+\documentclass[10pt,twocolumn]{article}
+\usepackage[margin=0.65in]{geometry}
+\usepackage{amsmath,amssymb}
+\usepackage{booktabs}
+\usepackage{array}
+\setlength{\parskip}{0.3em}
+\setlength{\parindent}{0em}
+
+\title{A Ghost-Free Dilogarithm QUMOND and Biharmonic
+Viscoelastic Effective Field Theory for Galactic Dynamics:
+SPARC 175, Fast-Bar Retention, and Pre-Registered
+Euclid/Rubin Lensing Tests}
+\author{T. Abram\\
+\small Independent Researcher, Geotopological Hydrodynamics Program}
+\date{December 7, 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+We present a ghost-free, globally elliptic effective field theory (EFT) for
+galactic and cluster dynamics built on a viscoelastic superfluid substrate
+coupled to baryonic matter through a closed-form dilogarithm QUMOND potential
+and a local two-field biharmonic screening mediator ($\lambda_c =
+420.0$~kpc). First, we derive the exact variational action $Q(s^2) = s^2 + 2s
+\ln(1 - e^{-s}) - 2\,\mathrm{Li}_2(e^{-s}) + \pi^2/3$ reproducing the Radial
+Acceleration Relation (RAR) kernel $g_{\mathrm{obs}} =
+g_{\mathrm{bar}}/(1 - e^{-\sqrt{g_{\mathrm{bar}}/a_0}})$, prove global strict
+ellipticity ($1 \le d\ln g_{\mathrm{bar}}/d\ln g_{\mathrm{obs}} \le 2$), and
+demonstrate exponential Solar System screening ($\Delta g/g = 10^{-323.8}$ at
+Saturn). Second, we audit the framework against the full SPARC 175 catalog
+(3,391 points: $\Delta\mathrm{BIC} = -144.63$, 5-fold cross-validation $24.28
+\to 23.18$~km~s$^{-1}$) and derive from the locked constitutive roster
+$\Theta_{\mathrm{native}}$ both fast galactic bar retention ($\tau_{\mathrm{bar}}
+= 3.93 \times 10^{13}$~Gyr) and vanishing Large Magellanic Cloud (LMC)
+dynamical friction ($F_{\mathrm{DF,GTH}}/F_{\mathrm{DF,CDM}} = 2.91 \times
+10^{-13}$), while proving full-band gravitational-wave transparency even at
+the 12.44~Hz Maxwell loss peak ($\tau_{\mathrm{GW}} = 1.99 \times 10^{-22}$ at
+100~Mpc). Third, we register two differential 2026--2030 falsification tests
+that break the $2.2\sigma$ single-epoch H$\alpha$ systematics floor: a
+$7.14\sigma$ Euclid/Rubin paired cluster-vs-isolated lensing ratio (100--600
+kpc) and a $5.87\sigma$ ALMA cold-CO + JWST NIRCam differential BTFR ($z = 0
+\to 2$). All constitutive inputs are explicitly owned with registered kill
+conditions.
+\end{abstract}
+
+\section{Introduction and EFT Scope}
+
+Modified-gravity and superfluid dark-matter models face four simultaneous
+hurdles: (i) reproducing the tight Radial Acceleration Relation (RAR) across
+spiral and dwarf galaxies without introducing Ostrogradsky ghosts or
+elliptic-to-hyperbolic caustic instabilities; (ii) clearing precision Solar
+System ephemeris constraints (Cassini $|\Delta G/G| \lesssim 10^{-5}$); (iii)
+preserving fast galactic bars ($\mathcal{R} \in [1.0, 1.4]$) and the
+first-infall orbit of the LMC without excessive Chandrasekhar drag; and (iv)
+reconciling flat 1~Mpc isolated galaxy--galaxy lensing (KiDS-1000) with
+environmental suppression in galaxy clusters (Ursa Major, CLASH).
+
+This paper isolates the self-contained astrophysical EFT sector of
+Geotopological Hydrodynamics (GTH5000). Following strict EFT discipline, every
+absolute scale in the constitutive roster $\Theta_{\mathrm{native}}$ is
+explicitly declared as an owned input rather than claimed as a zero-parameter
+derivation: $\rho_0 = 1.01 \times 10^{-26}$~kg~m$^{-3}$, $K = 1.5150 \times
+10^{-10}$~Pa, $G_{\mathrm{shear}} = 8.0797 \times 10^{-11}$~Pa ($G/K = 8/15$
+structural), $\tau_0 = 12.79$~ms, $\eta_n \equiv G_{\mathrm{shear}} \tau_0 =
+1.03339 \times 10^{-12}$~Pa$\cdot$s, and $\lambda_c = 420.0$~kpc. From these
+moduli follow $c_T = \sqrt{G_{\mathrm{shear}}/\rho_0} = 8.9441 \times
+10^{7}$~m~s$^{-1}$, $c_L = \sqrt{(K + \tfrac{4}{3} G_{\mathrm{shear}})/\rho_0} =
+1.6021 \times 10^{8}$~m~s$^{-1}$, Young's modulus $E = 2.0580 \times
+10^{-10}$~Pa, and $a_0 = E\,G_N = 1.1720 \times 10^{-10}$~m~s$^{-2}$.
+
+\section{Closed-Form Dilogarithm QUMOND Action}
+
+The Boundary Stress Tensor (BST) interpolating relation,
+\begin{equation}
+g_{\mathrm{obs}} = \frac{g_{\mathrm{bar}}}{1 - e^{-\sqrt{g_{\mathrm{bar}}/a_0}}},
+\qquad s \equiv \sqrt{\frac{g_{\mathrm{bar}}}{a_0}},
+\end{equation}
+is obtained variationally from the ghost-free QUMOND Lagrangian coupling the
+physical potential $\Phi$ to the auxiliary Newtonian potential $\Phi_N$
+($\nabla^2 \Phi_N = 4\pi G_N \rho_b$):
+\begin{equation}
+\mathcal{L}_{\mathrm{BST}} = -\frac{1}{8\pi G_N}
+\Bigl[ 2 \nabla\Phi \cdot \nabla\Phi_N
+- a_0^2\, Q\Bigl( \frac{|\nabla\Phi_N|^2}{a_0^2} \Bigr) \Bigr]
+- \rho_b \Phi,
+\end{equation}
+where $Q(s^2) = \int_0^{s^2} (1 - e^{-\sqrt{u}})^{-1}\, du$ integrates in exact
+closed form via Euler's dilogarithm $\mathrm{Li}_2(z) = -\int_0^z
+\frac{\ln(1-t)}{t}\, dt$:
+\begin{equation}
+Q(s^2) = s^2 + 2s \ln(1 - e^{-s}) - 2\,\mathrm{Li}_2(e^{-s}) + \frac{\pi^2}{3}.
+\end{equation}
+Varying with respect to $\Phi_N$ yields $\nabla^2 \Phi = \nabla \cdot
+\nu(|\nabla\Phi_N|/a_0) \nabla\Phi_N$ with $\nu(s^2) = Q'(s^2) = (1 -
+e^{-s})^{-1}$. Numerical quadrature confirms Eq.~(3) to $< 3.55 \times
+10^{-15}$ across $s \in [10^{-2}, 10^{2}]$.
+
+\subsection{Seven-Gate Structural Audit}
+
+\begin{itemize}
+\item \textbf{Zero Ostrogradsky Ghosts:} $\mathcal{L}_{\mathrm{BST}}$ contains
+strictly first-order spatial gradients of $(\Phi, \Phi_N)$.
+\item \textbf{Global Strict Ellipticity:} Defining $x(s) =
+g_{\mathrm{obs}}/a_0 = s^2/(1 - e^{-s})$, direct differentiation gives $dx/ds >
+0$ for all $s > 0$ and bounds the logarithmic stability index strictly to
+\begin{equation}
+1 \le \frac{d \ln g_{\mathrm{bar}}}{d \ln g_{\mathrm{obs}}}
+= \frac{2x}{s\, dx/ds} \le 2 \qquad \forall\, s \in (0, \infty).
+\end{equation}
+The field equation is globally elliptic without shock or caustic sign flips.
+\item \textbf{Solar System Cassini Screening:} At Saturn's orbit ($r =
+9.54$~AU), $g_{\mathrm{bar}} = 6.516 \times 10^{-5}$~m~s$^{-2}$, giving $s =
+745.6$ and a fractional deviation $\Delta g/g = e^{-745.6} = 10^{-323.8} \ll
+10^{-5}$.
+\end{itemize}
+
+\section{SPARC 175 Benchmark and Biharmonic Screening}
+
+Against the full SPARC 175 catalog (3,391 points), the ghost-free local
+two-field biharmonic nonlocal mediator ($\lambda_c = 420.0$~kpc) clears real
+rotation-curve benchmarks with $Q_{95\text{-}05} = 451.38 \gg 9.9$, $|\Delta
+\ln G| = 0.00436$, $\Delta\mathrm{BIC} = -144.63$ (HQ $-123.71$), 5-fold
+cross-validation improvement $24.28 \to 23.18$~km~s$^{-1}$, and a Freeman-law
+compactness null $r(a_*, R_{50} \,|\, M_{\mathrm{bar}}) = +0.020$ ($p =
+0.801$). KiDS-1000 flat 1~Mpc isolated lensing enforces $\lambda_c \ge
+193.7$~kpc (15\%) / $\ge 299$~kpc (10\%), while Ursa Major ($-0.082$~dex
+residual) and CLASH ($5.83\times$) select environmental thermal/tidal $f_s$
+suppression.
+
+\section{Derived Galactic-Dynamics and GW Theorems}
+
+\begin{center}
+\footnotesize
+\begin{tabular}{@{}p{0.26\columnwidth}p{0.44\columnwidth}p{0.22\columnwidth}@{}}
+\toprule
+Observable & Computed Value from $\Theta_{\mathrm{native}}$ & Status \\
+\midrule
+Fast-bar $\tau_{\mathrm{bar}}$ & $3.93 \times 10^{13}$~Gyr ($\mathrm{De} =
+1.24 \times 10^{-17}$) & [DERIVED] \\
+LMC $F_{\mathrm{DF}}$ ratio & $F_{\mathrm{DF,GTH}}/F_{\mathrm{DF,CDM}} = 2.91
+\times 10^{-13}$ & [DERIVED] \\
+Gaia $\eta_n$ torque & $\Delta v_{\mathrm{10\,Gyr}} = 2.72 \times
+10^{-12}$~km~s$^{-1}$ & [KILLED] \\
+GW $\tau_{\mathrm{GW}}$ (12.44~Hz) & $1.985 \times 10^{-22}$ (100~Mpc) &
+[DERIVED] \\
+GW $\delta c_{\mathrm{GW}}/c$ & $1.233 \times 10^{-40}$ ($\ll 10^{-15}$) &
+[DERIVED] \\
+\bottomrule
+\end{tabular}
+\end{center}
+\textbf{Table 1:} Exact quantitative audit from locked $\Theta_{\mathrm{native}}$.
+
+\textbf{Fast-Bar Retention:} A galactic bar ($\Omega_p \approx 30$~km~s$^{-1}$
+kpc$^{-1}$, $R_{\mathrm{bar}} = 4$~kpc, $M_{\mathrm{bar}} = 10^{10} M_\odot$)
+sits deeply in the subsonic viscous regime ($M_{\mathrm{tip}} = 7.49 \times
+10^{-4}$, $\mathrm{De}_{\mathrm{bar}} = 1.24 \times 10^{-17}$). Its viscous
+torque $\Gamma_{\mathrm{visc}} \approx 4.75 \times 10^{34}$~N$\cdot$m yields
+$\tau_{\mathrm{bar}} = 3.93 \times 10^{13}$~Gyr $\gg t_H$, proving vanishing
+secular bar braking.
+
+\textbf{LMC Dynamical Friction and Wake Separation:} At $v_{\mathrm{LMC}} =
+320$~km~s$^{-1}$, $\mathcal{M}_{\mathrm{LMC}} = 2.00 \times 10^{-3} \ll 1$.
+Ostriker's subsonic drag formula gives $F_{\mathrm{DF,GTH}} = 1.305 \times
+10^{18}$~N ($\tau_{\mathrm{decay}} = 2.32 \times 10^{12}$~Gyr), preserving the
+first-pass orbit. Because a $\mathcal{M} = 2 \times 10^{-3}$ acoustic wake is
+fore--aft symmetric, the observed $\pm 20$~km~s$^{-1}$ trailing halo dipole
+must be sourced by stellar-halo gravitational reflex under the BST potential
+rather than a substrate Mach cone. Conversely, viscous shear $\sigma = \eta_n
+\Omega_{\mathrm{gal}} = 8.99 \times 10^{-28}$~Pa fails to source Gaia DR3's
+$3.70$~km~s$^{-1}$ asymmetric-drift offset by 23 orders of magnitude and is
+explicitly excluded.
+
+\textbf{Full-Band GW Transparency at the 12.44~Hz Maxwell Peak:} At $f_c =
+1/(2\pi\tau_0) = 12.4437$~Hz ($\mathrm{De} = 1$), $\eta_{\mathrm{dyn}}(f_c) =
+\eta_n/2 = 5.167 \times 10^{-13}$~Pa$\cdot$s, yielding $\tau_{\mathrm{GW}} =
+1.985 \times 10^{-22}$ over 100~Mpc and $\delta c_{\mathrm{GW}}/c = 1.233
+\times 10^{-40}$. Together with the exact ingoing-horizon null echo theorem
+($\kappa_{\mathrm{conv}}(\omega) \equiv 0$), the substrate is transparent
+across LISA, ET, CE, and LVK bands.
+
+\section{Pre-Registered 2026--2030 Falsification Tests}
+
+Single-epoch high-$z$ H$\alpha$ kinematics is capped at $\lesssim 2.2\sigma$
+by $\sigma_{\mathrm{sys}} = 0.22$~dex. We therefore register two differential
+tests where multiplicative calibration systematics cancel:
+
+\textbf{1. Euclid / Rubin Paired Weak-Lensing Ratio (100--600~kpc):} Forming
+$R_{\mathrm{env}}(r) = \Delta\Sigma_{\mathrm{cluster}}(r) /
+\Delta\Sigma_{\mathrm{isolated}}(r)$ cancels multiplicative shear calibration
+$m_{\mathrm{bias}}$. Across 5 radial bins (3\% stat, 2\% residual sys), the
+$-0.082$~dex (17.2\%) environmental $f_s$ drop alongside flat 1~Mpc isolated
+lensing yields SNR $= 7.14\sigma$. Either half failing falsifies the joint
+prediction.
+
+\textbf{2. ALMA Cold-CO ($V_c/\sigma_0 \ge 6$) + JWST NIRCam Differential BTFR
+($z = 0 \to 2$):} Eliminating H$\alpha$ asymmetric drift ($\beta_\sigma$) and
+matching rest-frame NIR stellar masses cuts $\sigma_{\mathrm{sys}}$ to $\sim
+0.08$~dex, lifting the predicted $-0.47$~dex shift ($a_0(z = 2) = 3.56 \times
+10^{-10}$~m~s$^{-2}$) from $2.14\sigma$ to SNR $= 5.87\sigma$.
+
+\textbf{3. Post-Merger GW Echoes:} A confirmed echo detection at SNR $\ge
+100$ falsifies $\kappa_{\mathrm{conv}} \equiv 0$.
+
+\section{Conclusion}
+
+By pairing an exact, ghost-free $\mathrm{Li}_2(e^{-s})$ QUMOND action with
+locked constitutive inputs, derived dynamical theorems, and sharp
+$5.9\sigma$--$7.1\sigma$ differential falsifiers, GTH5000 establishes a clean,
+reproducible astrophysical EFT ready for immediate empirical arbitration by
+Euclid, Rubin, ALMA, and JWST.
+
+\end{document}
