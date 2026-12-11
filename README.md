@@ -33,3 +33,7 @@ python3 run_all_audits.py
 ## Epistemic Policy & Public Kill Ledger
 
 All absolute scales in $\Theta_{\mathrm{native}}$ are explicitly owned constitutive inputs with registered kill conditions. If you find a mathematical error, stability violation, or empirical contradiction in any module, open an issue with a minimal reproducible script — verified kills are logged permanently. The supersolid phase-lock's $\mu_{\mathrm{int}} = 0$ condition is registered as underdetermined by the Lifshitz–Brazovskii equilibrium constraints: the LB sector returns a family of equilibria, not a value, pending an independent determination of the couplings. The self-bound droplet / LHY route to discharging it is separately killed by Audit 6: within that family $\mu_{\mathrm{int}}$ is forced negative, never zero.
+
+## Field Contact
+
+**Scout Field Research & Operations Division** — Direct Line for Scout: **(810) 676-3156** · Geotopological Hydrodynamics Field Contact · Quanum Systems, Grand Blanc, Michigan · Email: tabram2000@proton.me
