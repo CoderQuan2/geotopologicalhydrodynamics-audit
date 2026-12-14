@@ -42,7 +42,7 @@ These works are presented for peer review.
 ## The Works
 
 - **Monograph:** `GTH5000-monograph-2026-12-14-complete.pdf` (108 pp.) — [doi.org/10.5281/zenodo.25211337](https://doi.org/10.5281/zenodo.25211337)
-- **Paper 1:** `GTH5000-Paper1-2026-12-14-complete.pdf` — [doi.org/10.5281/zenodo.25211371](https://doi.org/10.5281/zenodo.25211371)
+- **Paper 1:** `GTH5000-Paper1-2026-12-14-corrected.pdf` — [doi.org/10.5281/zenodo.25212166](https://doi.org/10.5281/zenodo.25212166)
 - **Paper 2:** `GTH5000_Paper2_Supersolid_Microphysics_and_Clock_sealed.pdf` — [doi.org/10.5281/zenodo.25036327](https://doi.org/10.5281/zenodo.25036327)
 - **Master equations:** `master-equations-2026-12-14-complete.pdf` (26 pp.)
 - **Formal Core (Lean 4):** `GthStep7Theorems.lean`
@@ -54,7 +54,9 @@ Earlier texts remain in the repository alongside the current ones (`gth5000.pdf`
 | Work | Current version (DOI) | Record |
 |---|---|---|
 | Monograph — *Geotopological Hydrodynamics* | [10.5281/zenodo.25211337](https://doi.org/10.5281/zenodo.25211337) | [zenodo.org/records/25211337](https://zenodo.org/records/25211337) |
-| Paper 1 — *The Astrophysical Wedge* | [10.5281/zenodo.25211371](https://doi.org/10.5281/zenodo.25211371) | [zenodo.org/records/25211371](https://zenodo.org/records/25211371) |
+| Paper 1 — *The Astrophysical Wedge* | [10.5281/zenodo.25212166](https://doi.org/10.5281/zenodo.25212166) | [zenodo.org/records/25212166](https://zenodo.org/records/25212166) |
+
+Paper 1's current version states the internal audit's comparison class and definitions in the text.
 | Paper 2 — *Supersolid Microphysics and the Clock* | [10.5281/zenodo.25036327](https://doi.org/10.5281/zenodo.25036327) | [zenodo.org/records/25036327](https://zenodo.org/records/25036327) |
 
 - **Monograph, all versions:** [doi.org/10.5281/zenodo.18103329](https://doi.org/10.5281/zenodo.18103329)
